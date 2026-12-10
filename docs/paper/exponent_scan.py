@@ -62,7 +62,7 @@ for name, g in PR.groupby("reading"):
 
 # the estimator reuses the 250-cycle scan for the second half of the cycles; exactly, that half starts from a gap already
 # narrowed, so its own smear is wider by 1/(1 - f_250). Test on synthetic fronts built from Eq. (1) with a logistic single-exposure front.
-def synth(x, f, n, L=190.0, w=2.0): return np.mean([1 / (1 + np.exp((x / xi ** n - L) / w)) for xi in np.linspace(1 - f, 1, 201)], 0)
+def synth(x, f, n, L=190.0, w=2.0): return np.mean([1 / (1 + np.exp((x / xi ** n - L) / w)) for xi in 1 - f + (np.arange(201) + 0.5) / 201 * f], 0)
 xs = np.arange(100.0, 230.0, 0.5); bias = []
 for fa in (0.101, 0.126):
     for ntrue in (0.5, 0.65, 0.8, 1.0):

@@ -1,6 +1,7 @@
 family,narrowing,smear,window,s_from,s,applied_to,group,fill,rms_best,rms_at_s,dev,accepted_95
 gas,False,15um,1.2,Yim 2020 EDS,0.0159,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0271,0.0477,21.0,False
 gas,False,15um,1.2,Yim 2020 EDS,0.0159,gao2015_fig5a,Gao 2015,0.425,0.0179,0.0245,12.6,False
+gas,False,15um,1.2,Yim 2020 EDS,0.0159,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0197,0.0495,39.7,False
 gas,False,15um,1.2,Yim 2020 EDS,0.0159,haimi2021_A_opt,Haimi 2021,0.412,0.0167,0.0372,24.4,False
 gas,False,15um,1.2,Yim 2020 EDS,0.0159,second_reactor_250,Second reactor,0.126,0.0168,0.0272,14.4,False
 gas,False,15um,1.2,Yim 2020 EDS,0.0159,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0168,0.0272,14.4,False
@@ -24,16 +25,18 @@ gas,False,15um,1.2,Yim 2020 EDS,0.0159,yim12_refl,Yim 2020 reflectometry,0.201,0
 gas,False,15um,1.2,Yim 2020 EDS,0.0159,yim13_refl,Yim 2020 reflectometry,0.199,0.0188,0.0308,14.2,False
 gas,False,15um,1.2,Yim 2020 EDS,0.0159,yim15_refl,Yim 2020 reflectometry,0.208,0.0133,0.0144,6.5,False
 gas,False,15um,1.2,Yim 2020 EDS,0.0159,yim16_refl,Yim 2020 reflectometry,0.196,0.0097,0.0139,21.3,False
-gas,False,15um,1.2,Yim 2020 EDS,0.0159,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0149,0.0189,7.2,False
+gas,False,15um,1.2,Yim 2020 EDS,0.0159,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0149,0.0189,7.2,False
 gas,False,15um,1.2,All Yim 2020,0.0159,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0271,0.0477,21.0,False
 gas,False,15um,1.2,All Yim 2020,0.0159,gao2015_fig5a,Gao 2015,0.425,0.0179,0.0245,12.6,False
+gas,False,15um,1.2,All Yim 2020,0.0159,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0197,0.0495,39.7,False
 gas,False,15um,1.2,All Yim 2020,0.0159,haimi2021_A_opt,Haimi 2021,0.412,0.0167,0.0372,24.4,False
 gas,False,15um,1.2,All Yim 2020,0.0159,second_reactor_250,Second reactor,0.126,0.0168,0.0272,14.4,False
 gas,False,15um,1.2,All Yim 2020,0.0159,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0168,0.0272,14.4,False
 gas,False,15um,1.2,All Yim 2020,0.0159,second_reactor_500,Second reactor,0.235,0.0213,0.0309,7.8,False
 gas,False,15um,1.2,All Yim 2020,0.0159,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0213,0.0309,7.8,False
-gas,False,15um,1.2,All Yim 2020,0.0159,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0149,0.0189,7.2,False
+gas,False,15um,1.2,All Yim 2020,0.0159,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0149,0.0189,7.2,False
 gas,False,15um,1.2,Low filling (f <= 0.11),0.0399,gao2015_fig5a,Gao 2015,0.425,0.0179,0.0332,24.8,False
+gas,False,15um,1.2,Low filling (f <= 0.11),0.0399,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0197,0.0657,51.9,False
 gas,False,15um,1.2,Low filling (f <= 0.11),0.0399,haimi2021_A_opt,Haimi 2021,0.412,0.0167,0.0496,33.1,False
 gas,False,15um,1.2,Low filling (f <= 0.11),0.0399,second_reactor_250,Second reactor,0.126,0.0168,0.0179,1.8,True
 gas,False,15um,1.2,Low filling (f <= 0.11),0.0399,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0168,0.0179,1.8,True
@@ -60,9 +63,10 @@ gas,False,15um,1.2,Low filling (f <= 0.11),0.0399,yim_eds_1000_left,Yim 2020 EDS
 gas,False,15um,1.2,Low filling (f <= 0.11),0.0399,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0191,0.061,53.4,False
 gas,False,15um,1.2,Low filling (f <= 0.11),0.0399,yim_eds_500_left,Yim 2020 EDS,0.218,0.0271,0.0417,24.0,False
 gas,False,15um,1.2,Low filling (f <= 0.11),0.0399,yim_eds_500_right,Yim 2020 EDS,0.218,0.0272,0.0407,16.0,False
-gas,False,15um,1.2,Low filling (f <= 0.11),0.0399,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0149,0.0288,19.6,False
+gas,False,15um,1.2,Low filling (f <= 0.11),0.0399,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0149,0.0288,19.6,False
 gas,False,15um,1.8,Yim 2020 EDS,0.0159,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0228,0.0394,29.5,False
 gas,False,15um,1.8,Yim 2020 EDS,0.0159,gao2015_fig5a,Gao 2015,0.425,0.0187,0.0259,14.9,False
+gas,False,15um,1.8,Yim 2020 EDS,0.0159,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0235,0.0628,38.7,False
 gas,False,15um,1.8,Yim 2020 EDS,0.0159,haimi2021_A_opt,Haimi 2021,0.412,0.0589,0.0726,8.9,False
 gas,False,15um,1.8,Yim 2020 EDS,0.0159,second_reactor_250,Second reactor,0.126,0.0175,0.0309,56.9,False
 gas,False,15um,1.8,Yim 2020 EDS,0.0159,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0175,0.0309,56.9,False
@@ -86,16 +90,18 @@ gas,False,15um,1.8,Yim 2020 EDS,0.0159,yim12_refl,Yim 2020 reflectometry,0.201,0
 gas,False,15um,1.8,Yim 2020 EDS,0.0159,yim13_refl,Yim 2020 reflectometry,0.199,0.0457,0.0457,0.0,True
 gas,False,15um,1.8,Yim 2020 EDS,0.0159,yim15_refl,Yim 2020 reflectometry,0.208,0.049,0.0501,1.0,True
 gas,False,15um,1.8,Yim 2020 EDS,0.0159,yim16_refl,Yim 2020 reflectometry,0.196,0.0593,0.0611,1.3,True
-gas,False,15um,1.8,Yim 2020 EDS,0.0159,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0148,0.0189,7.4,False
+gas,False,15um,1.8,Yim 2020 EDS,0.0159,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0148,0.0189,7.4,False
 gas,False,15um,1.8,All Yim 2020,0.0159,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0228,0.0394,29.5,False
 gas,False,15um,1.8,All Yim 2020,0.0159,gao2015_fig5a,Gao 2015,0.425,0.0187,0.0259,14.9,False
+gas,False,15um,1.8,All Yim 2020,0.0159,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0235,0.0628,38.7,False
 gas,False,15um,1.8,All Yim 2020,0.0159,haimi2021_A_opt,Haimi 2021,0.412,0.0589,0.0726,8.9,False
 gas,False,15um,1.8,All Yim 2020,0.0159,second_reactor_250,Second reactor,0.126,0.0175,0.0309,56.9,False
 gas,False,15um,1.8,All Yim 2020,0.0159,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0175,0.0309,56.9,False
 gas,False,15um,1.8,All Yim 2020,0.0159,second_reactor_500,Second reactor,0.235,0.0244,0.0277,3.6,True
 gas,False,15um,1.8,All Yim 2020,0.0159,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0244,0.0277,3.6,True
-gas,False,15um,1.8,All Yim 2020,0.0159,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0148,0.0189,7.4,False
+gas,False,15um,1.8,All Yim 2020,0.0159,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0148,0.0189,7.4,False
 gas,False,15um,1.8,Low filling (f <= 0.11),0.0399,gao2015_fig5a,Gao 2015,0.425,0.0187,0.037,31.4,False
+gas,False,15um,1.8,Low filling (f <= 0.11),0.0399,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0235,0.0837,50.0,False
 gas,False,15um,1.8,Low filling (f <= 0.11),0.0399,haimi2021_A_opt,Haimi 2021,0.412,0.0589,0.0803,13.2,False
 gas,False,15um,1.8,Low filling (f <= 0.11),0.0399,second_reactor_250,Second reactor,0.126,0.0175,0.0208,17.4,False
 gas,False,15um,1.8,Low filling (f <= 0.11),0.0399,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0175,0.0208,17.4,False
@@ -122,9 +128,10 @@ gas,False,15um,1.8,Low filling (f <= 0.11),0.0399,yim_eds_1000_left,Yim 2020 EDS
 gas,False,15um,1.8,Low filling (f <= 0.11),0.0399,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0283,0.0773,39.0,False
 gas,False,15um,1.8,Low filling (f <= 0.11),0.0399,yim_eds_500_left,Yim 2020 EDS,0.218,0.0261,0.0401,26.0,False
 gas,False,15um,1.8,Low filling (f <= 0.11),0.0399,yim_eds_500_right,Yim 2020 EDS,0.218,0.0264,0.0395,17.0,False
-gas,False,15um,1.8,Low filling (f <= 0.11),0.0399,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0148,0.029,20.4,False
+gas,False,15um,1.8,Low filling (f <= 0.11),0.0399,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0148,0.029,20.4,False
 gas,False,stated,1.2,Yim 2020 EDS,0.0159,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0278,0.0503,22.0,False
 gas,False,stated,1.2,Yim 2020 EDS,0.0159,gao2015_fig5a,Gao 2015,0.425,0.0212,0.0334,36.4,False
+gas,False,stated,1.2,Yim 2020 EDS,0.0159,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0197,0.0495,39.7,False
 gas,False,stated,1.2,Yim 2020 EDS,0.0159,haimi2021_A_opt,Haimi 2021,0.412,0.0163,0.0458,26.5,False
 gas,False,stated,1.2,Yim 2020 EDS,0.0159,second_reactor_250,Second reactor,0.126,0.0162,0.0212,6.3,False
 gas,False,stated,1.2,Yim 2020 EDS,0.0159,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0162,0.0212,6.3,False
@@ -148,17 +155,19 @@ gas,False,stated,1.2,Yim 2020 EDS,0.0159,yim12_refl,Yim 2020 reflectometry,0.201
 gas,False,stated,1.2,Yim 2020 EDS,0.0159,yim13_refl,Yim 2020 reflectometry,0.199,0.02,0.0419,21.2,False
 gas,False,stated,1.2,Yim 2020 EDS,0.0159,yim15_refl,Yim 2020 reflectometry,0.208,0.0141,0.0176,17.6,False
 gas,False,stated,1.2,Yim 2020 EDS,0.0159,yim16_refl,Yim 2020 reflectometry,0.196,0.0119,0.0119,0.0,True
-gas,False,stated,1.2,Yim 2020 EDS,0.0159,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0158,0.0271,20.1,False
+gas,False,stated,1.2,Yim 2020 EDS,0.0159,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0158,0.0271,20.1,False
 gas,False,stated,1.2,All Yim 2020,0.0126,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0278,0.0456,18.4,False
 gas,False,stated,1.2,All Yim 2020,0.0126,gao2015_fig5a,Gao 2015,0.425,0.0212,0.0298,27.3,False
+gas,False,stated,1.2,All Yim 2020,0.0126,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0197,0.0447,35.3,False
 gas,False,stated,1.2,All Yim 2020,0.0126,haimi2021_A_opt,Haimi 2021,0.412,0.0163,0.0408,23.6,False
 gas,False,stated,1.2,All Yim 2020,0.0126,second_reactor_250,Second reactor,0.126,0.0162,0.0255,10.6,False
 gas,False,stated,1.2,All Yim 2020,0.0126,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0162,0.0255,10.6,False
 gas,False,stated,1.2,All Yim 2020,0.0126,second_reactor_500,Second reactor,0.235,0.0247,0.0349,6.6,False
 gas,False,stated,1.2,All Yim 2020,0.0126,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0247,0.0349,6.6,False
-gas,False,stated,1.2,All Yim 2020,0.0126,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0158,0.0227,13.5,False
+gas,False,stated,1.2,All Yim 2020,0.0126,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0158,0.0227,13.5,False
 gas,False,stated,1.2,Low filling (f <= 0.11),0.0299,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0278,0.0579,27.2,False
 gas,False,stated,1.2,Low filling (f <= 0.11),0.0299,gao2015_fig5a,Gao 2015,0.425,0.0212,0.0443,58.9,False
+gas,False,stated,1.2,Low filling (f <= 0.11),0.0299,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0197,0.0618,49.3,False
 gas,False,stated,1.2,Low filling (f <= 0.11),0.0299,haimi2021_A_opt,Haimi 2021,0.412,0.0163,0.0592,33.1,False
 gas,False,stated,1.2,Low filling (f <= 0.11),0.0299,second_reactor_250,Second reactor,0.126,0.0162,0.0174,1.7,True
 gas,False,stated,1.2,Low filling (f <= 0.11),0.0299,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0162,0.0174,1.7,True
@@ -185,9 +194,10 @@ gas,False,stated,1.2,Low filling (f <= 0.11),0.0299,yim_eds_1000_left,Yim 2020 E
 gas,False,stated,1.2,Low filling (f <= 0.11),0.0299,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0191,0.0568,50.1,False
 gas,False,stated,1.2,Low filling (f <= 0.11),0.0299,yim_eds_500_left,Yim 2020 EDS,0.218,0.0271,0.036,15.7,False
 gas,False,stated,1.2,Low filling (f <= 0.11),0.0299,yim_eds_500_right,Yim 2020 EDS,0.218,0.0272,0.0357,10.8,False
-gas,False,stated,1.2,Low filling (f <= 0.11),0.0299,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0158,0.0372,31.7,False
+gas,False,stated,1.2,Low filling (f <= 0.11),0.0299,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0158,0.0372,31.7,False
 gas,False,stated,1.8,Yim 2020 EDS,0.0159,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0233,0.0417,31.5,False
 gas,False,stated,1.8,Yim 2020 EDS,0.0159,gao2015_fig5a,Gao 2015,0.425,0.0227,0.0357,20.8,False
+gas,False,stated,1.8,Yim 2020 EDS,0.0159,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0235,0.0628,38.7,False
 gas,False,stated,1.8,Yim 2020 EDS,0.0159,haimi2021_A_opt,Haimi 2021,0.412,0.0593,0.0767,11.0,False
 gas,False,stated,1.8,Yim 2020 EDS,0.0159,second_reactor_250,Second reactor,0.126,0.0194,0.0256,7.3,False
 gas,False,stated,1.8,Yim 2020 EDS,0.0159,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0194,0.0256,7.3,False
@@ -211,17 +221,19 @@ gas,False,stated,1.8,Yim 2020 EDS,0.0159,yim12_refl,Yim 2020 reflectometry,0.201
 gas,False,stated,1.8,Yim 2020 EDS,0.0159,yim13_refl,Yim 2020 reflectometry,0.199,0.0476,0.0503,1.5,True
 gas,False,stated,1.8,Yim 2020 EDS,0.0159,yim15_refl,Yim 2020 reflectometry,0.208,0.0488,0.0513,2.2,True
 gas,False,stated,1.8,Yim 2020 EDS,0.0159,yim16_refl,Yim 2020 reflectometry,0.196,0.0599,0.0603,0.3,True
-gas,False,stated,1.8,Yim 2020 EDS,0.0159,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0157,0.0272,20.7,False
+gas,False,stated,1.8,Yim 2020 EDS,0.0159,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0157,0.0272,20.7,False
 gas,False,stated,1.8,All Yim 2020,0.0126,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0233,0.0377,26.0,False
 gas,False,stated,1.8,All Yim 2020,0.0126,gao2015_fig5a,Gao 2015,0.425,0.0227,0.0312,14.7,False
+gas,False,stated,1.8,All Yim 2020,0.0126,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0235,0.0559,34.1,False
 gas,False,stated,1.8,All Yim 2020,0.0126,haimi2021_A_opt,Haimi 2021,0.412,0.0593,0.0736,9.2,False
 gas,False,stated,1.8,All Yim 2020,0.0126,second_reactor_250,Second reactor,0.126,0.0194,0.0288,10.3,False
 gas,False,stated,1.8,All Yim 2020,0.0126,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0194,0.0288,10.3,False
 gas,False,stated,1.8,All Yim 2020,0.0126,second_reactor_500,Second reactor,0.235,0.0273,0.0324,4.9,False
 gas,False,stated,1.8,All Yim 2020,0.0126,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0273,0.0324,4.9,False
-gas,False,stated,1.8,All Yim 2020,0.0126,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0157,0.0226,13.7,False
+gas,False,stated,1.8,All Yim 2020,0.0126,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0157,0.0226,13.7,False
 gas,False,stated,1.8,Low filling (f <= 0.11),0.0299,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0233,0.0484,39.5,False
 gas,False,stated,1.8,Low filling (f <= 0.11),0.0299,gao2015_fig5a,Gao 2015,0.425,0.0227,0.0487,35.1,False
+gas,False,stated,1.8,Low filling (f <= 0.11),0.0299,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0235,0.078,47.2,False
 gas,False,stated,1.8,Low filling (f <= 0.11),0.0299,haimi2021_A_opt,Haimi 2021,0.412,0.0593,0.0843,15.0,False
 gas,False,stated,1.8,Low filling (f <= 0.11),0.0299,second_reactor_250,Second reactor,0.126,0.0194,0.0196,0.3,True
 gas,False,stated,1.8,Low filling (f <= 0.11),0.0299,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0194,0.0196,0.3,True
@@ -248,245 +260,259 @@ gas,False,stated,1.8,Low filling (f <= 0.11),0.0299,yim_eds_1000_left,Yim 2020 E
 gas,False,stated,1.8,Low filling (f <= 0.11),0.0299,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0283,0.0714,35.9,False
 gas,False,stated,1.8,Low filling (f <= 0.11),0.0299,yim_eds_500_left,Yim 2020 EDS,0.218,0.0261,0.0346,17.0,False
 gas,False,stated,1.8,Low filling (f <= 0.11),0.0299,yim_eds_500_right,Yim 2020 EDS,0.218,0.0264,0.0346,11.4,False
-gas,False,stated,1.8,Low filling (f <= 0.11),0.0299,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0157,0.0377,33.2,False
-gas,True,15um,1.2,Yim 2020 EDS,0.1,gao2015_fig5a,Gao 2015,0.425,0.0212,0.0215,0.7,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,haimi2021_A_opt,Haimi 2021,0.412,0.012,0.0121,0.1,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,second_reactor_250,Second reactor,0.126,0.0259,0.0265,0.8,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0206,0.0233,4.3,False
-gas,True,15um,1.2,Yim 2020 EDS,0.1,second_reactor_500,Second reactor,0.235,0.0328,0.0329,0.0,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0203,0.0209,0.9,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim01_refl,Yim 2020 reflectometry,0.213,0.0396,0.0407,1.2,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim02_refl,Yim 2020 reflectometry,0.218,0.0196,0.0199,0.6,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim03_refl,Yim 2020 reflectometry,0.214,0.0112,0.0115,1.2,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim04_refl,Yim 2020 reflectometry,0.191,0.0214,0.0228,1.4,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.012,0.0124,1.4,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0104,0.0114,5.5,False
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0116,0.0122,2.0,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0092,0.0092,0.0,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0107,0.0107,0.1,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0176,0.018,2.6,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0126,0.0126,0.1,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0088,0.0093,3.1,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim09_refl,Yim 2020 reflectometry,0.049,0.0126,0.0146,1.3,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim11_refl,Yim 2020 reflectometry,0.397,0.0057,0.0066,7.1,False
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim12_refl,Yim 2020 reflectometry,0.201,0.0229,0.0234,0.5,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim13_refl,Yim 2020 reflectometry,0.199,0.0141,0.0141,0.0,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim15_refl,Yim 2020 reflectometry,0.208,0.0134,0.0142,4.9,False
-gas,True,15um,1.2,Yim 2020 EDS,0.1,yim16_refl,Yim 2020 reflectometry,0.196,0.0153,0.016,1.8,True
-gas,True,15um,1.2,Yim 2020 EDS,0.1,ylilammi2018_fig6,Ylilammi 2018,0.204,0.014,0.014,0.0,True
-gas,True,15um,1.2,All Yim 2020,0.2,gao2015_fig5a,Gao 2015,0.425,0.0212,0.0217,1.0,True
+gas,False,stated,1.8,Low filling (f <= 0.11),0.0299,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0157,0.0377,33.2,False
+gas,True,15um,1.2,Yim 2020 EDS,0.1,gao2015_fig5a,Gao 2015,0.425,0.0191,0.0191,0.0,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0108,0.0109,1.5,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,haimi2021_A_opt,Haimi 2021,0.412,0.012,0.012,0.2,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,second_reactor_250,Second reactor,0.126,0.0231,0.0241,1.2,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0198,0.0226,4.8,False
+gas,True,15um,1.2,Yim 2020 EDS,0.1,second_reactor_500,Second reactor,0.235,0.0243,0.0248,0.6,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0173,0.0179,0.9,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim01_refl,Yim 2020 reflectometry,0.213,0.0398,0.0433,3.6,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim02_refl,Yim 2020 reflectometry,0.218,0.0155,0.0159,1.0,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim03_refl,Yim 2020 reflectometry,0.214,0.0094,0.0096,1.4,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim04_refl,Yim 2020 reflectometry,0.191,0.0216,0.022,0.6,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0086,0.0087,1.1,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0091,0.0091,0.0,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0079,0.0088,6.7,False
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0078,0.008,1.1,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0094,0.01,3.9,False
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0155,0.0159,3.2,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0095,0.0095,0.0,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0075,0.0083,6.2,False
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim09_refl,Yim 2020 reflectometry,0.049,0.013,0.0147,1.1,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim11_refl,Yim 2020 reflectometry,0.397,0.0066,0.0078,5.5,False
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim12_refl,Yim 2020 reflectometry,0.201,0.0205,0.0207,0.5,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim13_refl,Yim 2020 reflectometry,0.199,0.0155,0.0194,6.3,False
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim15_refl,Yim 2020 reflectometry,0.208,0.0133,0.0149,9.1,False
+gas,True,15um,1.2,Yim 2020 EDS,0.1,yim16_refl,Yim 2020 reflectometry,0.196,0.0119,0.0123,1.8,True
+gas,True,15um,1.2,Yim 2020 EDS,0.1,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0136,0.0148,2.5,True
+gas,True,15um,1.2,All Yim 2020,0.2,gao2015_fig5a,Gao 2015,0.425,0.0191,0.0191,0.1,True
+gas,True,15um,1.2,All Yim 2020,0.2,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0108,0.0108,0.0,True
 gas,True,15um,1.2,All Yim 2020,0.2,haimi2021_A_opt,Haimi 2021,0.412,0.012,0.012,0.0,True
-gas,True,15um,1.2,All Yim 2020,0.2,second_reactor_250,Second reactor,0.126,0.0259,0.0259,0.0,True
-gas,True,15um,1.2,All Yim 2020,0.2,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0206,0.0206,0.0,True
-gas,True,15um,1.2,All Yim 2020,0.2,second_reactor_500,Second reactor,0.235,0.0328,0.0328,0.0,True
-gas,True,15um,1.2,All Yim 2020,0.2,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0203,0.0203,0.0,True
-gas,True,15um,1.2,All Yim 2020,0.2,ylilammi2018_fig6,Ylilammi 2018,0.204,0.014,0.0144,0.8,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,gao2015_fig5a,Gao 2015,0.425,0.0212,0.0214,0.4,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,haimi2021_A_opt,Haimi 2021,0.412,0.012,0.0122,0.3,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,second_reactor_250,Second reactor,0.126,0.0259,0.0291,3.8,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0206,0.0232,4.1,False
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,second_reactor_500,Second reactor,0.235,0.0328,0.0344,1.1,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0203,0.0207,0.6,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim01_refl,Yim 2020 reflectometry,0.213,0.0396,0.0403,0.7,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim02_refl,Yim 2020 reflectometry,0.218,0.0196,0.0204,1.4,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim03_refl,Yim 2020 reflectometry,0.214,0.0112,0.0124,4.1,False
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim04_refl,Yim 2020 reflectometry,0.191,0.0214,0.0234,2.0,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.012,0.0132,3.7,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0104,0.0113,5.3,False
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0116,0.0136,6.1,False
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0092,0.0103,6.7,False
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0107,0.0107,0.0,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0176,0.0191,9.7,False
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0126,0.0136,4.5,False
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0088,0.0103,9.4,False
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim11_refl,Yim 2020 reflectometry,0.397,0.0057,0.0064,6.0,False
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim12_refl,Yim 2020 reflectometry,0.201,0.0229,0.0245,1.8,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim13_refl,Yim 2020 reflectometry,0.199,0.0141,0.0145,0.7,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim15_refl,Yim 2020 reflectometry,0.208,0.0134,0.0139,3.4,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim16_refl,Yim 2020 reflectometry,0.196,0.0153,0.0171,4.3,False
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0159,0.0159,0.0,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim_eds_1000_right,Yim 2020 EDS,0.397,0.018,0.0182,0.5,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim_eds_500_left,Yim 2020 EDS,0.218,0.0326,0.0352,2.8,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim_eds_500_right,Yim 2020 EDS,0.218,0.0328,0.0334,0.7,True
-gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,ylilammi2018_fig6,Ylilammi 2018,0.204,0.014,0.015,2.0,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,gao2015_fig5a,Gao 2015,0.425,0.0255,0.0256,0.3,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,haimi2021_A_opt,Haimi 2021,0.412,0.0606,0.0622,1.0,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,second_reactor_250,Second reactor,0.126,0.0257,0.0265,1.4,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0227,0.0231,0.7,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,second_reactor_500,Second reactor,0.235,0.0345,0.0346,0.1,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0239,0.0241,0.2,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim01_refl,Yim 2020 reflectometry,0.213,0.0377,0.0395,2.2,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim02_refl,Yim 2020 reflectometry,0.218,0.0209,0.0211,0.4,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim04_refl,Yim 2020 reflectometry,0.191,0.0185,0.0196,1.9,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0161,0.0163,0.8,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0506,0.0509,0.3,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0168,0.0173,1.4,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0427,0.0431,0.3,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0191,0.0191,0.0,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0239,0.0242,0.5,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0742,0.0744,0.1,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0237,0.0237,0.0,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim09_refl,Yim 2020 reflectometry,0.049,0.0126,0.0146,1.3,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim11_refl,Yim 2020 reflectometry,0.397,0.0094,0.0097,1.8,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim12_refl,Yim 2020 reflectometry,0.201,0.0919,0.0924,0.1,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim13_refl,Yim 2020 reflectometry,0.199,0.0399,0.0404,0.3,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim15_refl,Yim 2020 reflectometry,0.208,0.0501,0.0515,1.2,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,yim16_refl,Yim 2020 reflectometry,0.196,0.0602,0.0606,0.3,True
-gas,True,15um,1.8,Yim 2020 EDS,0.1,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0139,0.0139,0.0,True
-gas,True,15um,1.8,All Yim 2020,0.2,gao2015_fig5a,Gao 2015,0.425,0.0255,0.0255,0.0,True
-gas,True,15um,1.8,All Yim 2020,0.2,haimi2021_A_opt,Haimi 2021,0.412,0.0606,0.0623,1.1,True
-gas,True,15um,1.8,All Yim 2020,0.2,second_reactor_250,Second reactor,0.126,0.0257,0.0257,0.0,True
-gas,True,15um,1.8,All Yim 2020,0.2,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0227,0.0227,0.0,True
-gas,True,15um,1.8,All Yim 2020,0.2,second_reactor_500,Second reactor,0.235,0.0345,0.0345,0.0,True
-gas,True,15um,1.8,All Yim 2020,0.2,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0239,0.0239,0.0,True
-gas,True,15um,1.8,All Yim 2020,0.2,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0139,0.0143,0.8,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,gao2015_fig5a,Gao 2015,0.425,0.0255,0.0259,0.8,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,haimi2021_A_opt,Haimi 2021,0.412,0.0606,0.0622,1.0,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,second_reactor_250,Second reactor,0.126,0.0257,0.0279,3.7,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0227,0.0232,0.9,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,second_reactor_500,Second reactor,0.235,0.0345,0.035,0.4,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0239,0.0249,1.2,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim01_refl,Yim 2020 reflectometry,0.213,0.0377,0.0396,2.3,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim02_refl,Yim 2020 reflectometry,0.218,0.0209,0.0218,1.7,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim04_refl,Yim 2020 reflectometry,0.191,0.0185,0.0202,2.8,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0161,0.0169,3.1,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0506,0.0512,0.5,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0168,0.0168,0.0,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0427,0.0434,0.5,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0191,0.0194,0.6,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0239,0.0239,0.0,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0742,0.0748,0.3,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0237,0.0241,0.8,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim11_refl,Yim 2020 reflectometry,0.397,0.0094,0.0095,0.4,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim12_refl,Yim 2020 reflectometry,0.201,0.0919,0.093,0.3,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim13_refl,Yim 2020 reflectometry,0.199,0.0399,0.0413,1.0,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim15_refl,Yim 2020 reflectometry,0.208,0.0501,0.0514,1.1,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim16_refl,Yim 2020 reflectometry,0.196,0.0602,0.0608,0.4,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0176,0.0184,2.0,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0179,0.0186,1.8,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim_eds_500_left,Yim 2020 EDS,0.218,0.0313,0.0338,3.0,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim_eds_500_right,Yim 2020 EDS,0.218,0.0318,0.0324,0.7,True
-gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0139,0.015,2.4,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,gao2015_fig5a,Gao 2015,0.425,0.0209,0.0224,2.7,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,haimi2021_A_opt,Haimi 2021,0.412,0.0106,0.0106,0.1,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,second_reactor_250,Second reactor,0.126,0.0233,0.0234,0.2,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0179,0.0202,4.1,False
-gas,True,stated,1.2,Yim 2020 EDS,0.1,second_reactor_500,Second reactor,0.235,0.0322,0.0322,0.0,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0196,0.0198,0.3,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim01_refl,Yim 2020 reflectometry,0.213,0.0396,0.0418,2.3,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim02_refl,Yim 2020 reflectometry,0.218,0.019,0.019,0.0,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim03_refl,Yim 2020 reflectometry,0.214,0.0106,0.0111,1.6,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim04_refl,Yim 2020 reflectometry,0.191,0.0214,0.0217,0.3,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0094,0.0097,1.0,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0102,0.0102,0.2,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0095,0.0103,2.9,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0086,0.0097,6.9,False
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0101,0.0117,9.1,False
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0157,0.0162,3.7,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0112,0.0112,0.0,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0077,0.0091,10.5,False
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim09_refl,Yim 2020 reflectometry,0.049,0.0128,0.0153,1.6,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim11_refl,Yim 2020 reflectometry,0.397,0.0057,0.0081,17.7,False
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim12_refl,Yim 2020 reflectometry,0.201,0.0216,0.0216,0.0,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim13_refl,Yim 2020 reflectometry,0.199,0.0149,0.0165,2.9,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim15_refl,Yim 2020 reflectometry,0.208,0.0135,0.0154,10.5,False
-gas,True,stated,1.2,Yim 2020 EDS,0.1,yim16_refl,Yim 2020 reflectometry,0.196,0.0103,0.0108,1.8,True
-gas,True,stated,1.2,Yim 2020 EDS,0.1,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0139,0.0141,0.6,True
-gas,True,stated,1.2,All Yim 2020,0.0597,gao2015_fig5a,Gao 2015,0.425,0.0209,0.0221,2.2,True
-gas,True,stated,1.2,All Yim 2020,0.0597,haimi2021_A_opt,Haimi 2021,0.412,0.0106,0.0107,0.1,True
-gas,True,stated,1.2,All Yim 2020,0.0597,second_reactor_250,Second reactor,0.126,0.0233,0.0258,3.6,True
-gas,True,stated,1.2,All Yim 2020,0.0597,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0179,0.0179,0.0,True
-gas,True,stated,1.2,All Yim 2020,0.0597,second_reactor_500,Second reactor,0.235,0.0322,0.0334,1.0,True
-gas,True,stated,1.2,All Yim 2020,0.0597,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0196,0.0196,0.0,True
-gas,True,stated,1.2,All Yim 2020,0.0597,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0139,0.0144,1.0,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,gao2015_fig5a,Gao 2015,0.425,0.0209,0.0221,2.2,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,haimi2021_A_opt,Haimi 2021,0.412,0.0106,0.0107,0.1,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,second_reactor_250,Second reactor,0.126,0.0233,0.0258,3.6,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0179,0.0179,0.0,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,second_reactor_500,Second reactor,0.235,0.0322,0.0334,1.0,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0196,0.0196,0.0,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim01_refl,Yim 2020 reflectometry,0.213,0.0396,0.0414,1.9,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim02_refl,Yim 2020 reflectometry,0.218,0.019,0.0197,1.3,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim03_refl,Yim 2020 reflectometry,0.214,0.0106,0.0106,0.0,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim04_refl,Yim 2020 reflectometry,0.191,0.0214,0.0215,0.0,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0094,0.0102,3.1,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0102,0.0107,2.8,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0095,0.0095,0.0,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0086,0.0086,0.0,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0101,0.0115,7.7,False
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0157,0.0163,4.2,False
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0112,0.0113,0.6,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0077,0.0077,0.0,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim11_refl,Yim 2020 reflectometry,0.397,0.0057,0.0079,15.9,False
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim12_refl,Yim 2020 reflectometry,0.201,0.0216,0.0221,1.1,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim13_refl,Yim 2020 reflectometry,0.199,0.0149,0.0169,3.5,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim15_refl,Yim 2020 reflectometry,0.208,0.0135,0.0151,8.9,False
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim16_refl,Yim 2020 reflectometry,0.196,0.0103,0.0124,7.1,False
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0159,0.0159,0.0,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim_eds_1000_right,Yim 2020 EDS,0.397,0.018,0.0182,0.5,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim_eds_500_left,Yim 2020 EDS,0.218,0.0326,0.0352,2.8,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim_eds_500_right,Yim 2020 EDS,0.218,0.0328,0.0334,0.7,True
-gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0139,0.0144,1.0,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,gao2015_fig5a,Gao 2015,0.425,0.0249,0.025,0.2,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,haimi2021_A_opt,Haimi 2021,0.412,0.0603,0.0621,1.2,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,second_reactor_250,Second reactor,0.126,0.0231,0.0235,1.0,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0187,0.0199,5.1,False
-gas,True,stated,1.8,Yim 2020 EDS,0.1,second_reactor_500,Second reactor,0.235,0.0333,0.0333,0.0,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0221,0.0221,0.0,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim01_refl,Yim 2020 reflectometry,0.213,0.0377,0.0411,4.1,False
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim02_refl,Yim 2020 reflectometry,0.218,0.0198,0.0198,0.0,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim04_refl,Yim 2020 reflectometry,0.191,0.0184,0.0187,0.6,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0157,0.0157,0.2,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0501,0.0502,0.1,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0157,0.0186,7.4,False
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0424,0.0425,0.1,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0191,0.0203,2.6,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0231,0.0248,6.0,False
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0735,0.0735,0.0,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0236,0.0243,1.2,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim09_refl,Yim 2020 reflectometry,0.049,0.0128,0.0153,1.6,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim11_refl,Yim 2020 reflectometry,0.397,0.0098,0.0112,6.8,False
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim12_refl,Yim 2020 reflectometry,0.201,0.0905,0.0907,0.1,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim13_refl,Yim 2020 reflectometry,0.199,0.0388,0.0393,0.3,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim15_refl,Yim 2020 reflectometry,0.208,0.0496,0.0525,2.5,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,yim16_refl,Yim 2020 reflectometry,0.196,0.0592,0.0594,0.2,True
-gas,True,stated,1.8,Yim 2020 EDS,0.1,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0137,0.014,0.6,True
-gas,True,stated,1.8,All Yim 2020,0.0597,gao2015_fig5a,Gao 2015,0.425,0.0249,0.0249,0.0,True
-gas,True,stated,1.8,All Yim 2020,0.0597,haimi2021_A_opt,Haimi 2021,0.412,0.0603,0.062,1.1,True
-gas,True,stated,1.8,All Yim 2020,0.0597,second_reactor_250,Second reactor,0.126,0.0231,0.0244,2.9,True
-gas,True,stated,1.8,All Yim 2020,0.0597,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0187,0.0187,0.0,True
-gas,True,stated,1.8,All Yim 2020,0.0597,second_reactor_500,Second reactor,0.235,0.0333,0.0335,0.2,True
-gas,True,stated,1.8,All Yim 2020,0.0597,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0221,0.0225,0.6,True
-gas,True,stated,1.8,All Yim 2020,0.0597,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0137,0.0145,1.5,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,gao2015_fig5a,Gao 2015,0.425,0.0249,0.0249,0.0,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,haimi2021_A_opt,Haimi 2021,0.412,0.0603,0.062,1.1,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,second_reactor_250,Second reactor,0.126,0.0231,0.0244,2.9,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0187,0.0187,0.0,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,second_reactor_500,Second reactor,0.235,0.0333,0.0335,0.2,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0221,0.0225,0.6,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim01_refl,Yim 2020 reflectometry,0.213,0.0377,0.0412,4.2,False
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim02_refl,Yim 2020 reflectometry,0.218,0.0198,0.0201,0.4,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim04_refl,Yim 2020 reflectometry,0.191,0.0184,0.0185,0.2,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0157,0.0158,0.5,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0501,0.0503,0.1,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0157,0.0173,4.4,False
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0424,0.0424,0.0,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0191,0.0196,1.2,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0231,0.024,3.2,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0735,0.0739,0.2,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0236,0.0242,1.0,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim11_refl,Yim 2020 reflectometry,0.397,0.0098,0.0108,5.1,False
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim12_refl,Yim 2020 reflectometry,0.201,0.0905,0.0912,0.2,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim13_refl,Yim 2020 reflectometry,0.199,0.0388,0.0401,0.9,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim15_refl,Yim 2020 reflectometry,0.208,0.0496,0.0522,2.3,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim16_refl,Yim 2020 reflectometry,0.196,0.0592,0.0596,0.3,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0176,0.0184,2.0,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0179,0.0186,1.8,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim_eds_500_left,Yim 2020 EDS,0.218,0.0313,0.0338,3.0,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim_eds_500_right,Yim 2020 EDS,0.218,0.0318,0.0324,0.7,True
-gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0137,0.0145,1.5,True
+gas,True,15um,1.2,All Yim 2020,0.2,second_reactor_250,Second reactor,0.126,0.0231,0.0231,0.0,True
+gas,True,15um,1.2,All Yim 2020,0.2,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0198,0.0198,0.0,True
+gas,True,15um,1.2,All Yim 2020,0.2,second_reactor_500,Second reactor,0.235,0.0243,0.0243,0.0,True
+gas,True,15um,1.2,All Yim 2020,0.2,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0173,0.0173,0.0,True
+gas,True,15um,1.2,All Yim 2020,0.2,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0136,0.0136,0.0,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,gao2015_fig5a,Gao 2015,0.425,0.0191,0.0192,0.2,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0108,0.0109,1.4,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,haimi2021_A_opt,Haimi 2021,0.412,0.012,0.0121,0.4,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,second_reactor_250,Second reactor,0.126,0.0231,0.0244,1.7,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0198,0.0222,4.0,False
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,second_reactor_500,Second reactor,0.235,0.0243,0.025,0.8,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0173,0.0178,0.8,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim01_refl,Yim 2020 reflectometry,0.213,0.0398,0.0431,3.4,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim02_refl,Yim 2020 reflectometry,0.218,0.0155,0.0166,2.4,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim03_refl,Yim 2020 reflectometry,0.214,0.0094,0.0094,0.0,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim04_refl,Yim 2020 reflectometry,0.191,0.0216,0.0228,1.6,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0086,0.0102,10.1,False
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0091,0.0094,2.0,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0079,0.0091,8.5,False
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0078,0.0078,0.0,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0094,0.0105,6.4,False
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0155,0.0163,6.4,False
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0095,0.0106,6.3,False
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0075,0.0075,0.0,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim11_refl,Yim 2020 reflectometry,0.397,0.0066,0.0077,5.0,False
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim12_refl,Yim 2020 reflectometry,0.201,0.0205,0.0216,2.6,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim13_refl,Yim 2020 reflectometry,0.199,0.0155,0.0183,4.8,False
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim15_refl,Yim 2020 reflectometry,0.208,0.0133,0.0148,8.3,False
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim16_refl,Yim 2020 reflectometry,0.196,0.0119,0.0135,7.4,False
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0154,0.0154,0.0,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0141,0.0144,1.2,True
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim_eds_500_left,Yim 2020 EDS,0.218,0.0237,0.0262,4.1,False
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,yim_eds_500_right,Yim 2020 EDS,0.218,0.0239,0.0266,5.0,False
+gas,True,15um,1.2,Low filling (f <= 0.11),0.0597,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0136,0.0142,1.1,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,gao2015_fig5a,Gao 2015,0.425,0.0216,0.0216,0.0,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0108,0.0114,3.2,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,haimi2021_A_opt,Haimi 2021,0.412,0.0599,0.0621,1.5,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,second_reactor_250,Second reactor,0.126,0.0237,0.0237,0.0,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.022,0.022,0.0,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,second_reactor_500,Second reactor,0.235,0.0266,0.0266,0.0,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.021,0.021,0.0,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim01_refl,Yim 2020 reflectometry,0.213,0.0379,0.045,8.2,False
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim02_refl,Yim 2020 reflectometry,0.218,0.0163,0.0163,0.0,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim04_refl,Yim 2020 reflectometry,0.191,0.0185,0.0185,0.0,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.015,0.0152,0.5,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.05,0.05,0.0,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0153,0.0174,5.6,False
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0422,0.0422,0.0,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0188,0.0197,2.8,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.023,0.0241,4.3,False
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0735,0.0735,0.0,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0237,0.0243,1.1,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim09_refl,Yim 2020 reflectometry,0.049,0.013,0.0158,1.7,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim11_refl,Yim 2020 reflectometry,0.397,0.0121,0.0164,15.6,False
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim12_refl,Yim 2020 reflectometry,0.201,0.0911,0.0911,0.0,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim13_refl,Yim 2020 reflectometry,0.199,0.0399,0.0399,0.0,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim15_refl,Yim 2020 reflectometry,0.208,0.0498,0.0523,2.2,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,yim16_refl,Yim 2020 reflectometry,0.196,0.0595,0.0595,0.0,True
+gas,True,15um,1.8,Yim 2020 EDS,0.2,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0135,0.0135,0.0,True
+gas,True,15um,1.8,All Yim 2020,0.0597,gao2015_fig5a,Gao 2015,0.425,0.0216,0.022,0.9,True
+gas,True,15um,1.8,All Yim 2020,0.0597,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0108,0.0109,0.6,True
+gas,True,15um,1.8,All Yim 2020,0.0597,haimi2021_A_opt,Haimi 2021,0.412,0.0599,0.062,1.5,True
+gas,True,15um,1.8,All Yim 2020,0.0597,second_reactor_250,Second reactor,0.126,0.0237,0.0252,2.9,True
+gas,True,15um,1.8,All Yim 2020,0.0597,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.022,0.0223,0.7,True
+gas,True,15um,1.8,All Yim 2020,0.0597,second_reactor_500,Second reactor,0.235,0.0266,0.0287,2.4,True
+gas,True,15um,1.8,All Yim 2020,0.0597,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.021,0.0223,1.9,True
+gas,True,15um,1.8,All Yim 2020,0.0597,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0135,0.014,1.1,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,gao2015_fig5a,Gao 2015,0.425,0.0216,0.022,0.9,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0108,0.0109,0.6,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,haimi2021_A_opt,Haimi 2021,0.412,0.0599,0.062,1.5,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,second_reactor_250,Second reactor,0.126,0.0237,0.0252,2.9,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.022,0.0223,0.7,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,second_reactor_500,Second reactor,0.235,0.0266,0.0287,2.4,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.021,0.0223,1.9,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim01_refl,Yim 2020 reflectometry,0.213,0.0379,0.0433,6.4,False
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim02_refl,Yim 2020 reflectometry,0.218,0.0163,0.0177,3.1,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim04_refl,Yim 2020 reflectometry,0.191,0.0185,0.0196,2.4,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.015,0.0153,0.8,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.05,0.0504,0.3,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0153,0.0163,2.6,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0422,0.0425,0.2,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0188,0.019,0.8,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.023,0.0235,1.9,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0735,0.074,0.2,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0237,0.0238,0.2,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim11_refl,Yim 2020 reflectometry,0.397,0.0121,0.0157,13.3,False
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim12_refl,Yim 2020 reflectometry,0.201,0.0911,0.092,0.2,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim13_refl,Yim 2020 reflectometry,0.199,0.0399,0.0405,0.4,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim15_refl,Yim 2020 reflectometry,0.208,0.0498,0.0519,1.8,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim16_refl,Yim 2020 reflectometry,0.196,0.0595,0.0599,0.4,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0158,0.016,0.8,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0131,0.0133,1.0,True
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim_eds_500_left,Yim 2020 EDS,0.218,0.0228,0.0251,4.4,False
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,yim_eds_500_right,Yim 2020 EDS,0.218,0.0231,0.0258,5.3,False
+gas,True,15um,1.8,Low filling (f <= 0.11),0.0597,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0135,0.014,1.1,True
+gas,True,stated,1.2,Yim 2020 EDS,0.1,gao2015_fig5a,Gao 2015,0.425,0.0188,0.0195,1.4,True
+gas,True,stated,1.2,Yim 2020 EDS,0.1,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0108,0.0109,1.5,True
+gas,True,stated,1.2,Yim 2020 EDS,0.1,haimi2021_A_opt,Haimi 2021,0.412,0.0109,0.0109,0.1,True
+gas,True,stated,1.2,Yim 2020 EDS,0.1,second_reactor_250,Second reactor,0.126,0.0198,0.0217,3.2,True
+gas,True,stated,1.2,Yim 2020 EDS,0.1,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0169,0.0194,4.8,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,second_reactor_500,Second reactor,0.235,0.0237,0.024,0.3,True
+gas,True,stated,1.2,Yim 2020 EDS,0.1,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0171,0.0171,0.0,True
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim01_refl,Yim 2020 reflectometry,0.213,0.0397,0.0465,6.9,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim02_refl,Yim 2020 reflectometry,0.218,0.0153,0.0153,0.0,True
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim03_refl,Yim 2020 reflectometry,0.214,0.0103,0.0123,10.4,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim04_refl,Yim 2020 reflectometry,0.191,0.0236,0.0253,1.9,True
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0084,0.0097,5.6,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0097,0.0122,13.2,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0079,0.0098,8.2,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.007,0.0128,35.9,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0097,0.0157,28.4,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0161,0.0172,7.7,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0099,0.012,11.3,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0072,0.0117,28.4,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim09_refl,Yim 2020 reflectometry,0.049,0.0133,0.0151,1.1,True
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim11_refl,Yim 2020 reflectometry,0.397,0.0064,0.0088,10.2,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim12_refl,Yim 2020 reflectometry,0.201,0.021,0.0222,3.1,True
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim13_refl,Yim 2020 reflectometry,0.199,0.0168,0.0247,11.0,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim15_refl,Yim 2020 reflectometry,0.208,0.0134,0.0169,18.1,False
+gas,True,stated,1.2,Yim 2020 EDS,0.1,yim16_refl,Yim 2020 reflectometry,0.196,0.0077,0.0077,0.0,True
+gas,True,stated,1.2,Yim 2020 EDS,0.1,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0138,0.0144,1.0,True
+gas,True,stated,1.2,All Yim 2020,0.0252,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0228,0.0256,3.8,True
+gas,True,stated,1.2,All Yim 2020,0.0252,gao2015_fig5a,Gao 2015,0.425,0.0188,0.0189,0.3,True
+gas,True,stated,1.2,All Yim 2020,0.0252,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0108,0.011,1.7,True
+gas,True,stated,1.2,All Yim 2020,0.0252,haimi2021_A_opt,Haimi 2021,0.412,0.0109,0.0113,1.3,True
+gas,True,stated,1.2,All Yim 2020,0.0252,second_reactor_250,Second reactor,0.126,0.0198,0.0252,8.5,False
+gas,True,stated,1.2,All Yim 2020,0.0252,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0169,0.0228,10.6,False
+gas,True,stated,1.2,All Yim 2020,0.0252,second_reactor_500,Second reactor,0.235,0.0237,0.0253,1.9,True
+gas,True,stated,1.2,All Yim 2020,0.0252,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0171,0.0177,0.9,True
+gas,True,stated,1.2,All Yim 2020,0.0252,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0138,0.0152,2.3,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,gao2015_fig5a,Gao 2015,0.425,0.0188,0.0192,0.9,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0108,0.0109,1.4,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,haimi2021_A_opt,Haimi 2021,0.412,0.0109,0.011,0.3,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,second_reactor_250,Second reactor,0.126,0.0198,0.0198,0.0,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0169,0.0169,0.0,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,second_reactor_500,Second reactor,0.235,0.0237,0.0237,0.0,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0171,0.0172,0.1,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim01_refl,Yim 2020 reflectometry,0.213,0.0397,0.0457,6.1,False
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim02_refl,Yim 2020 reflectometry,0.218,0.0153,0.0162,1.5,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim03_refl,Yim 2020 reflectometry,0.214,0.0103,0.0118,7.9,False
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim04_refl,Yim 2020 reflectometry,0.191,0.0236,0.0244,1.0,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0084,0.0084,0.0,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0097,0.0113,8.7,False
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0079,0.0086,3.0,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.007,0.0107,25.2,False
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0097,0.0139,20.9,False
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0161,0.0162,0.1,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0099,0.0103,2.4,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0072,0.0102,20.4,False
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim11_refl,Yim 2020 reflectometry,0.397,0.0064,0.0087,9.9,False
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim12_refl,Yim 2020 reflectometry,0.201,0.021,0.0216,1.6,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim13_refl,Yim 2020 reflectometry,0.199,0.0168,0.0236,9.7,False
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim15_refl,Yim 2020 reflectometry,0.208,0.0134,0.0162,14.9,False
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim16_refl,Yim 2020 reflectometry,0.196,0.0077,0.0093,11.2,False
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0154,0.0154,0.0,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0141,0.0144,1.2,True
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim_eds_500_left,Yim 2020 EDS,0.218,0.0237,0.0262,4.1,False
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,yim_eds_500_right,Yim 2020 EDS,0.218,0.0239,0.0266,5.0,False
+gas,True,stated,1.2,Low filling (f <= 0.11),0.0597,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0138,0.0138,0.0,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,gao2015_fig5a,Gao 2015,0.425,0.0205,0.0206,0.1,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0108,0.0114,3.2,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,haimi2021_A_opt,Haimi 2021,0.412,0.0596,0.0623,1.9,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,second_reactor_250,Second reactor,0.126,0.021,0.021,0.0,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0179,0.0194,7.2,False
+gas,True,stated,1.8,Yim 2020 EDS,0.2,second_reactor_500,Second reactor,0.235,0.0249,0.0249,0.0,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0193,0.0196,0.5,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim01_refl,Yim 2020 reflectometry,0.213,0.0377,0.0489,12.4,False
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim02_refl,Yim 2020 reflectometry,0.218,0.0157,0.016,0.5,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim04_refl,Yim 2020 reflectometry,0.191,0.0203,0.0232,5.3,False
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0144,0.0176,11.8,False
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0502,0.0505,0.2,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0144,0.0218,18.1,False
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0424,0.0431,0.6,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0192,0.024,9.7,False
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0225,0.0272,16.6,False
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0732,0.0734,0.1,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0233,0.0275,7.1,False
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim09_refl,Yim 2020 reflectometry,0.049,0.0133,0.0168,2.1,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim11_refl,Yim 2020 reflectometry,0.397,0.013,0.0196,21.2,False
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim12_refl,Yim 2020 reflectometry,0.201,0.0902,0.0902,0.0,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim13_refl,Yim 2020 reflectometry,0.199,0.0406,0.0407,0.1,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim15_refl,Yim 2020 reflectometry,0.208,0.0494,0.054,4.0,False
+gas,True,stated,1.8,Yim 2020 EDS,0.2,yim16_refl,Yim 2020 reflectometry,0.196,0.0589,0.0589,0.0,True
+gas,True,stated,1.8,Yim 2020 EDS,0.2,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0137,0.0141,0.9,True
+gas,True,stated,1.8,All Yim 2020,0.0399,gao2015_fig5a,Gao 2015,0.425,0.0205,0.0207,0.4,True
+gas,True,stated,1.8,All Yim 2020,0.0399,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0108,0.0109,0.5,True
+gas,True,stated,1.8,All Yim 2020,0.0399,haimi2021_A_opt,Haimi 2021,0.412,0.0596,0.062,1.7,True
+gas,True,stated,1.8,All Yim 2020,0.0399,second_reactor_250,Second reactor,0.126,0.021,0.0233,5.6,False
+gas,True,stated,1.8,All Yim 2020,0.0399,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0179,0.0213,14.9,False
+gas,True,stated,1.8,All Yim 2020,0.0399,second_reactor_500,Second reactor,0.235,0.0249,0.0269,2.5,True
+gas,True,stated,1.8,All Yim 2020,0.0399,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0193,0.0202,1.4,True
+gas,True,stated,1.8,All Yim 2020,0.0399,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0137,0.0144,1.6,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,gao2015_fig5a,Gao 2015,0.425,0.0205,0.0205,0.0,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0108,0.0109,0.6,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,haimi2021_A_opt,Haimi 2021,0.412,0.0596,0.0621,1.8,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,second_reactor_250,Second reactor,0.126,0.021,0.021,0.0,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0179,0.0179,0.0,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,second_reactor_500,Second reactor,0.235,0.0249,0.0267,2.2,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0193,0.0201,1.3,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim01_refl,Yim 2020 reflectometry,0.213,0.0377,0.0469,10.5,False
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim02_refl,Yim 2020 reflectometry,0.218,0.0157,0.0162,0.9,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim04_refl,Yim 2020 reflectometry,0.191,0.0203,0.0209,1.2,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0144,0.0162,6.7,False
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0502,0.0502,0.0,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0144,0.0191,12.2,False
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0424,0.0425,0.1,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0192,0.0217,5.2,False
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0225,0.0254,10.5,False
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0732,0.0734,0.1,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0233,0.0257,4.2,False
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim11_refl,Yim 2020 reflectometry,0.397,0.013,0.0186,18.6,False
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim12_refl,Yim 2020 reflectometry,0.201,0.0902,0.0907,0.1,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim13_refl,Yim 2020 reflectometry,0.199,0.0406,0.0406,0.0,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim15_refl,Yim 2020 reflectometry,0.208,0.0494,0.0532,3.3,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim16_refl,Yim 2020 reflectometry,0.196,0.0589,0.0591,0.1,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0158,0.016,0.8,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0131,0.0133,1.0,True
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim_eds_500_left,Yim 2020 EDS,0.218,0.0228,0.0251,4.4,False
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,yim_eds_500_right,Yim 2020 EDS,0.218,0.0231,0.0258,5.3,False
+gas,True,stated,1.8,Low filling (f <= 0.11),0.0597,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0137,0.0137,0.0,True
 hydraulic,False,15um,1.2,Yim 2020 EDS,0.01,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0263,0.059,27.9,False
 hydraulic,False,15um,1.2,Yim 2020 EDS,0.01,gao2015_fig5a,Gao 2015,0.425,0.0163,0.0201,8.5,False
+hydraulic,False,15um,1.2,Yim 2020 EDS,0.01,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0184,0.0497,39.8,False
 hydraulic,False,15um,1.2,Yim 2020 EDS,0.01,haimi2021_A_opt,Haimi 2021,0.412,0.0173,0.0373,21.4,False
 hydraulic,False,15um,1.2,Yim 2020 EDS,0.01,second_reactor_250,Second reactor,0.126,0.0162,0.0251,13.2,False
 hydraulic,False,15um,1.2,Yim 2020 EDS,0.01,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0162,0.0251,13.2,False
@@ -510,17 +536,19 @@ hydraulic,False,15um,1.2,Yim 2020 EDS,0.01,yim12_refl,Yim 2020 reflectometry,0.2
 hydraulic,False,15um,1.2,Yim 2020 EDS,0.01,yim13_refl,Yim 2020 reflectometry,0.199,0.0172,0.0291,15.1,False
 hydraulic,False,15um,1.2,Yim 2020 EDS,0.01,yim15_refl,Yim 2020 reflectometry,0.208,0.0131,0.0145,8.1,False
 hydraulic,False,15um,1.2,Yim 2020 EDS,0.01,yim16_refl,Yim 2020 reflectometry,0.196,0.009,0.0129,21.3,False
-hydraulic,False,15um,1.2,Yim 2020 EDS,0.01,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0137,0.0192,10.0,False
+hydraulic,False,15um,1.2,Yim 2020 EDS,0.01,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0137,0.0192,10.0,False
 hydraulic,False,15um,1.2,All Yim 2020,0.01,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0263,0.059,27.9,False
 hydraulic,False,15um,1.2,All Yim 2020,0.01,gao2015_fig5a,Gao 2015,0.425,0.0163,0.0201,8.5,False
+hydraulic,False,15um,1.2,All Yim 2020,0.01,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0184,0.0497,39.8,False
 hydraulic,False,15um,1.2,All Yim 2020,0.01,haimi2021_A_opt,Haimi 2021,0.412,0.0173,0.0373,21.4,False
 hydraulic,False,15um,1.2,All Yim 2020,0.01,second_reactor_250,Second reactor,0.126,0.0162,0.0251,13.2,False
 hydraulic,False,15um,1.2,All Yim 2020,0.01,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0162,0.0251,13.2,False
 hydraulic,False,15um,1.2,All Yim 2020,0.01,second_reactor_500,Second reactor,0.235,0.0194,0.0321,13.2,False
 hydraulic,False,15um,1.2,All Yim 2020,0.01,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0194,0.0321,13.2,False
-hydraulic,False,15um,1.2,All Yim 2020,0.01,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0137,0.0192,10.0,False
+hydraulic,False,15um,1.2,All Yim 2020,0.01,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0137,0.0192,10.0,False
 hydraulic,False,15um,1.2,Low filling (f <= 0.11),0.02,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0263,0.0684,32.9,False
 hydraulic,False,15um,1.2,Low filling (f <= 0.11),0.02,gao2015_fig5a,Gao 2015,0.425,0.0163,0.028,21.7,False
+hydraulic,False,15um,1.2,Low filling (f <= 0.11),0.02,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0184,0.0639,49.9,False
 hydraulic,False,15um,1.2,Low filling (f <= 0.11),0.02,haimi2021_A_opt,Haimi 2021,0.412,0.0173,0.0487,28.8,False
 hydraulic,False,15um,1.2,Low filling (f <= 0.11),0.02,second_reactor_250,Second reactor,0.126,0.0162,0.0172,1.9,True
 hydraulic,False,15um,1.2,Low filling (f <= 0.11),0.02,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0162,0.0172,1.9,True
@@ -547,9 +575,10 @@ hydraulic,False,15um,1.2,Low filling (f <= 0.11),0.02,yim_eds_1000_left,Yim 2020
 hydraulic,False,15um,1.2,Low filling (f <= 0.11),0.02,yim_eds_1000_right,Yim 2020 EDS,0.397,0.019,0.0586,51.7,False
 hydraulic,False,15um,1.2,Low filling (f <= 0.11),0.02,yim_eds_500_left,Yim 2020 EDS,0.218,0.0235,0.0404,30.0,False
 hydraulic,False,15um,1.2,Low filling (f <= 0.11),0.02,yim_eds_500_right,Yim 2020 EDS,0.218,0.0227,0.0384,27.9,False
-hydraulic,False,15um,1.2,Low filling (f <= 0.11),0.02,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0137,0.0279,21.1,False
+hydraulic,False,15um,1.2,Low filling (f <= 0.11),0.02,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0137,0.0279,21.1,False
 hydraulic,False,15um,1.8,Yim 2020 EDS,0.01,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0217,0.0523,51.1,False
 hydraulic,False,15um,1.8,Yim 2020 EDS,0.01,gao2015_fig5a,Gao 2015,0.425,0.0176,0.0209,7.9,False
+hydraulic,False,15um,1.8,Yim 2020 EDS,0.01,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.022,0.0667,45.8,False
 hydraulic,False,15um,1.8,Yim 2020 EDS,0.01,haimi2021_A_opt,Haimi 2021,0.412,0.0594,0.0752,10.0,False
 hydraulic,False,15um,1.8,Yim 2020 EDS,0.01,second_reactor_250,Second reactor,0.126,0.0173,0.0263,41.8,False
 hydraulic,False,15um,1.8,Yim 2020 EDS,0.01,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0173,0.0263,41.8,False
@@ -573,17 +602,19 @@ hydraulic,False,15um,1.8,Yim 2020 EDS,0.01,yim12_refl,Yim 2020 reflectometry,0.2
 hydraulic,False,15um,1.8,Yim 2020 EDS,0.01,yim13_refl,Yim 2020 reflectometry,0.199,0.0423,0.0428,0.4,True
 hydraulic,False,15um,1.8,Yim 2020 EDS,0.01,yim15_refl,Yim 2020 reflectometry,0.208,0.0502,0.0524,1.9,True
 hydraulic,False,15um,1.8,Yim 2020 EDS,0.01,yim16_refl,Yim 2020 reflectometry,0.196,0.0585,0.0595,0.8,True
-hydraulic,False,15um,1.8,Yim 2020 EDS,0.01,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0135,0.0192,10.6,False
+hydraulic,False,15um,1.8,Yim 2020 EDS,0.01,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0135,0.0192,10.6,False
 hydraulic,False,15um,1.8,All Yim 2020,0.00796,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0217,0.0481,46.3,False
 hydraulic,False,15um,1.8,All Yim 2020,0.00796,gao2015_fig5a,Gao 2015,0.425,0.0176,0.0186,2.5,True
+hydraulic,False,15um,1.8,All Yim 2020,0.00796,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.022,0.0594,41.0,False
 hydraulic,False,15um,1.8,All Yim 2020,0.00796,haimi2021_A_opt,Haimi 2021,0.412,0.0594,0.0724,8.4,False
 hydraulic,False,15um,1.8,All Yim 2020,0.00796,second_reactor_250,Second reactor,0.126,0.0173,0.0303,56.1,False
 hydraulic,False,15um,1.8,All Yim 2020,0.00796,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0173,0.0303,56.1,False
 hydraulic,False,15um,1.8,All Yim 2020,0.00796,second_reactor_500,Second reactor,0.235,0.0212,0.0251,5.6,False
 hydraulic,False,15um,1.8,All Yim 2020,0.00796,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0212,0.0251,5.6,False
-hydraulic,False,15um,1.8,All Yim 2020,0.00796,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0135,0.0153,3.6,True
+hydraulic,False,15um,1.8,All Yim 2020,0.00796,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0135,0.0153,3.6,True
 hydraulic,False,15um,1.8,Low filling (f <= 0.11),0.02,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0217,0.0612,60.3,False
 hydraulic,False,15um,1.8,Low filling (f <= 0.11),0.02,gao2015_fig5a,Gao 2015,0.425,0.0176,0.0309,25.9,False
+hydraulic,False,15um,1.8,Low filling (f <= 0.11),0.02,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.022,0.0846,55.6,False
 hydraulic,False,15um,1.8,Low filling (f <= 0.11),0.02,haimi2021_A_opt,Haimi 2021,0.412,0.0594,0.0823,13.8,False
 hydraulic,False,15um,1.8,Low filling (f <= 0.11),0.02,second_reactor_250,Second reactor,0.126,0.0173,0.0178,3.3,True
 hydraulic,False,15um,1.8,Low filling (f <= 0.11),0.02,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0173,0.0178,3.3,True
@@ -610,9 +641,10 @@ hydraulic,False,15um,1.8,Low filling (f <= 0.11),0.02,yim_eds_1000_left,Yim 2020
 hydraulic,False,15um,1.8,Low filling (f <= 0.11),0.02,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0267,0.0778,41.6,False
 hydraulic,False,15um,1.8,Low filling (f <= 0.11),0.02,yim_eds_500_left,Yim 2020 EDS,0.218,0.0226,0.0396,33.9,False
 hydraulic,False,15um,1.8,Low filling (f <= 0.11),0.02,yim_eds_500_right,Yim 2020 EDS,0.218,0.022,0.0376,30.4,False
-hydraulic,False,15um,1.8,Low filling (f <= 0.11),0.02,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0135,0.029,23.1,False
+hydraulic,False,15um,1.8,Low filling (f <= 0.11),0.02,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0135,0.029,23.1,False
 hydraulic,False,stated,1.2,Yim 2020 EDS,0.01,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0273,0.0624,28.5,False
 hydraulic,False,stated,1.2,Yim 2020 EDS,0.01,gao2015_fig5a,Gao 2015,0.425,0.0165,0.0269,19.5,False
+hydraulic,False,stated,1.2,Yim 2020 EDS,0.01,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0184,0.0497,39.8,False
 hydraulic,False,stated,1.2,Yim 2020 EDS,0.01,haimi2021_A_opt,Haimi 2021,0.412,0.0174,0.045,28.9,False
 hydraulic,False,stated,1.2,Yim 2020 EDS,0.01,second_reactor_250,Second reactor,0.126,0.0166,0.0199,2.4,True
 hydraulic,False,stated,1.2,Yim 2020 EDS,0.01,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0166,0.0199,2.4,True
@@ -636,17 +668,19 @@ hydraulic,False,stated,1.2,Yim 2020 EDS,0.01,yim12_refl,Yim 2020 reflectometry,0
 hydraulic,False,stated,1.2,Yim 2020 EDS,0.01,yim13_refl,Yim 2020 reflectometry,0.199,0.0177,0.0396,23.1,False
 hydraulic,False,stated,1.2,Yim 2020 EDS,0.01,yim15_refl,Yim 2020 reflectometry,0.208,0.0133,0.0176,22.3,False
 hydraulic,False,stated,1.2,Yim 2020 EDS,0.01,yim16_refl,Yim 2020 reflectometry,0.196,0.0104,0.0104,0.0,True
-hydraulic,False,stated,1.2,Yim 2020 EDS,0.01,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0144,0.026,17.4,False
+hydraulic,False,stated,1.2,Yim 2020 EDS,0.01,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0144,0.026,17.4,False
 hydraulic,False,stated,1.2,All Yim 2020,0.00632,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0273,0.0538,23.4,False
 hydraulic,False,stated,1.2,All Yim 2020,0.00632,gao2015_fig5a,Gao 2015,0.425,0.0165,0.0191,5.9,False
+hydraulic,False,stated,1.2,All Yim 2020,0.00632,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0184,0.0389,30.0,False
 hydraulic,False,stated,1.2,All Yim 2020,0.00632,haimi2021_A_opt,Haimi 2021,0.412,0.0174,0.034,20.3,False
 hydraulic,False,stated,1.2,All Yim 2020,0.00632,second_reactor_250,Second reactor,0.126,0.0166,0.0276,6.9,False
 hydraulic,False,stated,1.2,All Yim 2020,0.00632,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0166,0.0276,6.9,False
 hydraulic,False,stated,1.2,All Yim 2020,0.00632,second_reactor_500,Second reactor,0.235,0.019,0.0289,10.4,False
 hydraulic,False,stated,1.2,All Yim 2020,0.00632,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.019,0.0289,10.4,False
-hydraulic,False,stated,1.2,All Yim 2020,0.00632,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0144,0.0166,4.2,False
+hydraulic,False,stated,1.2,All Yim 2020,0.00632,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0144,0.0166,4.2,False
 hydraulic,False,stated,1.2,Low filling (f <= 0.11),0.02,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0273,0.0729,33.9,False
 hydraulic,False,stated,1.2,Low filling (f <= 0.11),0.02,gao2015_fig5a,Gao 2015,0.425,0.0165,0.0405,35.9,False
+hydraulic,False,stated,1.2,Low filling (f <= 0.11),0.02,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0184,0.0639,49.9,False
 hydraulic,False,stated,1.2,Low filling (f <= 0.11),0.02,haimi2021_A_opt,Haimi 2021,0.412,0.0174,0.0608,38.0,False
 hydraulic,False,stated,1.2,Low filling (f <= 0.11),0.02,second_reactor_250,Second reactor,0.126,0.0166,0.0176,0.8,True
 hydraulic,False,stated,1.2,Low filling (f <= 0.11),0.02,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0166,0.0176,0.8,True
@@ -673,9 +707,10 @@ hydraulic,False,stated,1.2,Low filling (f <= 0.11),0.02,yim_eds_1000_left,Yim 20
 hydraulic,False,stated,1.2,Low filling (f <= 0.11),0.02,yim_eds_1000_right,Yim 2020 EDS,0.397,0.019,0.0586,51.7,False
 hydraulic,False,stated,1.2,Low filling (f <= 0.11),0.02,yim_eds_500_left,Yim 2020 EDS,0.218,0.0235,0.0404,30.0,False
 hydraulic,False,stated,1.2,Low filling (f <= 0.11),0.02,yim_eds_500_right,Yim 2020 EDS,0.218,0.0227,0.0384,27.9,False
-hydraulic,False,stated,1.2,Low filling (f <= 0.11),0.02,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0144,0.0407,30.7,False
+hydraulic,False,stated,1.2,Low filling (f <= 0.11),0.02,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0144,0.0407,30.7,False
 hydraulic,False,stated,1.8,Yim 2020 EDS,0.01,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0225,0.0555,52.4,False
 hydraulic,False,stated,1.8,Yim 2020 EDS,0.01,gao2015_fig5a,Gao 2015,0.425,0.0182,0.0281,20.0,False
+hydraulic,False,stated,1.8,Yim 2020 EDS,0.01,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.022,0.0667,45.8,False
 hydraulic,False,stated,1.8,Yim 2020 EDS,0.01,haimi2021_A_opt,Haimi 2021,0.412,0.0595,0.0792,12.2,False
 hydraulic,False,stated,1.8,Yim 2020 EDS,0.01,second_reactor_250,Second reactor,0.126,0.0177,0.0218,10.6,False
 hydraulic,False,stated,1.8,Yim 2020 EDS,0.01,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0177,0.0218,10.6,False
@@ -699,17 +734,19 @@ hydraulic,False,stated,1.8,Yim 2020 EDS,0.01,yim12_refl,Yim 2020 reflectometry,0
 hydraulic,False,stated,1.8,Yim 2020 EDS,0.01,yim13_refl,Yim 2020 reflectometry,0.199,0.0439,0.0475,2.2,True
 hydraulic,False,stated,1.8,Yim 2020 EDS,0.01,yim15_refl,Yim 2020 reflectometry,0.208,0.0498,0.0538,3.4,True
 hydraulic,False,stated,1.8,Yim 2020 EDS,0.01,yim16_refl,Yim 2020 reflectometry,0.196,0.0589,0.0589,0.0,True
-hydraulic,False,stated,1.8,Yim 2020 EDS,0.01,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0143,0.0268,19.0,False
+hydraulic,False,stated,1.8,Yim 2020 EDS,0.01,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0143,0.0268,19.0,False
 hydraulic,False,stated,1.8,All Yim 2020,0.00632,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0225,0.0472,43.0,False
 hydraulic,False,stated,1.8,All Yim 2020,0.00632,gao2015_fig5a,Gao 2015,0.425,0.0182,0.0197,3.6,True
+hydraulic,False,stated,1.8,All Yim 2020,0.00632,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.022,0.0515,35.1,False
 hydraulic,False,stated,1.8,All Yim 2020,0.00632,haimi2021_A_opt,Haimi 2021,0.412,0.0595,0.072,8.2,False
 hydraulic,False,stated,1.8,All Yim 2020,0.00632,second_reactor_250,Second reactor,0.126,0.0177,0.0289,24.5,False
 hydraulic,False,stated,1.8,All Yim 2020,0.00632,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0177,0.0289,24.5,False
 hydraulic,False,stated,1.8,All Yim 2020,0.00632,second_reactor_500,Second reactor,0.235,0.0223,0.0266,5.7,False
 hydraulic,False,stated,1.8,All Yim 2020,0.00632,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0223,0.0266,5.7,False
-hydraulic,False,stated,1.8,All Yim 2020,0.00632,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0143,0.0165,4.3,False
+hydraulic,False,stated,1.8,All Yim 2020,0.00632,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0143,0.0165,4.3,False
 hydraulic,False,stated,1.8,Low filling (f <= 0.11),0.02,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0225,0.0655,62.1,False
 hydraulic,False,stated,1.8,Low filling (f <= 0.11),0.02,gao2015_fig5a,Gao 2015,0.425,0.0182,0.0435,40.1,False
+hydraulic,False,stated,1.8,Low filling (f <= 0.11),0.02,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.022,0.0846,55.6,False
 hydraulic,False,stated,1.8,Low filling (f <= 0.11),0.02,haimi2021_A_opt,Haimi 2021,0.412,0.0595,0.0882,16.8,False
 hydraulic,False,stated,1.8,Low filling (f <= 0.11),0.02,second_reactor_250,Second reactor,0.126,0.0177,0.0187,2.8,True
 hydraulic,False,stated,1.8,Low filling (f <= 0.11),0.02,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0177,0.0187,2.8,True
@@ -736,256 +773,268 @@ hydraulic,False,stated,1.8,Low filling (f <= 0.11),0.02,yim_eds_1000_left,Yim 20
 hydraulic,False,stated,1.8,Low filling (f <= 0.11),0.02,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0267,0.0778,41.6,False
 hydraulic,False,stated,1.8,Low filling (f <= 0.11),0.02,yim_eds_500_left,Yim 2020 EDS,0.218,0.0226,0.0396,33.9,False
 hydraulic,False,stated,1.8,Low filling (f <= 0.11),0.02,yim_eds_500_right,Yim 2020 EDS,0.218,0.022,0.0376,30.4,False
-hydraulic,False,stated,1.8,Low filling (f <= 0.11),0.02,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0143,0.0417,32.5,False
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0158,0.0193,6.9,False
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,gao2015_fig5a,Gao 2015,0.425,0.023,0.023,0.0,True
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,haimi2021_A_opt,Haimi 2021,0.412,0.0113,0.0118,1.2,True
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,second_reactor_250,Second reactor,0.126,0.0268,0.0301,4.0,False
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0194,0.0237,7.6,False
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,second_reactor_500,Second reactor,0.235,0.0404,0.0419,0.8,True
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0258,0.0265,0.8,True
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim01_refl,Yim 2020 reflectometry,0.213,0.0391,0.0393,0.2,True
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim02_refl,Yim 2020 reflectometry,0.218,0.0233,0.0235,0.4,True
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim03_refl,Yim 2020 reflectometry,0.214,0.013,0.0145,4.2,False
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim04_refl,Yim 2020 reflectometry,0.191,0.0173,0.0204,3.8,True
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0142,0.0156,3.7,True
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.012,0.014,9.5,False
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0142,0.016,4.8,False
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.011,0.0122,4.2,False
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0118,0.0134,7.5,False
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0191,0.0208,10.2,False
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0135,0.0164,7.6,False
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0106,0.0125,6.3,False
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim09_refl,Yim 2020 reflectometry,0.049,0.0126,0.0146,1.3,True
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim11_refl,Yim 2020 reflectometry,0.397,0.0071,0.0076,2.0,True
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim12_refl,Yim 2020 reflectometry,0.201,0.0239,0.0265,2.7,True
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim13_refl,Yim 2020 reflectometry,0.199,0.0128,0.0131,0.6,True
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim15_refl,Yim 2020 reflectometry,0.208,0.0135,0.0139,2.4,True
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,yim16_refl,Yim 2020 reflectometry,0.196,0.0166,0.0196,6.6,False
-hydraulic,True,15um,1.2,Yim 2020 EDS,0.0299,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0161,0.0167,1.5,True
-hydraulic,True,15um,1.2,All Yim 2020,0.1,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0158,0.0585,45.1,False
-hydraulic,True,15um,1.2,All Yim 2020,0.1,gao2015_fig5a,Gao 2015,0.425,0.023,0.0232,0.4,True
-hydraulic,True,15um,1.2,All Yim 2020,0.1,haimi2021_A_opt,Haimi 2021,0.412,0.0113,0.0115,0.5,True
-hydraulic,True,15um,1.2,All Yim 2020,0.1,second_reactor_250,Second reactor,0.126,0.0268,0.0272,0.6,True
-hydraulic,True,15um,1.2,All Yim 2020,0.1,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0194,0.021,2.9,True
-hydraulic,True,15um,1.2,All Yim 2020,0.1,second_reactor_500,Second reactor,0.235,0.0404,0.0412,0.4,True
-hydraulic,True,15um,1.2,All Yim 2020,0.1,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0258,0.0258,0.0,True
-hydraulic,True,15um,1.2,All Yim 2020,0.1,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0161,0.0168,1.7,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0158,0.0193,6.9,False
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,gao2015_fig5a,Gao 2015,0.425,0.023,0.023,0.0,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,haimi2021_A_opt,Haimi 2021,0.412,0.0113,0.0118,1.2,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,second_reactor_250,Second reactor,0.126,0.0268,0.0301,4.0,False
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0194,0.0237,7.6,False
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,second_reactor_500,Second reactor,0.235,0.0404,0.0419,0.8,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0258,0.0265,0.8,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim01_refl,Yim 2020 reflectometry,0.213,0.0391,0.0393,0.2,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim02_refl,Yim 2020 reflectometry,0.218,0.0233,0.0235,0.4,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim03_refl,Yim 2020 reflectometry,0.214,0.013,0.0145,4.2,False
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim04_refl,Yim 2020 reflectometry,0.191,0.0173,0.0204,3.8,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0142,0.0156,3.7,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.012,0.014,9.5,False
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0142,0.016,4.8,False
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.011,0.0122,4.2,False
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0118,0.0134,7.5,False
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0191,0.0208,10.2,False
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0135,0.0164,7.6,False
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0106,0.0125,6.3,False
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim11_refl,Yim 2020 reflectometry,0.397,0.0071,0.0076,2.0,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim12_refl,Yim 2020 reflectometry,0.201,0.0239,0.0265,2.7,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim13_refl,Yim 2020 reflectometry,0.199,0.0128,0.0131,0.6,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim15_refl,Yim 2020 reflectometry,0.208,0.0135,0.0139,2.4,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim16_refl,Yim 2020 reflectometry,0.196,0.0166,0.0196,6.6,False
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0213,0.0216,0.3,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0249,0.0251,0.3,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim_eds_500_left,Yim 2020 EDS,0.218,0.0371,0.0389,1.9,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,yim_eds_500_right,Yim 2020 EDS,0.218,0.0362,0.0379,2.0,True
-hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0299,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0161,0.0167,1.5,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0131,0.0167,12.8,False
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,gao2015_fig5a,Gao 2015,0.425,0.0314,0.0317,0.2,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,haimi2021_A_opt,Haimi 2021,0.412,0.0619,0.0645,1.6,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,second_reactor_250,Second reactor,0.126,0.026,0.0279,3.4,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0196,0.0244,16.6,False
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,second_reactor_500,Second reactor,0.235,0.0398,0.0406,0.5,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0265,0.0285,2.2,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim01_refl,Yim 2020 reflectometry,0.213,0.0374,0.0383,1.1,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim02_refl,Yim 2020 reflectometry,0.218,0.0236,0.0248,1.9,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim03_refl,Yim 2020 reflectometry,0.214,0.015,0.016,3.6,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim04_refl,Yim 2020 reflectometry,0.191,0.0145,0.0163,3.8,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0187,0.019,0.7,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0493,0.0499,0.5,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0201,0.0205,0.9,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0416,0.042,0.4,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0187,0.0189,0.5,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0266,0.0268,0.4,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0727,0.0733,0.3,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0241,0.0241,0.0,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim09_refl,Yim 2020 reflectometry,0.049,0.0126,0.0126,0.0,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim11_refl,Yim 2020 reflectometry,0.397,0.0111,0.0111,0.0,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim12_refl,Yim 2020 reflectometry,0.201,0.0892,0.0906,0.4,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim13_refl,Yim 2020 reflectometry,0.199,0.037,0.0388,1.3,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim15_refl,Yim 2020 reflectometry,0.208,0.0514,0.0533,1.6,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim16_refl,Yim 2020 reflectometry,0.196,0.0596,0.0602,0.4,True
-hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0159,0.0166,1.5,True
-hydraulic,True,15um,1.8,All Yim 2020,0.0597,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0131,0.0169,13.6,False
-hydraulic,True,15um,1.8,All Yim 2020,0.0597,gao2015_fig5a,Gao 2015,0.425,0.0314,0.0316,0.2,True
-hydraulic,True,15um,1.8,All Yim 2020,0.0597,haimi2021_A_opt,Haimi 2021,0.412,0.0619,0.0647,1.7,True
-hydraulic,True,15um,1.8,All Yim 2020,0.0597,second_reactor_250,Second reactor,0.126,0.026,0.0267,1.3,True
-hydraulic,True,15um,1.8,All Yim 2020,0.0597,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0196,0.0221,9.2,False
-hydraulic,True,15um,1.8,All Yim 2020,0.0597,second_reactor_500,Second reactor,0.235,0.0398,0.0402,0.3,True
-hydraulic,True,15um,1.8,All Yim 2020,0.0597,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0265,0.028,1.8,True
-hydraulic,True,15um,1.8,All Yim 2020,0.0597,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0159,0.0168,2.1,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0131,0.0162,11.2,False
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,gao2015_fig5a,Gao 2015,0.425,0.0314,0.0317,0.3,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,haimi2021_A_opt,Haimi 2021,0.412,0.0619,0.0642,1.4,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,second_reactor_250,Second reactor,0.126,0.026,0.0296,6.5,False
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0196,0.0236,14.0,False
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,second_reactor_500,Second reactor,0.235,0.0398,0.0411,0.8,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0265,0.0286,2.4,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim01_refl,Yim 2020 reflectometry,0.213,0.0374,0.0379,0.6,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim02_refl,Yim 2020 reflectometry,0.218,0.0236,0.0248,1.9,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim03_refl,Yim 2020 reflectometry,0.214,0.015,0.0151,0.4,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim04_refl,Yim 2020 reflectometry,0.191,0.0145,0.0171,5.4,False
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0187,0.0188,0.3,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0493,0.0505,1.0,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0201,0.0206,1.1,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0416,0.0425,1.0,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0187,0.0195,2.5,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0266,0.0269,0.5,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0727,0.0738,0.5,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0241,0.0243,0.4,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim11_refl,Yim 2020 reflectometry,0.397,0.0111,0.0112,0.3,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim12_refl,Yim 2020 reflectometry,0.201,0.0892,0.0913,0.6,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim13_refl,Yim 2020 reflectometry,0.199,0.037,0.0395,1.8,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim15_refl,Yim 2020 reflectometry,0.208,0.0514,0.0531,1.5,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim16_refl,Yim 2020 reflectometry,0.196,0.0596,0.0606,0.7,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0243,0.0251,1.2,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0257,0.0262,0.8,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim_eds_500_left,Yim 2020 EDS,0.218,0.0356,0.0373,2.1,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,yim_eds_500_right,Yim 2020 EDS,0.218,0.0351,0.0367,2.2,True
-hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0299,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0159,0.0166,1.7,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0161,0.0202,7.3,False
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,gao2015_fig5a,Gao 2015,0.425,0.0223,0.0224,0.2,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,haimi2021_A_opt,Haimi 2021,0.412,0.0098,0.0101,1.0,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,second_reactor_250,Second reactor,0.126,0.0261,0.0274,1.7,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0186,0.0195,1.6,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,second_reactor_500,Second reactor,0.235,0.041,0.0416,0.4,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0257,0.0258,0.1,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim01_refl,Yim 2020 reflectometry,0.213,0.0389,0.0391,0.2,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim02_refl,Yim 2020 reflectometry,0.218,0.0232,0.0232,0.0,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim03_refl,Yim 2020 reflectometry,0.214,0.0129,0.0135,1.7,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim04_refl,Yim 2020 reflectometry,0.191,0.0176,0.0181,0.6,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0125,0.0139,3.9,False
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0119,0.0119,0.0,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0124,0.0135,3.5,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.01,0.0109,5.1,False
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0117,0.0117,0.0,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0171,0.0184,8.9,False
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0133,0.0133,0.0,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0093,0.0095,1.3,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim09_refl,Yim 2020 reflectometry,0.049,0.0128,0.0148,1.3,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim11_refl,Yim 2020 reflectometry,0.397,0.007,0.0089,7.7,False
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim12_refl,Yim 2020 reflectometry,0.201,0.0241,0.0241,0.0,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim13_refl,Yim 2020 reflectometry,0.199,0.0132,0.0135,0.5,True
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim15_refl,Yim 2020 reflectometry,0.208,0.0137,0.0149,6.7,False
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,yim16_refl,Yim 2020 reflectometry,0.196,0.0126,0.0153,7.7,False
-hydraulic,True,stated,1.2,Yim 2020 EDS,0.0299,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0159,0.0163,0.8,True
-hydraulic,True,stated,1.2,All Yim 2020,0.0399,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0161,0.0204,7.7,False
-hydraulic,True,stated,1.2,All Yim 2020,0.0399,gao2015_fig5a,Gao 2015,0.425,0.0223,0.0225,0.5,True
-hydraulic,True,stated,1.2,All Yim 2020,0.0399,haimi2021_A_opt,Haimi 2021,0.412,0.0098,0.01,0.7,True
-hydraulic,True,stated,1.2,All Yim 2020,0.0399,second_reactor_250,Second reactor,0.126,0.0261,0.0265,0.5,True
-hydraulic,True,stated,1.2,All Yim 2020,0.0399,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0186,0.022,5.8,False
-hydraulic,True,stated,1.2,All Yim 2020,0.0399,second_reactor_500,Second reactor,0.235,0.041,0.0414,0.2,True
-hydraulic,True,stated,1.2,All Yim 2020,0.0399,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0257,0.0258,0.1,True
-hydraulic,True,stated,1.2,All Yim 2020,0.0399,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0159,0.0159,0.0,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0161,0.0202,7.3,False
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,gao2015_fig5a,Gao 2015,0.425,0.0223,0.0224,0.2,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,haimi2021_A_opt,Haimi 2021,0.412,0.0098,0.0101,1.0,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,second_reactor_250,Second reactor,0.126,0.0261,0.0274,1.7,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0186,0.0195,1.6,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,second_reactor_500,Second reactor,0.235,0.041,0.0416,0.4,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0257,0.0258,0.1,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim01_refl,Yim 2020 reflectometry,0.213,0.0389,0.0391,0.2,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim02_refl,Yim 2020 reflectometry,0.218,0.0232,0.0232,0.0,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim03_refl,Yim 2020 reflectometry,0.214,0.0129,0.0135,1.7,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim04_refl,Yim 2020 reflectometry,0.191,0.0176,0.0181,0.6,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0125,0.0139,3.9,False
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0119,0.0119,0.0,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0124,0.0135,3.5,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.01,0.0109,5.1,False
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0117,0.0117,0.0,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0171,0.0184,8.9,False
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0133,0.0133,0.0,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0093,0.0095,1.3,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim11_refl,Yim 2020 reflectometry,0.397,0.007,0.0089,7.7,False
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim12_refl,Yim 2020 reflectometry,0.201,0.0241,0.0241,0.0,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim13_refl,Yim 2020 reflectometry,0.199,0.0132,0.0135,0.5,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim15_refl,Yim 2020 reflectometry,0.208,0.0137,0.0149,6.7,False
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim16_refl,Yim 2020 reflectometry,0.196,0.0126,0.0153,7.7,False
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0213,0.0216,0.3,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0249,0.0251,0.3,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim_eds_500_left,Yim 2020 EDS,0.218,0.0371,0.0389,1.9,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,yim_eds_500_right,Yim 2020 EDS,0.218,0.0362,0.0379,2.0,True
-hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0299,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0159,0.0163,0.8,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0132,0.0176,14.4,False
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,gao2015_fig5a,Gao 2015,0.425,0.0307,0.0308,0.1,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,haimi2021_A_opt,Haimi 2021,0.412,0.0616,0.0645,1.8,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,second_reactor_250,Second reactor,0.126,0.0248,0.0254,1.4,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0192,0.022,10.1,False
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,second_reactor_500,Second reactor,0.235,0.0397,0.0399,0.1,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.026,0.0271,1.3,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim01_refl,Yim 2020 reflectometry,0.213,0.0374,0.0389,1.9,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim02_refl,Yim 2020 reflectometry,0.218,0.0235,0.0237,0.3,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim03_refl,Yim 2020 reflectometry,0.214,0.0144,0.0167,12.6,False
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim04_refl,Yim 2020 reflectometry,0.191,0.0148,0.0148,0.0,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0177,0.0189,2.8,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0492,0.0493,0.1,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0186,0.0219,7.1,False
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0414,0.0414,0.0,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0187,0.0198,3.4,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0255,0.0275,3.3,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0723,0.0725,0.1,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.024,0.0245,0.9,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim09_refl,Yim 2020 reflectometry,0.049,0.0128,0.0128,0.0,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim11_refl,Yim 2020 reflectometry,0.397,0.0112,0.0116,1.5,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim12_refl,Yim 2020 reflectometry,0.201,0.0884,0.0891,0.2,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim13_refl,Yim 2020 reflectometry,0.199,0.0359,0.0373,1.4,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim15_refl,Yim 2020 reflectometry,0.208,0.0509,0.0541,2.7,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim16_refl,Yim 2020 reflectometry,0.196,0.0589,0.0592,0.2,True
-hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0159,0.0159,0.0,True
-hydraulic,True,stated,1.8,All Yim 2020,0.0252,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0132,0.0168,12.0,False
-hydraulic,True,stated,1.8,All Yim 2020,0.0252,gao2015_fig5a,Gao 2015,0.425,0.0307,0.0307,0.0,True
-hydraulic,True,stated,1.8,All Yim 2020,0.0252,haimi2021_A_opt,Haimi 2021,0.412,0.0616,0.0641,1.6,True
-hydraulic,True,stated,1.8,All Yim 2020,0.0252,second_reactor_250,Second reactor,0.126,0.0248,0.0273,5.1,False
-hydraulic,True,stated,1.8,All Yim 2020,0.0252,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0192,0.0211,6.9,False
-hydraulic,True,stated,1.8,All Yim 2020,0.0252,second_reactor_500,Second reactor,0.235,0.0397,0.0403,0.5,True
-hydraulic,True,stated,1.8,All Yim 2020,0.0252,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.026,0.0272,1.5,True
-hydraulic,True,stated,1.8,All Yim 2020,0.0252,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0159,0.0168,2.0,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0132,0.0171,12.8,False
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,gao2015_fig5a,Gao 2015,0.425,0.0307,0.0308,0.0,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,haimi2021_A_opt,Haimi 2021,0.412,0.0616,0.0642,1.7,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,second_reactor_250,Second reactor,0.126,0.0248,0.027,4.5,False
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0192,0.0199,2.8,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,second_reactor_500,Second reactor,0.235,0.0397,0.0402,0.4,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.026,0.0269,1.1,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim01_refl,Yim 2020 reflectometry,0.213,0.0374,0.0384,1.3,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim02_refl,Yim 2020 reflectometry,0.218,0.0235,0.0242,1.0,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim03_refl,Yim 2020 reflectometry,0.214,0.0144,0.015,3.2,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim04_refl,Yim 2020 reflectometry,0.191,0.0148,0.0152,0.9,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0177,0.0182,1.1,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0492,0.0495,0.3,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0186,0.0212,5.6,False
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0414,0.0416,0.3,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0187,0.0198,3.4,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0255,0.0271,2.6,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0723,0.0728,0.3,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.024,0.0243,0.6,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim11_refl,Yim 2020 reflectometry,0.397,0.0112,0.0114,0.6,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim12_refl,Yim 2020 reflectometry,0.201,0.0884,0.0895,0.3,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim13_refl,Yim 2020 reflectometry,0.199,0.0359,0.0376,1.7,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim15_refl,Yim 2020 reflectometry,0.208,0.0509,0.0538,2.5,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim16_refl,Yim 2020 reflectometry,0.196,0.0589,0.0594,0.4,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0243,0.0251,1.2,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0257,0.0262,0.8,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim_eds_500_left,Yim 2020 EDS,0.218,0.0356,0.0373,2.1,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,yim_eds_500_right,Yim 2020 EDS,0.218,0.0351,0.0367,2.2,True
-hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0299,ylilammi2018_fig6,Ylilammi 2018,0.204,0.0159,0.0161,0.5,True
+hydraulic,False,stated,1.8,Low filling (f <= 0.11),0.02,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0143,0.0417,32.5,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0174,0.0249,11.6,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,gao2015_fig5a,Gao 2015,0.425,0.0213,0.0216,0.4,True
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0102,0.0106,4.2,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,haimi2021_A_opt,Haimi 2021,0.412,0.0109,0.0114,1.3,True
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,second_reactor_250,Second reactor,0.126,0.0219,0.0266,6.8,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0185,0.0231,7.8,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,second_reactor_500,Second reactor,0.235,0.0311,0.0316,0.4,True
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.022,0.0222,0.3,True
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim01_refl,Yim 2020 reflectometry,0.213,0.0395,0.0417,2.3,True
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim02_refl,Yim 2020 reflectometry,0.218,0.0172,0.0177,1.2,True
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim03_refl,Yim 2020 reflectometry,0.214,0.0099,0.01,0.4,True
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim04_refl,Yim 2020 reflectometry,0.191,0.0176,0.0177,0.1,True
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0093,0.0105,7.5,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0089,0.0099,6.3,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0086,0.0108,13.5,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0081,0.009,6.2,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.01,0.01,0.0,True
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0151,0.0171,14.1,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0098,0.0108,5.4,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.008,0.0092,8.0,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim09_refl,Yim 2020 reflectometry,0.049,0.0126,0.0132,0.4,True
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim11_refl,Yim 2020 reflectometry,0.397,0.006,0.0074,10.0,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim12_refl,Yim 2020 reflectometry,0.201,0.0205,0.0221,4.0,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim13_refl,Yim 2020 reflectometry,0.199,0.0141,0.0164,4.3,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim15_refl,Yim 2020 reflectometry,0.208,0.0134,0.0143,4.9,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,yim16_refl,Yim 2020 reflectometry,0.196,0.0117,0.0141,7.6,False
+hydraulic,True,15um,1.2,Yim 2020 EDS,0.0399,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0157,0.0162,1.2,True
+hydraulic,True,15um,1.2,All Yim 2020,0.0597,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0174,0.0253,12.1,False
+hydraulic,True,15um,1.2,All Yim 2020,0.0597,gao2015_fig5a,Gao 2015,0.425,0.0213,0.0217,0.6,True
+hydraulic,True,15um,1.2,All Yim 2020,0.0597,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0102,0.011,7.9,False
+hydraulic,True,15um,1.2,All Yim 2020,0.0597,haimi2021_A_opt,Haimi 2021,0.412,0.0109,0.0112,0.7,True
+hydraulic,True,15um,1.2,All Yim 2020,0.0597,second_reactor_250,Second reactor,0.126,0.0219,0.0248,4.4,False
+hydraulic,True,15um,1.2,All Yim 2020,0.0597,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0185,0.0209,4.3,False
+hydraulic,True,15um,1.2,All Yim 2020,0.0597,second_reactor_500,Second reactor,0.235,0.0311,0.0317,0.4,True
+hydraulic,True,15um,1.2,All Yim 2020,0.0597,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.022,0.0223,0.4,True
+hydraulic,True,15um,1.2,All Yim 2020,0.0597,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0157,0.0158,0.3,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0174,0.0242,10.7,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,gao2015_fig5a,Gao 2015,0.425,0.0213,0.0214,0.1,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0102,0.0107,5.0,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,haimi2021_A_opt,Haimi 2021,0.412,0.0109,0.0116,1.6,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,second_reactor_250,Second reactor,0.126,0.0219,0.028,8.6,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0185,0.0255,11.2,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,second_reactor_500,Second reactor,0.235,0.0311,0.0318,0.5,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.022,0.0227,1.0,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim01_refl,Yim 2020 reflectometry,0.213,0.0395,0.0413,1.9,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim02_refl,Yim 2020 reflectometry,0.218,0.0172,0.0183,2.2,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim03_refl,Yim 2020 reflectometry,0.214,0.0099,0.0107,3.3,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim04_refl,Yim 2020 reflectometry,0.191,0.0176,0.0193,2.0,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0093,0.0114,12.4,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0089,0.0112,13.5,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0086,0.0117,18.2,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0081,0.0089,5.1,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.01,0.0104,2.4,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0151,0.0177,18.6,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0098,0.0127,15.3,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.008,0.009,6.6,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim11_refl,Yim 2020 reflectometry,0.397,0.006,0.0073,9.5,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim12_refl,Yim 2020 reflectometry,0.201,0.0205,0.0235,7.1,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim13_refl,Yim 2020 reflectometry,0.199,0.0141,0.016,3.7,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim15_refl,Yim 2020 reflectometry,0.208,0.0134,0.014,3.3,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim16_refl,Yim 2020 reflectometry,0.196,0.0117,0.0162,13.1,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0153,0.0158,2.0,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim_eds_1000_right,Yim 2020 EDS,0.397,0.016,0.0161,0.3,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim_eds_500_left,Yim 2020 EDS,0.218,0.0261,0.0288,5.5,False
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,yim_eds_500_right,Yim 2020 EDS,0.218,0.0262,0.0281,3.6,True
+hydraulic,True,15um,1.2,Low filling (f <= 0.11),0.0252,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0157,0.0166,2.1,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0152,0.0213,14.9,False
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,gao2015_fig5a,Gao 2015,0.425,0.0262,0.0267,0.9,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0093,0.0093,0.0,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,haimi2021_A_opt,Haimi 2021,0.412,0.0609,0.0635,1.6,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,second_reactor_250,Second reactor,0.126,0.0213,0.0247,9.6,False
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0188,0.0236,19.2,False
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,second_reactor_500,Second reactor,0.235,0.0318,0.0334,1.5,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0226,0.025,3.2,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim01_refl,Yim 2020 reflectometry,0.213,0.0377,0.0422,5.5,False
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim02_refl,Yim 2020 reflectometry,0.218,0.0173,0.0181,1.6,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim03_refl,Yim 2020 reflectometry,0.214,0.013,0.0146,19.6,False
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim04_refl,Yim 2020 reflectometry,0.191,0.0148,0.0149,0.1,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0171,0.0173,0.5,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0487,0.0492,0.4,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0183,0.0204,4.6,False
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.041,0.0412,0.1,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.018,0.019,3.2,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0253,0.0265,2.1,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0718,0.0723,0.3,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0237,0.0241,0.8,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim09_refl,Yim 2020 reflectometry,0.049,0.0126,0.0132,0.4,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim11_refl,Yim 2020 reflectometry,0.397,0.0106,0.0131,10.6,False
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim12_refl,Yim 2020 reflectometry,0.201,0.0882,0.0893,0.3,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim13_refl,Yim 2020 reflectometry,0.199,0.0369,0.0377,0.6,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim15_refl,Yim 2020 reflectometry,0.208,0.051,0.0538,2.4,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,yim16_refl,Yim 2020 reflectometry,0.196,0.0587,0.0592,0.4,True
+hydraulic,True,15um,1.8,Yim 2020 EDS,0.0399,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0155,0.016,1.2,True
+hydraulic,True,15um,1.8,All Yim 2020,0.0252,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0152,0.0206,13.4,False
+hydraulic,True,15um,1.8,All Yim 2020,0.0252,gao2015_fig5a,Gao 2015,0.425,0.0262,0.0272,1.6,True
+hydraulic,True,15um,1.8,All Yim 2020,0.0252,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0093,0.01,8.9,False
+hydraulic,True,15um,1.8,All Yim 2020,0.0252,haimi2021_A_opt,Haimi 2021,0.412,0.0609,0.0633,1.5,True
+hydraulic,True,15um,1.8,All Yim 2020,0.0252,second_reactor_250,Second reactor,0.126,0.0213,0.0261,13.3,False
+hydraulic,True,15um,1.8,All Yim 2020,0.0252,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0188,0.0239,20.2,False
+hydraulic,True,15um,1.8,All Yim 2020,0.0252,second_reactor_500,Second reactor,0.235,0.0318,0.0339,1.9,True
+hydraulic,True,15um,1.8,All Yim 2020,0.0252,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0226,0.0254,3.9,False
+hydraulic,True,15um,1.8,All Yim 2020,0.0252,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0155,0.0164,2.1,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0152,0.0206,13.4,False
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,gao2015_fig5a,Gao 2015,0.425,0.0262,0.0272,1.6,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0093,0.01,8.9,False
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,haimi2021_A_opt,Haimi 2021,0.412,0.0609,0.0633,1.5,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,second_reactor_250,Second reactor,0.126,0.0213,0.0261,13.3,False
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0188,0.0239,20.2,False
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,second_reactor_500,Second reactor,0.235,0.0318,0.0339,1.9,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0226,0.0254,3.9,False
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim01_refl,Yim 2020 reflectometry,0.213,0.0377,0.0412,4.3,False
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim02_refl,Yim 2020 reflectometry,0.218,0.0173,0.0189,3.2,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim03_refl,Yim 2020 reflectometry,0.214,0.013,0.0132,2.5,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim04_refl,Yim 2020 reflectometry,0.191,0.0148,0.0162,3.7,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0171,0.0172,0.2,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0487,0.0493,0.5,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0183,0.0191,1.9,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.041,0.0415,0.4,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.018,0.018,0.0,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0253,0.0257,0.8,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0718,0.0727,0.5,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0237,0.0237,0.0,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim11_refl,Yim 2020 reflectometry,0.397,0.0106,0.0121,6.7,False
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim12_refl,Yim 2020 reflectometry,0.201,0.0882,0.0901,0.5,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim13_refl,Yim 2020 reflectometry,0.199,0.0369,0.0389,1.5,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim15_refl,Yim 2020 reflectometry,0.208,0.051,0.0533,2.0,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim16_refl,Yim 2020 reflectometry,0.196,0.0587,0.0595,0.6,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0165,0.0171,2.2,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0158,0.0161,1.3,True
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim_eds_500_left,Yim 2020 EDS,0.218,0.0251,0.0276,5.9,False
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,yim_eds_500_right,Yim 2020 EDS,0.218,0.0254,0.0272,3.8,False
+hydraulic,True,15um,1.8,Low filling (f <= 0.11),0.0252,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0155,0.0164,2.1,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0175,0.0261,12.9,False
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,gao2015_fig5a,Gao 2015,0.425,0.0206,0.0218,2.3,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0102,0.0106,4.2,False
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,haimi2021_A_opt,Haimi 2021,0.412,0.0097,0.0097,0.0,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,second_reactor_250,Second reactor,0.126,0.0211,0.0228,3.1,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0177,0.0209,5.7,False
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,second_reactor_500,Second reactor,0.235,0.0308,0.0312,0.3,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.022,0.0221,0.2,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim01_refl,Yim 2020 reflectometry,0.213,0.0396,0.0432,3.8,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim02_refl,Yim 2020 reflectometry,0.218,0.0172,0.0172,0.0,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim03_refl,Yim 2020 reflectometry,0.214,0.01,0.011,5.7,False
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim04_refl,Yim 2020 reflectometry,0.191,0.0196,0.0213,1.8,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0084,0.0084,0.0,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0095,0.0111,9.0,False
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0084,0.0085,0.9,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0075,0.01,16.7,False
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0101,0.0142,20.1,False
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0154,0.0155,0.6,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0101,0.0117,8.5,False
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0071,0.0096,17.5,False
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim09_refl,Yim 2020 reflectometry,0.049,0.013,0.0132,0.1,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim11_refl,Yim 2020 reflectometry,0.397,0.0063,0.0092,12.2,False
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim12_refl,Yim 2020 reflectometry,0.201,0.0211,0.0225,3.4,True
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim13_refl,Yim 2020 reflectometry,0.199,0.0151,0.0209,9.4,False
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim15_refl,Yim 2020 reflectometry,0.208,0.0134,0.0158,13.5,False
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,yim16_refl,Yim 2020 reflectometry,0.196,0.0074,0.0095,14.5,False
+hydraulic,True,stated,1.2,Yim 2020 EDS,0.0399,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0157,0.0157,0.0,True
+hydraulic,True,stated,1.2,All Yim 2020,0.0252,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0175,0.0254,12.0,False
+hydraulic,True,stated,1.2,All Yim 2020,0.0252,gao2015_fig5a,Gao 2015,0.425,0.0206,0.0213,1.3,True
+hydraulic,True,stated,1.2,All Yim 2020,0.0252,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0102,0.0107,5.0,False
+hydraulic,True,stated,1.2,All Yim 2020,0.0252,haimi2021_A_opt,Haimi 2021,0.412,0.0097,0.0099,0.7,True
+hydraulic,True,stated,1.2,All Yim 2020,0.0252,second_reactor_250,Second reactor,0.126,0.0211,0.0234,4.1,False
+hydraulic,True,stated,1.2,All Yim 2020,0.0252,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0177,0.0204,4.8,False
+hydraulic,True,stated,1.2,All Yim 2020,0.0252,second_reactor_500,Second reactor,0.235,0.0308,0.0309,0.1,True
+hydraulic,True,stated,1.2,All Yim 2020,0.0252,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.022,0.022,0.0,True
+hydraulic,True,stated,1.2,All Yim 2020,0.0252,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0157,0.0157,0.0,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0175,0.0254,12.0,False
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,gao2015_fig5a,Gao 2015,0.425,0.0206,0.0213,1.3,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0102,0.0107,5.0,False
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,haimi2021_A_opt,Haimi 2021,0.412,0.0097,0.0099,0.7,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,second_reactor_250,Second reactor,0.126,0.0211,0.0234,4.1,False
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0177,0.0204,4.8,False
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,second_reactor_500,Second reactor,0.235,0.0308,0.0309,0.1,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.022,0.022,0.0,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim01_refl,Yim 2020 reflectometry,0.213,0.0396,0.0427,3.2,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim02_refl,Yim 2020 reflectometry,0.218,0.0172,0.0174,0.2,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim03_refl,Yim 2020 reflectometry,0.214,0.01,0.0111,6.4,False
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim04_refl,Yim 2020 reflectometry,0.191,0.0196,0.0196,0.0,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0084,0.0089,2.1,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0095,0.0096,0.7,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0084,0.0084,0.0,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0075,0.0086,8.1,False
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0101,0.0122,11.3,False
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0154,0.0155,1.2,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0101,0.0101,0.0,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0071,0.0078,4.9,False
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim11_refl,Yim 2020 reflectometry,0.397,0.0063,0.0088,10.6,False
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim12_refl,Yim 2020 reflectometry,0.201,0.0211,0.0211,0.1,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim13_refl,Yim 2020 reflectometry,0.199,0.0151,0.02,8.2,False
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim15_refl,Yim 2020 reflectometry,0.208,0.0134,0.0153,10.6,False
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim16_refl,Yim 2020 reflectometry,0.196,0.0074,0.0106,21.1,False
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0153,0.0158,2.0,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim_eds_1000_right,Yim 2020 EDS,0.397,0.016,0.0161,0.3,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim_eds_500_left,Yim 2020 EDS,0.218,0.0261,0.0288,5.5,False
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,yim_eds_500_right,Yim 2020 EDS,0.218,0.0262,0.0281,3.6,True
+hydraulic,True,stated,1.2,Low filling (f <= 0.11),0.0252,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0157,0.0157,0.0,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0153,0.0225,18.3,False
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,gao2015_fig5a,Gao 2015,0.425,0.0254,0.0254,0.0,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0093,0.0093,0.0,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,haimi2021_A_opt,Haimi 2021,0.412,0.0606,0.0634,1.9,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,second_reactor_250,Second reactor,0.126,0.0205,0.0219,4.8,False
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0189,0.0213,9.3,False
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,second_reactor_500,Second reactor,0.235,0.0312,0.0323,1.0,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0223,0.0235,1.8,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim01_refl,Yim 2020 reflectometry,0.213,0.0378,0.0447,8.0,False
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim02_refl,Yim 2020 reflectometry,0.218,0.0172,0.0173,0.3,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim03_refl,Yim 2020 reflectometry,0.214,0.0129,0.0181,59.0,False
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim04_refl,Yim 2020 reflectometry,0.191,0.0165,0.018,3.5,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0159,0.0189,10.2,False
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0489,0.0493,0.4,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0168,0.0234,14.5,False
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0411,0.0416,0.4,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0183,0.0226,12.2,False
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0242,0.0286,7.3,False
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0719,0.072,0.0,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0232,0.0266,5.9,False
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim09_refl,Yim 2020 reflectometry,0.049,0.013,0.0132,0.1,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim11_refl,Yim 2020 reflectometry,0.397,0.0111,0.0158,18.3,False
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim12_refl,Yim 2020 reflectometry,0.201,0.088,0.0882,0.0,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim13_refl,Yim 2020 reflectometry,0.199,0.0375,0.0377,0.2,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim15_refl,Yim 2020 reflectometry,0.208,0.0505,0.0551,3.9,False
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,yim16_refl,Yim 2020 reflectometry,0.196,0.0585,0.0586,0.1,True
+hydraulic,True,stated,1.8,Yim 2020 EDS,0.0399,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0155,0.0156,0.3,True
+hydraulic,True,stated,1.8,All Yim 2020,0.02,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0153,0.0213,15.6,False
+hydraulic,True,stated,1.8,All Yim 2020,0.02,gao2015_fig5a,Gao 2015,0.425,0.0254,0.0257,0.4,True
+hydraulic,True,stated,1.8,All Yim 2020,0.02,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0093,0.01,9.0,False
+hydraulic,True,stated,1.8,All Yim 2020,0.02,haimi2021_A_opt,Haimi 2021,0.412,0.0606,0.0631,1.7,True
+hydraulic,True,stated,1.8,All Yim 2020,0.02,second_reactor_250,Second reactor,0.126,0.0205,0.0232,9.1,False
+hydraulic,True,stated,1.8,All Yim 2020,0.02,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0189,0.0208,7.3,False
+hydraulic,True,stated,1.8,All Yim 2020,0.02,second_reactor_500,Second reactor,0.235,0.0312,0.0325,1.2,True
+hydraulic,True,stated,1.8,All Yim 2020,0.02,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0223,0.0238,2.3,True
+hydraulic,True,stated,1.8,All Yim 2020,0.02,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0155,0.0166,2.5,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,arts2019_tma_220C,Arts 2019 (220 C),0.184,0.0153,0.0217,16.6,False
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,gao2015_fig5a,Gao 2015,0.425,0.0254,0.0255,0.2,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,haimi2021_A_epma,Haimi 2021 EPMA (same specimen),0.4,0.0093,0.01,8.9,False
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,haimi2021_A_opt,Haimi 2021,0.412,0.0606,0.0632,1.8,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,second_reactor_250,Second reactor,0.126,0.0205,0.0223,6.3,False
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,second_reactor_250_gpc0104,Second reactor (film from 0.104 nm per cycle),0.104,0.0189,0.0201,5.0,False
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,second_reactor_500,Second reactor,0.235,0.0312,0.0324,1.1,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,second_reactor_500_gpc0104,Second reactor (film from 0.104 nm per cycle),0.208,0.0223,0.0234,1.7,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim01_refl,Yim 2020 reflectometry,0.213,0.0378,0.0435,6.7,False
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim02_refl,Yim 2020 reflectometry,0.218,0.0172,0.0177,1.1,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim03_refl,Yim 2020 reflectometry,0.214,0.0129,0.0154,31.5,False
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim04_refl,Yim 2020 reflectometry,0.191,0.0165,0.0165,0.0,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W100L5mm_20161216,Yim 2020 sample 8 single scans,0.204,0.0159,0.0177,6.2,False
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W100L5mm_20170121,Yim 2020 sample 8 single scans,0.204,0.0489,0.0489,0.0,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W80L0.5mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0168,0.0211,10.0,False
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W80L0.5mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0411,0.0411,0.0,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W80L0.5mm_20170121_3rd,Yim 2020 sample 8 single scans,0.204,0.0183,0.02,5.1,False
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W90L1mm_20161221,Yim 2020 sample 8 single scans,0.204,0.0242,0.027,4.8,False
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W90L1mm_20170121_1st,Yim 2020 sample 8 single scans,0.204,0.0719,0.072,0.0,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim08_scan_W90L1mm_20170121_2nd,Yim 2020 sample 8 single scans,0.204,0.0232,0.025,3.2,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim11_refl,Yim 2020 reflectometry,0.397,0.0111,0.0145,13.7,False
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim12_refl,Yim 2020 reflectometry,0.201,0.088,0.0886,0.2,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim13_refl,Yim 2020 reflectometry,0.199,0.0375,0.0381,0.5,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim15_refl,Yim 2020 reflectometry,0.208,0.0505,0.0545,3.4,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim16_refl,Yim 2020 reflectometry,0.196,0.0585,0.0586,0.1,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim_eds_1000_left,Yim 2020 EDS,0.397,0.0165,0.0171,2.2,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim_eds_1000_right,Yim 2020 EDS,0.397,0.0158,0.0161,1.3,True
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim_eds_500_left,Yim 2020 EDS,0.218,0.0251,0.0276,5.9,False
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,yim_eds_500_right,Yim 2020 EDS,0.218,0.0254,0.0272,3.8,False
+hydraulic,True,stated,1.8,Low filling (f <= 0.11),0.0252,ylilammi2018_fig6,Ylilammi 2018,0.212,0.0155,0.0155,0.0,True

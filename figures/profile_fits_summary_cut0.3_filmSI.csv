@@ -2,18 +2,18 @@ transport,narrowing,profiles,n,n_at_grid_edge,s_geomean,s_min,s_max,sd_ln_s,dlns
 ballistic,False,all profiles,16,0,0.0108,0.00342,0.0561,0.77,-7.17,0.91,0.0234
 ballistic,False,EDS,6,0,0.0108,0.0037,0.0292,0.856,-6.65,0.39,0.0276
 ballistic,False,"reflectometry, 500 nm gap",9,0,0.00903,0.00342,0.0184,0.527,-6.14,2.22,0.0214
-ballistic,True,all profiles,16,1,0.0554,0.01,0.2,0.861,0.28,2.37,0.0241
-ballistic,True,EDS,6,1,0.087,0.0428,0.2,0.516,2.23,1.68,0.0302
-ballistic,True,"reflectometry, 500 nm gap",9,0,0.0409,0.01,0.178,0.984,-5.42,5.63,0.0209
+ballistic,True,all profiles,16,0,0.0385,0.00894,0.1,0.787,-2.7,2.05,0.0235
+ballistic,True,EDS,6,0,0.0562,0.025,0.1,0.541,-1.73,1.93,0.0291
+ballistic,True,"reflectometry, 500 nm gap",9,0,0.0287,0.00894,0.1,0.869,-6.45,4.7,0.0207
 gas,False,all profiles,16,0,0.00747,0.0027,0.033,0.711,-6.43,0.94,0.0227
 gas,False,EDS,6,0,0.0076,0.00292,0.0185,0.773,-6.02,0.28,0.027
 gas,False,"reflectometry, 500 nm gap",9,0,0.00626,0.0027,0.0135,0.513,-5.33,2.39,0.0206
-gas,True,all profiles,16,0,0.0159,0.004,0.06,0.767,-4.0,1.82,0.0224
-gas,True,EDS,6,0,0.0233,0.0071,0.06,0.743,-3.47,2.33,0.0272
-gas,True,"reflectometry, 500 nm gap",9,0,0.0113,0.004,0.0282,0.667,-5.58,3.47,0.0201
+gas,True,all profiles,16,0,0.0135,0.0037,0.04,0.742,-4.82,1.59,0.0224
+gas,True,EDS,6,0,0.018,0.00606,0.04,0.743,-4.49,1.85,0.027
+gas,True,"reflectometry, 500 nm gap",9,0,0.0101,0.0037,0.0266,0.655,-5.81,3.33,0.0201
 hydraulic,False,all profiles,16,0,0.00468,0.0016,0.0274,0.754,-6.77,1.02,0.0223
 hydraulic,False,EDS,6,0,0.0047,0.00186,0.0116,0.767,-5.95,0.37,0.0268
 hydraulic,False,"reflectometry, 500 nm gap",9,0,0.00384,0.0016,0.008,0.513,-5.52,2.32,0.0201
-hydraulic,True,all profiles,16,0,0.0118,0.0025,0.0524,0.773,-2.71,2.0,0.0226
-hydraulic,True,EDS,6,0,0.0187,0.0083,0.0524,0.633,-1.53,2.36,0.0278
-hydraulic,True,"reflectometry, 500 nm gap",9,0,0.00791,0.0025,0.0185,0.657,-4.29,3.66,0.02
+hydraulic,True,all profiles,16,0,0.00965,0.00232,0.03,0.737,-3.83,1.75,0.0224
+hydraulic,True,EDS,6,0,0.0136,0.00482,0.03,0.623,-2.77,2.01,0.0272
+hydraulic,True,"reflectometry, 500 nm gap",9,0,0.00679,0.00232,0.0152,0.628,-4.82,3.37,0.02

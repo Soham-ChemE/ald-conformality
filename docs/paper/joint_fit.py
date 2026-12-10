@@ -6,6 +6,10 @@ coefficient s, with the exposure free (it sets the front position) and with a fr
 docs/paper/paired_broadening.py). Variants: transport (hydraulic, n = 1; Monte Carlo with gas collisions, n = 0.92),
 channel narrowing on or off, and the smear of the optical instruments (stated spot, or the 15 um top-hat that brings the
 reflectometry fronts of samples 2 and 11 onto their EDS fronts).
+Filled fraction of the narrowing rows (revised 2026-12-10): from measured inputs, f = 2 (t - 1.9 nm) / gap, with t the
+published film thickness, 1.9 nm the native-oxide intercept in the channel (Yim 2020 ESI Fig. S9; Ylilammi's thickness has it
+removed already, and a thickness from growth per cycle has none) and the gap of the 500 nm Yim 2020 chips the measured 519 nm
+(Yim 2020 ESI Table S5). The column `fill` keeps the published 2 t / gap; `fill_meas` is the value used.
 
   stage 1 (tables)   mean squared residual of every profile against s -> figures/joint_fit_curves.csv
   stage 2 (analyse)  per-profile best s and interval; one s for all profiles of a set; whether the set accepts one value;
@@ -28,8 +32,9 @@ SMEAR_UM = 15.0; NEX = 90; SG = np.geomspace(0.002, 0.2, 81); WINDOWS = (1.8, 1.
 
 def profiles():
     H = mt.heldout().set_index("sample"); TB = pd.read_csv(ROOT / "data/lhar_profiles/yim2020_table1.csv").set_index("sample"); P = []
-    def add(id, group, reactor, inst, z, y, fill, gap, z50, layout="v1b", temp=300, spot=5.5, cycles=0):
-        o = np.argsort(z); P.append(dict(id=id, group=group, reactor=reactor, inst=inst, z=np.asarray(z, float)[o], y=np.asarray(y, float)[o], fill=float(fill), gap=float(gap), z50=float(z50), layout=layout, temp=temp, spot=spot, cycles=cycles))
+    def add(id, group, reactor, inst, z, y, fill, gap, z50, layout="v1b", temp=300, spot=5.5, cycles=0, oxide=True):
+        o = np.argsort(z); P.append(dict(id=id, group=group, reactor=reactor, inst=inst, z=np.asarray(z, float)[o], y=np.asarray(y, float)[o], fill=float(fill), gap=float(gap), z50=float(z50), layout=layout, temp=temp, spot=spot, cycles=cycles,
+                                         fill_meas=fill_measured(fill, gap, group, oxide)))
     for f in sorted((ROOT / "data/blind_revealed_v2").glob("yim2020_s*.csv")):
         k = int(f.stem.split("_s")[1]); d = pd.read_csv(f); r = H.loc[f"Yim{k}"]
         add(f"yim{k:02d}_refl", "Yim 2020 reflectometry", "Picosun R-150 (Yim)", "optical", d.x_over_H, d.thickness_over_plateau, 2 * r.film_nm / r.H_nm, r.H_nm, r.z50, r.layout, spot=mt.SPOT_UM[int(r.magnification)], cycles=int(r.cycles))
@@ -44,7 +49,7 @@ def profiles():
         if len(xs) < 60: continue
         pl = np.median(th[(xs > 10) & (xs < 60)]); add("yim08_scan_" + sh.strip().replace(" ", "_"), "Yim 2020 sample 8 single scans", "Picosun R-150 (Yim)", "optical", xs / 0.5, th / pl, 2 * float(TB.loc[8, "S_IIb_nm"]) / 500, 500, float(TB.loc[8, "x50_tilde"]), cycles=500)
     d = pd.read_csv(ROOT / "data/lhar_profiles/ylilammi2018_fig6_al2o3.csv"); pl = float(np.median(d.thickness_nm[(d.x_um > 20) & (d.x_um < 80)]))
-    add("ylilammi2018_fig6", "Ylilammi 2018", "Picosun R-150 (Ylilammi)", "optical", d.x_um / 0.5, d.thickness_nm / pl, 2 * (pl - 1.9) / 500, 500, 268.6, spot=5.0, cycles=500)
+    add("ylilammi2018_fig6", "Ylilammi 2018", "Picosun R-150 (Ylilammi)", "optical", d.x_um / 0.5, d.thickness_nm / pl, 2 * pl / 500, 500, 268.6, spot=5.0, cycles=500, oxide=False)          # film of this source already excludes the oxide (fixed 2026-12-10: was pl - 1.9)
     d = pd.read_csv(ROOT / "data/lhar_profiles/gao2015_fig5a_al2o3.csv"); pl = float(np.median(d.thickness_nm[(d.x_um > 5) & (d.x_um < 25)])); y = d.thickness_nm.values / pl; k = int(np.argmax(y < 0.5))
     add("gao2015_fig5a", "Gao 2015", "Picosun R-150 (Gao)", "optical", d.x_um / 0.5, y, 2 * pl / 500, 500, d.x_um[k] / 0.5, layout="gao", cycles=1109)
     for cyc in (250, 500):                                                                        # second reactor: entrance 5 um before the step (second_reactor_entrance.py)
@@ -52,10 +57,17 @@ def profiles():
         c = np.arange(10, 50, 0.25); m = (x > 5) & (x < 60); sse = [((t[m & (x < u)] - t[m & (x < u)].mean()) ** 2).sum() + ((t[m & (x >= u)] - t[m & (x >= u)].mean()) ** 2).sum() for u in c]; e = float(c[int(np.argmin(sse))])
         pl = float(np.median(t[(x > e + 10) & (x < e + 110)])); xx = x - (e - 5); y = t / pl; k = np.where((y[:-1] >= 0.5) & (y[1:] < 0.5) & (x[:-1] > 100))[0][0]; z50 = xx[k] / 0.5; ok = xx > 6
         for lab, film in (("", pl), ("_gpc0104", 0.104 * cyc)):
-            add(f"second_reactor_{cyc}{lab}", "Second reactor" + (" (film from 0.104 nm per cycle)" if lab else ""), "Beneq TFS-200", "optical", xx[ok] / 0.5, y[ok], 2 * film / 500, 500, z50, cycles=cyc)
+            add(f"second_reactor_{cyc}{lab}", "Second reactor" + (" (film from 0.104 nm per cycle)" if lab else ""), "Beneq TFS-200", "optical", xx[ok] / 0.5, y[ok], 2 * film / 500, 500, z50, cycles=cyc, oxide=not lab)
     d = pd.read_csv(ROOT / "data/blind_revealed_v2/haimi2021_A_opt.csv"); add("haimi2021_A_opt", "Haimi 2021", "Picosun R-150 (Haimi)", "optical", d.x_over_H, d.thickness_over_plateau, 2 * 103.0 / 500, 500, 195.2, cycles=1080)
+    d = pd.read_csv(ROOT / "data/lhar_profiles/haimi2021_fig8_A_xray.csv")                          # the same specimen by ED-EPMA (Fig. 8 of Haimi 2021); not in the joint set, a same-sample check
+    add("haimi2021_A_epma", "Haimi 2021 EPMA (same specimen)", "Picosun R-150 (Haimi)", "EDS", d.x_over_H, d.thickness_over_plateau, 2 * 100.0 / 500, 500, 195.2, spot=1.0, cycles=1080, oxide=False)   # 100 nm by ED-EPMA (Haimi 2021 Table 1), no oxide offset
     d = pd.read_csv(ROOT / "data/lhar_profiles/arts2019_fig2_tma_limited.csv"); add("arts2019_tma_220C", "Arts 2019 (220 C)", "Oxford Instruments OpAL", "optical", d.x_over_H, d.normalized_thickness, 2 * 46.0 / 500, 500, 486.1, layout="arts", temp=220, spot=10.0, cycles=400)
     return P
+
+
+def fill_measured(fill, gap, group, oxide=True):
+    """Filled fraction from measured inputs: film less the 1.9 nm native-oxide intercept, gap of the 500 nm Yim 2020 chips 519 nm."""
+    t = fill * gap / 2 - (1.9 if oxide else 0.0); g = 519.0 if (group.startswith("Yim") and gap == 500) else gap; return 2 * t / g
 
 
 def kernel_name(fam, p):
@@ -94,7 +106,7 @@ def fit_run(p, run, fill, n, spot, zw, yw):
 
 
 def setup(p, fam, narrow, smear, wend):
-    K = pf.kern(kernel_name(fam, p)); n = mt.GAP_EXPONENT[fam]; fill = p["fill"] if narrow else 0.0
+    K = pf.kern(kernel_name(fam, p)); n = mt.GAP_EXPONENT[fam]; fill = p["fill_meas"] if narrow else 0.0
     spot_um = p["spot"] if (smear == "stated" or p["inst"] != "optical") else SMEAR_UM; spot = spot_um * 1000.0 / p["gap"]
     z, y = p["z"], p["y"]; w = (z >= 0.1 * p["z50"]) & (z <= wend * p["z50"]); return K, n, fill, spot_um, spot, z[w], y[w]
 
@@ -113,7 +125,7 @@ def one(task):
         if best is None: continue
         r = best[4] - best[4].mean(); nz = len(r); ac = np.array([np.corrcoef(r[:-k], r[k:])[0, 1] if nz - k > 3 else 0.0 for k in range(1, max(2, min(41, nz // 3)))]); below = np.where(ac < np.exp(-1))[0]
         blk = int(np.clip((below[0] + 1) if len(below) else 40, 1, max(1, nz // 3)))
-        rows.append(dict(id=p["id"], group=p["group"], reactor=p["reactor"], inst=p["inst"], temp=p["temp"], cycles=p["cycles"], gap=p["gap"], fill=round(p["fill"], 3), z50=round(p["z50"], 1), family=fam, narrowing=narrow, smear=smear, window=wend, kernel_short=best[5], spot_um=spot_um, kernel=kernel_name(fam, p),
+        rows.append(dict(id=p["id"], group=p["group"], reactor=p["reactor"], inst=p["inst"], temp=p["temp"], cycles=p["cycles"], gap=p["gap"], fill=round(p["fill"], 3), fill_meas=round(p["fill_meas"], 3), z50=round(p["z50"], 1), family=fam, narrowing=narrow, smear=smear, window=wend, kernel_short=best[5], spot_um=spot_um, kernel=kernel_name(fam, p),
                          s=s, mse=best[0], exposure=best[1], scale=round(best[2], 4), floor=round(best[3], 4), n_points=nz, block=blk))
     return rows
 
@@ -149,7 +161,7 @@ def analyse():
         for pid, g in V.groupby("id"):
             if pid in short: prof.append(dict(family=fam, narrowing=narrow, smear=smear, window=wend, id=pid, group=g.group.iloc[0], fill=g.fill.iloc[0], kernel=g.kernel.iloc[0], kernel_too_short=True)); continue
             L, neff, g = curve(g); C[pid] = (L, neff, g.iloc[0]); s, lo, hi, nolow, noup = interval(L); j = int(g.mse.values.argmin())
-            prof.append(dict(family=fam, narrowing=narrow, smear=smear, window=wend, id=pid, kernel_too_short=False, group=g.group.iloc[0], reactor=g.reactor.iloc[0], cycles=int(g.cycles.iloc[0]), gap=g.gap.iloc[0], fill=g.fill.iloc[0], kernel=g.kernel.iloc[0], n_eff=round(neff, 1),
+            prof.append(dict(family=fam, narrowing=narrow, smear=smear, window=wend, id=pid, kernel_too_short=False, group=g.group.iloc[0], reactor=g.reactor.iloc[0], cycles=int(g.cycles.iloc[0]), gap=g.gap.iloc[0], fill=g.fill.iloc[0], fill_meas=g.fill_meas.iloc[0], kernel=g.kernel.iloc[0], n_eff=round(neff, 1),
                              s_best=float(f"{s:.3g}"), s_lo95=float(f"{lo:.3g}"), s_hi95=float(f"{hi:.3g}"), no_lower_limit=nolow, no_upper_limit=noup, rms_best=round(float(np.sqrt(g.mse.min())), 4), floor=g.floor.iloc[j], scale=g.scale.iloc[j], s_sim_min=g.s.min(), s_sim_max=g.s.max()))
         for name, groups in SETS.items():
             ids = [i for i, c in C.items() if i not in partial and (c[2].group in groups if groups else (c[2].fill <= 0.11 and c[2].temp == 300 and "0.104" not in c[2].group))]

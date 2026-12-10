@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]; F = ROOT / "figures"
 S = pd.read_csv(F / "joint_fit_summary.csv"); T = pd.read_csv(F / "joint_fit_transfer.csv"); P = pd.read_csv(F / "joint_fit_profiles.csv")
-T = T[~T.applied_to.str.contains("gpc0104")].copy(); T["ratio"] = T.rms_at_s / T.rms_best     # the second reactor enters once, with the film as read
+T = T[~T.applied_to.str.contains("gpc0104") & ~T.group.str.contains("EPMA")].copy(); T["ratio"] = T.rms_at_s / T.rms_best     # the second reactor enters once, with the film as read; the EPMA scan of Haimi 2021 is a same-specimen check, not a prediction target
 K = ["family", "smear", "window"]
 def wide(d, cols, names=("fixed", "narrowing")):
     a = d[~d.narrowing].set_index(K)[cols].add_suffix("_" + names[0]); b = d[d.narrowing].set_index(K)[cols].add_suffix("_" + names[1]); return a.join(b).reset_index()
@@ -24,3 +24,10 @@ if __name__ == "__main__":
     nf = P[(~P.narrowing) & (P.smear == "stated") & (P.window == 1.8) & ~P.id.str.contains("gpc|arts")]
     for fam, d in nf.groupby("family"):
         for lo, hi in ((0, 0.11), (0.11, 0.30), (0.30, 0.5)): e = d[(d.fill > lo) & (d.fill <= hi)]; print(fam, f"fixed gap, f {lo}-{hi}: n {len(e)}, s {e.s_best.min():.4f} to {e.s_best.max():.4f}, median {e.s_best.median():.4f}")
+
+# Table 2 of draft_v7: the random-effects reading (random_effects.py) next to the single-value test (joint_fit.py)
+RE = pd.read_csv(F / "random_effects_summary.csv"); RE = RE[RE.analysis == "main"]
+t5 = wide(RE, ["units", "s_median", "s_lo95", "s_hi95", "tau", "factor_1sd", "beta", "beta_lo95", "beta_hi95", "dev_beta0", "s_at_high_open"])
+t5 = t5.merge(t2[K + ["p_one_value_fixed", "p_one_value_narrowing", "s_joint_fixed", "s_joint_narrowing"]], on=K); t5.to_csv(F / "jpcc_table_random_effects.csv", index=False)
+if __name__ == "__main__":
+    print("\n== random effects (Table 2 of draft_v7)"); print(t5.to_string(index=False))

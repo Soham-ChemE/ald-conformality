@@ -47,19 +47,23 @@ def gap_exponent(pressure_Pa: float, gap_nm: float = 500.0) -> float:
     lx, n = _exponents(); return float(np.interp(np.log(pressure_Pa * gap_nm / 1000.0), lx, n, left=min(1.0, n[0]), right=n[-1]))
 
 
+RULE_A, RULE_P = 1.004, 2.911          # sensitivity rule fitted by docs/paper/identifiability.py (corrected cycle average, 2026-12-10)
+
+
 def relative_sensitivity(fill: float, z50: float, slope_unfilled: float) -> float:
     """How much of the slope's sensitivity to s survives channel narrowing, relative to an unfilled channel (1 = all of it).
     One number decides: u = fill x z50 / (1 - fill/2) x slope_unfilled, the width of the narrowing smear over the width of
-    the intrinsic front; the complete model follows 1 / (1 + (u / 0.92)^3) within 0.07 (rms, 567 table points, three
-    transport families). 80 % of the sensitivity is kept for u < 0.58, half at u = 0.92."""
+    the intrinsic front; the complete model follows 1 / (1 + (u / a)^p) with a = 1.004, p = 2.911 (rms 0.075, 773 table
+    points, three transport families; figures/identifiability_summary.json). 80 % of the sensitivity is kept for u < 0.62,
+    half at u = 1.00."""
     if fill <= 0: return 1.0
-    u = fill * z50 / (1 - fill / 2) * slope_unfilled; return float(1.0 / (1.0 + (u / 0.92) ** 3))
+    u = fill * z50 / (1 - fill / 2) * slope_unfilled; return float(1.0 / (1.0 + (u / RULE_A) ** RULE_P))
 
 
 def max_fill_for(z50: float, slope_unfilled: float, keep: float = 0.8) -> float:
     """Largest filled fraction 2 t / H that keeps the fraction `keep` of the slope's sensitivity to s."""
     if not 0 < keep < 1: raise ValueError("keep must be in (0, 1)")
-    u = 0.92 * (1 / keep - 1) ** (1 / 3); a = u / (z50 * slope_unfilled); return float(a / (1 + a / 2))
+    u = RULE_A * (1 / keep - 1) ** (1 / RULE_P); a = u / (z50 * slope_unfilled); return float(a / (1 + a / 2))
 
 
 @lru_cache(maxsize=1)

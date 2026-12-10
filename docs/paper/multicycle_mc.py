@@ -42,7 +42,7 @@ def compare():
             if not ff.exists(): continue
             t = np.loadtxt(ff); xm, sm, ym = fs(z, t); fill = min(2 * cp * GPC_UM / H, 0.99)
             for n in (1.0, 0.92):
-                law = np.mean([np.interp(z / f ** n, z, th1, right=0.0) for f in np.linspace(max(1 - fill, 0.02), 1, 41)], 0); xl, sl, yl = fs(z, law)
+                law = np.mean([np.interp(z / f ** n, z, th1, right=0.0) for f in max(1 - fill, 0.02) + (np.arange(41) + 0.5) / 41 * (1 - max(1 - fill, 0.02))], 0); xl, sl, yl = fs(z, law)
                 rows.append(dict(case=case, s=s, cycles=cp, fill=round(fill, 3), gap_exponent=n, x50_mc=round(xm, 1), x50_law=round(xl, 1), x50_err_pct=round(100 * (xl / xm - 1), 2), slope_mc=round(sm, 5), slope_law=round(sl, 5), slope_err_pct=round(100 * (sl / sm - 1), 1), max_abs_diff=round(float(np.abs(yl - ym)[z <= nb * max(1 - fill, 0.02) ** n].max()), 4), slope_single=round(s1, 5)))
             out[case]["checkpoints"][str(cp)] = dict(z=z[::4].tolist(), mc=[round(float(v), 4) for v in ym[::4]])
     dd = pd.DataFrame(rows); dd.to_csv(ROOT / "figures/multicycle_mc_check.csv", index=False); (ROOT / "figures/multicycle_mc_check.json").write_text(json.dumps(out)); print(dd.to_string(index=False))

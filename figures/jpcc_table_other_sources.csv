@@ -1,9 +1,9 @@
 family,smear,window,s_fixed,tested_fixed,accepted_fixed,rejected_fixed,median_rms_ratio_fixed,s_narrowing,tested_narrowing,accepted_narrowing,rejected_narrowing,median_rms_ratio_narrowing
 gas,15um,1.2,0.0159,5,0,gao2015_fig5a haimi2021_A_opt second_reactor_250 second_reactor_500 ylilammi2018_fig6,1.4507042253521127,0.2,5,5,,1.0
-gas,15um,1.8,0.0159,5,1,gao2015_fig5a haimi2021_A_opt second_reactor_250 ylilammi2018_fig6,1.277027027027027,0.2,5,5,,1.0
-gas,stated,1.2,0.0126,5,0,gao2015_fig5a haimi2021_A_opt second_reactor_250 second_reactor_500 ylilammi2018_fig6,1.4367088607594936,0.0597,5,5,,1.0372670807453417
-gas,stated,1.8,0.0126,5,0,gao2015_fig5a haimi2021_A_opt second_reactor_250 second_reactor_500 ylilammi2018_fig6,1.3744493392070483,0.0597,5,5,,1.0281923714759535
-hydraulic,15um,1.2,0.01,5,0,gao2015_fig5a haimi2021_A_opt second_reactor_250 second_reactor_500 ylilammi2018_fig6,1.549382716049383,0.1,5,5,,1.0176991150442478
-hydraulic,15um,1.8,0.00796,5,2,haimi2021_A_opt second_reactor_250 second_reactor_500,1.1839622641509435,0.0597,5,5,,1.026923076923077
-hydraulic,stated,1.2,0.00632,5,0,gao2015_fig5a haimi2021_A_opt second_reactor_250 second_reactor_500 ylilammi2018_fig6,1.5210526315789474,0.0399,5,5,,1.0097560975609756
-hydraulic,stated,1.8,0.00632,5,1,haimi2021_A_opt second_reactor_250 second_reactor_500 ylilammi2018_fig6,1.1928251121076232,0.0252,5,4,second_reactor_250,1.0405844155844157
+gas,15um,1.8,0.0159,5,1,gao2015_fig5a haimi2021_A_opt second_reactor_250 ylilammi2018_fig6,1.277027027027027,0.0597,5,5,,1.037037037037037
+gas,stated,1.2,0.0126,5,0,gao2015_fig5a haimi2021_A_opt second_reactor_250 second_reactor_500 ylilammi2018_fig6,1.4367088607594936,0.0252,5,4,second_reactor_250,1.0675105485232068
+gas,stated,1.8,0.0126,5,0,gao2015_fig5a haimi2021_A_opt second_reactor_250 second_reactor_500 ylilammi2018_fig6,1.3744493392070483,0.0399,5,4,second_reactor_250,1.051094890510949
+hydraulic,15um,1.2,0.01,5,0,gao2015_fig5a haimi2021_A_opt second_reactor_250 second_reactor_500 ylilammi2018_fig6,1.549382716049383,0.0597,5,4,second_reactor_250,1.0192926045016077
+hydraulic,15um,1.8,0.00796,5,2,haimi2021_A_opt second_reactor_250 second_reactor_500,1.1839622641509435,0.0252,5,4,second_reactor_250,1.0580645161290323
+hydraulic,stated,1.2,0.00632,5,0,gao2015_fig5a haimi2021_A_opt second_reactor_250 second_reactor_500 ylilammi2018_fig6,1.5210526315789474,0.0252,5,4,second_reactor_250,1.020618556701031
+hydraulic,stated,1.8,0.00632,5,1,haimi2021_A_opt second_reactor_250 second_reactor_500 ylilammi2018_fig6,1.1928251121076232,0.02,5,4,second_reactor_250,1.0416666666666667

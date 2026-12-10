@@ -3,24 +3,28 @@
 For each published thickness profile: the filled fraction f = 2 t / H (film thickness over the nominal gap or pore diameter), and
 v = slope x depth x f / (1 - f/2), the front as a fraction of the steepest one a narrowing feature allows for n = 1. Where the source
 reports a kinetic value read from that profile, the bracket of figures/bias_rule.csv says what the value means: for v up to 0.5 the
-value stands within a factor of 1.5; between 0.5 and 0.8 the true value may be up to 2.5 times larger; above 0.8 the profile gives a
-lower bound only. Depth-based recombination probabilities are listed with f and v but carry no bracket (the slope is not used).
+value stands within a factor of 1.5; between 0.5 and 0.8 the true value may be larger by up to the largest ratio of its bin of
+v (1.5 to 1.9 with the corrected average of eq 1); above 0.8 the profile gives a lower bound only. The Yim 2020 rows take v with
+measured inputs from figures/front_over_limit.csv (n = 0.92, film less the 1.9 nm oxide, gap 519 nm, EDS signal factor). Depth-based recombination probabilities are listed with f and v but carry no bracket (the slope is not used).
 Origin of slope and depth: T = tabulated or stated by the authors; F = read from a figure by this work (reads/*.md, section b).
   .venv/bin/python docs/paper/published_values.py   -> figures/published_values.csv
 """
 from pathlib import Path
 import numpy as np, pandas as pd
-ROOT = Path(__file__).resolve().parents[2]; B = pd.read_csv(ROOT / "figures/bias_rule.csv")
+ROOT = Path(__file__).resolve().parents[2]; B = pd.read_csv(ROOT / "figures/bias_rule.csv"); FO = pd.read_csv(ROOT / "figures/front_over_limit.csv")
+def fo(rows, col="R_measured_inputs"):
+    d = FO[FO.front.str.startswith(rows) if isinstance(rows, str) else FO.front.isin(rows)]; return round(float(d[col].min()), 2), round(float(d[col].max()), 2), round(float(d.fill_measured_inputs.mean()), 3)
+Y4 = fo([r for r in FO.front if r.split(" (")[0] in ("sample 2", "sample 4", "sample 8", "sample 12")]); Y8 = fo("sample 8 mean"); E2 = fo(["500 cycles, left channel", "500 cycles, right channel"]); Y14 = fo([r for r in FO.front if r.startswith("sample 14")])
 EDGES = [0.0, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.05]
 def bracket(v):
     k = min(int(np.searchsorted(EDGES, min(v, 1.04), side="left")) - 1, len(B) - 1); k = max(k, 0); return float(B.bias_min[k]), (float(B.bias_max[k]) if v <= 0.8 else np.inf)
 R = [  # source, system, feature, cycles, fill, v_low, v_high, origin, value, how the value was obtained
- ("Ylilammi 2018", "Al2O3 TMA/H2O 300 C", "500 nm channel", 500, 0.212, 1.05, 1.10, "F", "c(TMA) 5.72e-3", "model fit with narrowing"),
- ("Arts 2019 (JVST A), Ylilammi profile", "Al2O3 TMA/H2O 300 C", "500 nm channel", 500, 0.212, 1.05, 1.10, "F", "s(TMA) (2-7)e-3", "slope relation"),
- ("Yim 2020 Table 2, samples 2, 4, 8, 12", "Al2O3 TMA/H2O 300 C", "500 nm channel", 500, 0.19, 0.64, 0.78, "T", "c(TMA) 4e-3", "slope relation"),
- ("same, sample 8 single scans", "Al2O3 TMA/H2O 300 C", "500 nm channel", 500, 0.191, 0.84, 0.84, "raw data", "", ""),
- ("same, sample 2 by SEM-EDS", "Al2O3 TMA/H2O 300 C", "500 nm channel", 500, 0.203, 1.10, 1.17, "F", "", ""),
- ("Yim 2020 Table 2, sample 14", "Al2O3, water-limited 300 C", "500 nm channel", 500, 0.189, 0.33, 0.33, "T", "c(H2O) 3e-4", "slope relation"),
+ ("Ylilammi 2018", "Al2O3 TMA/H2O 300 C", "500 nm channel", 500, 0.212, 1.01, 1.10, "F", "c(TMA) 5.72e-3", "model fit with narrowing"),
+ ("Arts 2019 (JVST A), Ylilammi profile", "Al2O3 TMA/H2O 300 C", "500 nm channel", 500, 0.212, 1.01, 1.10, "F", "s(TMA) (2-7)e-3", "slope relation"),
+ ("Yim 2020 Table 2, samples 2, 4, 8, 12", "Al2O3 TMA/H2O 300 C", "500 nm channel", 500, Y4[2], Y4[0], Y4[1], "T", "c(TMA) 4e-3", "slope relation"),
+ ("same, sample 8 single scans", "Al2O3 TMA/H2O 300 C", "500 nm channel", 500, Y8[2], Y8[0], Y8[1], "raw data", "", ""),
+ ("same, sample 2 by SEM-EDS", "Al2O3 TMA/H2O 300 C", "500 nm channel", 500, E2[2], E2[0], E2[1], "F", "", ""),
+ ("Yim 2020 Table 2, sample 14", "Al2O3, water-limited 300 C", "500 nm channel", 500, Y14[2], Y14[0], Y14[1], "T", "c(H2O) 3e-4", "slope relation"),
  ("Arts 2019 (JVST A), TMA-limited", "Al2O3 TMA/H2O 220 C", "500 nm channel", 400, 0.184, 0.80, 0.80, "F", "s(TMA) (0.5-2)e-3", "slope relation"),
  ("Arts 2019 (JVST A), water-limited 220 C", "Al2O3 TMA/H2O", "500 nm channel", 400, 0.184, 0.68, 0.68, "F", "s(H2O) (0.8-2)e-4", "slope relation"),
  ("Arts 2019 (JVST A), water-limited 310 C", "Al2O3 TMA/H2O", "500 nm channel", 400, 0.184, 0.81, 0.81, "F", "s(H2O) 1.5e-4", "slope relation"),
@@ -54,7 +58,7 @@ for src, sys_, feat, N, f, vl, vh, org, val, how in R:
     if how and "depth" not in how:
         lo, _ = bracket(vl); _, hi = bracket(vh); d["true_over_reported_low"] = lo; d["true_over_reported_high"] = hi
         if src.startswith("Rose"): d["note"] = "sticking coefficient above the range of the rule (table to 0.06); the bracket is indicative only"
-        d["reading"] = "stands within a factor of 1.5" if vh <= 0.5 else ("may be up to %.1f times larger" % hi if np.isfinite(hi) else "lower bound only")
+        d["reading"] = "stands within a factor of 1.5" if vh <= 0.5 else ("may be up to %.1f times larger" % hi if np.isfinite(hi) else ("lower bound only" if lo >= 1 else "no upper limit (true value at least %.1f times the reported one)" % lo))
     rows.append(d)
 D = pd.DataFrame(rows); D.to_csv(ROOT / "figures/published_values.csv", index=False); pd.set_option("display.width", 260); pd.set_option("display.max_colwidth", 44)
 print(D[["source", "system", "fill", "v_low", "v_high", "reported_value", "obtained_by", "reading"]].fillna("").to_string(index=False))

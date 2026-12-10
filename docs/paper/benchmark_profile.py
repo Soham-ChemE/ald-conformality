@@ -20,7 +20,7 @@ for film, lab in ((pl, "plateau as read"), (pl - 1.9, "native oxide and roughnes
     f = 2 * film / GAP; i = np.where((y < 0.75) & (y > 0.25))[0]; c = np.polyfit(z[i], y[i], 1); x50 = (0.5 - c[1]) / c[0]
     for n in (1.0, 0.92): rows.append(dict(film=lab, film_nm=round(film, 1), fill=round(f, 3), x50=round(x50, 1), slope=round(-c[0], 5), slope_x_depth=round(-c[0] * x50, 2), gap_exponent=n, steepest=round((1 - f / 2) / (n * f), 2), v=round(-c[0] * x50 * n * f / (1 - f / 2), 2), s_slope_relation=float(f"{13.9 * c[0] ** 2:.3g}")))
 A = pd.DataFrame(rows); A.to_csv(F / "benchmark_profile.csv", index=False); pd.set_option("display.width", 250); print(A.to_string(index=False))
-fill = 2 * (pl - 1.9) / GAP; out = []
+fill = 2 * pl / GAP; out = []          # this source's film already excludes the native oxide (fixed 2026-12-10: was pl - 1.9)
 for win in (0.3, 0.1):
     pf.CUT = win; o = np.argsort(z); zs, ys = z[o], y[o]; m = (ys < win) & (zs > 20); iend = int(np.argmax(m)) if m.any() else len(ys) - 1; w = (zs >= 5) & (np.arange(len(zs)) <= iend); zw, yw = zs[w], ys[w]
     for fam, kn in (("hydraulic", "hyd_deep"), ("gas", "gas300_deep")):

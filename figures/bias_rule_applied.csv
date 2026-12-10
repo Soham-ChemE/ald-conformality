@@ -1,26 +1,26 @@
 source,front,cycles,fill,v,v_sd,correction_low,correction_high
-"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 1 (v1a, 0.1-4.0-0.1-4.0)",500,0.198,0.74,0.13,0.82,10.96
-"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 2 (v1b, 0.1-4.0-0.1-4.0)",500,0.203,0.64,0.11,0.82,2.49
-"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 3 (v2a, 0.1-4.0-0.1-4.0)",500,0.198,0.8,0.14,0.82,inf
-"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 4 (v1b, 0.1-4.0-0.1-4.0)",500,0.177,0.71,0.12,0.82,10.96
-"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 8 (v1b, 0.1-4.0-0.1-4.0)",500,0.19,0.78,0.13,0.82,inf
-"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 10 (v1b, 0.1-4.0-0.1-4.0)",250,0.093,0.43,0.08,0.73,1.52
-"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 11 (v1b, 0.1-4.0-0.1-4.0)",1000,0.375,0.81,0.14,0.82,inf
-"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 12 (v1b, 0.1-4.0-0.1-4.0)",500,0.186,0.76,0.13,0.82,10.96
-"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 13 (v1b, 0.2-4.0-0.1-4.0)",500,0.185,0.7,0.12,0.82,10.96
-"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 14 (v2a, 0.4-4.0-0.1-4.0)",500,0.189,0.33,0.06,0.8,1.26
-"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 15 (v1b, 0.1-1.0-0.1-1.0)",500,0.193,0.62,0.11,0.82,2.49
-"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 16 (v1b, 0.1-10.0-0.1-10.0)",500,0.181,0.72,0.12,0.82,10.96
-"Yim 2020 sample 8, eight single scans (this work, LS 25-75 %)",sample 8 mean of scans,500,0.191,0.84,0.05,1.11,10.96
-"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","250 cycles, left channel",250,0.093,0.82,0.09,1.11,inf
-"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","250 cycles, right channel",250,0.093,0.83,0.1,1.11,inf
-"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","500 cycles, left channel",500,0.203,1.1,0.07,4.71,inf
-"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","500 cycles, right channel",500,0.203,1.17,0.08,4.71,inf
-"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","1000 cycles, left channel",1000,0.375,0.87,0.05,1.29,inf
-"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","1000 cycles, right channel",1000,0.375,0.91,0.05,1.29,inf
-"second reactor, guide Fig. 20 (reflectometry, digitised), entrance 5 um before the step","250 cycles, nominal gap",250,0.118,0.63,0.16,0.76,2.49
-"second reactor, guide Fig. 20 (reflectometry, digitised), entrance 5 um before the step","250 cycles, gap 460 nm (Ikonen 2026)",250,0.129,0.69,0.18,0.82,10.96
-"second reactor, film from a growth per cycle of 0.095 nm","250 cycles, nominal gap",250,0.095,0.5,0.13,0.73,1.72
-"second reactor, guide Fig. 20 (reflectometry, digitised), entrance 5 um before the step","500 cycles, nominal gap",500,0.228,1.16,0.08,4.71,inf
-"second reactor, guide Fig. 20 (reflectometry, digitised), entrance 5 um before the step","500 cycles, gap 460 nm (Ikonen 2026)",500,0.248,1.28,0.09,4.71,inf
-"second reactor, film from a growth per cycle of 0.095 nm","500 cycles, nominal gap",500,0.19,0.95,0.07,1.29,inf
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 1 (v1a, 0.1-4.0-0.1-4.0)",500,0.198,0.76,0.13,0.79,4.75
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 2 (v1b, 0.1-4.0-0.1-4.0)",500,0.203,0.66,0.11,0.8,1.86
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 3 (v2a, 0.1-4.0-0.1-4.0)",500,0.198,0.83,0.14,0.79,inf
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 4 (v1b, 0.1-4.0-0.1-4.0)",500,0.177,0.73,0.13,0.8,4.75
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 8 (v1b, 0.1-4.0-0.1-4.0)",500,0.19,0.81,0.14,0.79,inf
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 10 (v1b, 0.1-4.0-0.1-4.0)",250,0.093,0.47,0.09,0.73,1.47
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 11 (v1b, 0.1-4.0-0.1-4.0)",1000,0.375,0.82,0.14,0.79,inf
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 12 (v1b, 0.1-4.0-0.1-4.0)",500,0.186,0.79,0.14,0.79,inf
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 13 (v1b, 0.2-4.0-0.1-4.0)",500,0.185,0.72,0.12,0.8,4.75
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 14 (v2a, 0.4-4.0-0.1-4.0)",500,0.189,0.34,0.06,0.8,1.26
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 15 (v1b, 0.1-1.0-0.1-1.0)",500,0.193,0.65,0.11,0.8,1.86
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 16 (v1b, 0.1-10.0-0.1-10.0)",500,0.181,0.75,0.13,0.79,4.75
+"Yim 2020 sample 8, eight single scans (this work, LS 25-75 %)",sample 8 mean of scans,500,0.191,0.87,0.06,1.21,inf
+"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","250 cycles, left channel",250,0.093,0.82,0.09,0.9,inf
+"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","250 cycles, right channel",250,0.093,0.83,0.1,0.9,inf
+"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","500 cycles, left channel",500,0.203,1.1,0.07,3.66,inf
+"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","500 cycles, right channel",500,0.203,1.17,0.08,3.66,inf
+"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","1000 cycles, left channel",1000,0.375,0.87,0.05,1.21,inf
+"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","1000 cycles, right channel",1000,0.375,0.91,0.05,1.21,inf
+"second reactor, guide Fig. 20 (reflectometry, digitised), entrance 5 um before the step","250 cycles, nominal gap",250,0.118,0.85,0.22,0.79,inf
+"second reactor, guide Fig. 20 (reflectometry, digitised), entrance 5 um before the step","250 cycles, gap 460 nm (Ikonen 2026)",250,0.129,0.93,0.24,0.79,inf
+"second reactor, film from a growth per cycle of 0.095 nm","250 cycles, nominal gap",250,0.095,0.67,0.18,0.72,4.75
+"second reactor, guide Fig. 20 (reflectometry, digitised), entrance 5 um before the step","500 cycles, nominal gap",500,0.228,1.17,0.08,3.66,inf
+"second reactor, guide Fig. 20 (reflectometry, digitised), entrance 5 um before the step","500 cycles, gap 460 nm (Ikonen 2026)",500,0.248,1.29,0.09,3.66,inf
+"second reactor, film from a growth per cycle of 0.095 nm","500 cycles, nominal gap",500,0.19,0.96,0.07,1.21,inf

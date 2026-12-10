@@ -20,7 +20,8 @@ def test_slope_loses_its_grip_on_s_as_the_gap_fills():
     assert sens[0] > 0.4 and sens[0] > sens[1] > sens[2] > sens[3] and sens[3] < 0.15
     s, sl = slope_curve(200, 0.4, "gas300"); assert sl[-1] / sl[0] < 1.1                      # 40 % filled: the slope is the same for every s
     r = sticking_from_slope(sl[-1] * 1.2, 200, 0.4, "gas300"); assert r["s"] is None and "ceiling" in r["note"]
-    assert np.all(sl * 200 <= narrowing_limit(0.4) * 1.05)                                    # the model respects the narrowing limit
+    from aldconf.lhar import gap_exponent
+    assert np.all(sl * 200 <= narrowing_limit(0.4, gap_exponent(300.0)) * 1.02)              # the model respects the narrowing limit of its own exponent (n = 0.92 at 300 Pa)
 
 
 def test_published_slope_gives_more_than_the_slope_method():

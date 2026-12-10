@@ -58,7 +58,10 @@ S = pd.read_csv(ROOT / "docs/blindtest/v2/posthoc/slope_definition.csv").merge(H
 for name, q in (("digitised, v1a and v1b", S[S.pillar_layout != "v2a"]), ("digitised, all layouts", S)):
     for col in ("slope_ls_25_75", "slope_secant_40_60", "slope_table1"):
         x, y = np.log(q.x50_tilde.values), np.log(q[col].values); c, cov = np.polyfit(x, y, 1, cov=True); loo = [np.polyfit(np.delete(x, k), np.delete(y, k), 1)[0] for k in range(len(x))]
-        rows.append(dict(samples=name, slope_measure=col, count=len(q), exponent=round(float(c[0]), 2), se=round(float(np.sqrt(cov[0, 0])), 2), leave_one_out_min=round(float(min(loo)), 2), leave_one_out_max=round(float(max(loo)), 2), r=round(float(np.corrcoef(x, y)[0, 1]), 2)))
+        import itertools; r0 = np.corrcoef(x, y)[0, 1]; perm = [np.corrcoef(x, np.array(pp))[0, 1] for pp in itertools.permutations(y)]   # exact one-sided permutation test of a falling slope
+        rows.append(dict(samples=name, slope_measure=col, count=len(q), exponent=round(float(c[0]), 2), se=round(float(np.sqrt(cov[0, 0])), 2), leave_one_out_min=round(float(min(loo)), 2), leave_one_out_max=round(float(max(loo)), 2), r=round(float(r0), 2),
+                         t95_lo=round(float(c[0] - __import__("scipy.stats").stats.t.ppf(0.975, len(x) - 2) * np.sqrt(cov[0, 0])), 2), t95_hi=round(float(c[0] + __import__("scipy.stats").stats.t.ppf(0.975, len(x) - 2) * np.sqrt(cov[0, 0])), 2),
+                         permutation_p_one_sided=round(float(np.mean(np.array(perm) <= r0 + 1e-12)), 4)))
 R = pd.DataFrame(rows); R.to_csv(F / "depth_scaling_digitised.csv", index=False); print(R.to_string(index=False))
 
 # samples 1 and 2 are two chips of one run on one wafer: the same regression with the two merged (geometric mean of depth and slope),

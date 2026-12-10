@@ -52,7 +52,7 @@ rows = []; fig, ax = plt.subplots(1, 3, figsize=(11, 3.4))
 for (H, cyc), c in zip(((500e-9, 250), (500e-9, 500), (500e-9, 1000), (100e-9, 500), (2000e-9, 500)), ("C0", "C1", "C2", "C3", "C4")):
     for s in (0.01, 0.03):
         z, y1 = prof(H, 1, s, False); z, yN = prof(H, cyc, s, True); fill = 2 * cyc * 1e-10 / H
-        ys = np.mean([np.interp(z / f, z, y1) for f in np.linspace(max(1 - fill, 0.02), 1, 41)], 0); ys /= ys[:10].mean()
+        ys = np.mean([np.interp(z / f, z, y1) for f in max(1 - fill, 0.02) + (np.arange(41) + 0.5) / 41 * (1 - max(1 - fill, 0.02))], 0); ys /= ys[:10].mean()
         def fs(y):
             i = int(np.argmax(y < 0.5)); z50 = z[i - 1] + (y[i - 1] - .5) / (y[i - 1] - y[i]) * (z[i] - z[i - 1]); cr = lambda l: np.interp(l, y[::-1], z[::-1]); return z50, 0.2 / (cr(.4) - cr(.6))
         a, b = fs(yN), fs(ys); rows.append(dict(H_nm=H * 1e9, cycles=cyc, s=s, fill=fill, z50_full=a[0], slope_full=a[1], z50_law=b[0], slope_law=b[1], max_abs_diff=float(np.abs(yN - ys).max())))

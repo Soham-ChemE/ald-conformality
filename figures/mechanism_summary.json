@@ -39,24 +39,24 @@
    "missing": []
   },
   "hydraulic+narrowing": {
-   "s": 0.00853,
+   "s": 0.00777,
    "n": 15,
-   "rms_ln": 0.274,
-   "mean_ln": 0.038,
+   "rms_ln": 0.286,
+   "mean_ln": 0.055,
    "n_common": 13,
-   "rms_ln_common": 0.234,
-   "rms_ln_common_without_Yim9": 0.234,
+   "rms_ln_common": 0.241,
+   "rms_ln_common_without_Yim9": 0.241,
    "worst": "Yim6",
    "missing": []
   },
   "hydraulic+narrowing+spot": {
-   "s": 0.00883,
+   "s": 0.00807,
    "n": 15,
-   "rms_ln": 0.196,
-   "mean_ln": -0.005,
+   "rms_ln": 0.207,
+   "mean_ln": 0.009,
    "n_common": 13,
-   "rms_ln_common": 0.112,
-   "rms_ln_common_without_Yim9": 0.112,
+   "rms_ln_common": 0.116,
+   "rms_ln_common_without_Yim9": 0.116,
    "worst": "Yim9",
    "missing": []
   },
@@ -87,26 +87,26 @@
    ]
   },
   "ballistic+narrowing": {
-   "s": 0.0356,
+   "s": 0.035,
    "n": 14,
-   "rms_ln": 0.232,
-   "mean_ln": 0.031,
+   "rms_ln": 0.242,
+   "mean_ln": 0.063,
    "n_common": 13,
-   "rms_ln_common": 0.223,
-   "rms_ln_common_without_Yim9": 0.223,
+   "rms_ln_common": 0.234,
+   "rms_ln_common_without_Yim9": 0.234,
    "worst": "Yim6",
    "missing": [
     "Yim7"
    ]
   },
   "ballistic+narrowing+spot": {
-   "s": 0.0358,
+   "s": 0.0352,
    "n": 14,
-   "rms_ln": 0.131,
-   "mean_ln": -0.031,
+   "rms_ln": 0.13,
+   "mean_ln": -0.004,
    "n_common": 13,
-   "rms_ln_common": 0.101,
-   "rms_ln_common_without_Yim9": 0.101,
+   "rms_ln_common": 0.099,
+   "rms_ln_common_without_Yim9": 0.099,
    "worst": "Yim9",
    "missing": [
     "Yim7"
@@ -135,24 +135,24 @@
    "missing": []
   },
   "gas+narrowing": {
-   "s": 0.0159,
+   "s": 0.0143,
    "n": 15,
-   "rms_ln": 0.262,
-   "mean_ln": 0.102,
+   "rms_ln": 0.274,
+   "mean_ln": 0.115,
    "n_common": 13,
-   "rms_ln_common": 0.256,
-   "rms_ln_common_without_Yim9": 0.256,
+   "rms_ln_common": 0.263,
+   "rms_ln_common_without_Yim9": 0.263,
    "worst": "Yim6",
    "missing": []
   },
   "gas+narrowing+spot": {
-   "s": 0.0167,
+   "s": 0.015,
    "n": 15,
-   "rms_ln": 0.163,
-   "mean_ln": 0.052,
+   "rms_ln": 0.177,
+   "mean_ln": 0.062,
    "n_common": 13,
-   "rms_ln_common": 0.126,
-   "rms_ln_common_without_Yim9": 0.126,
+   "rms_ln_common": 0.135,
+   "rms_ln_common_without_Yim9": 0.135,
    "worst": "Yim9",
    "missing": []
   }
@@ -164,160 +164,160 @@
    "Yim1": {
     "fill": 0.213,
     "s_max": 0.06,
-    "slope_at_s_max": 0.01425,
-    "measured_over_ceiling": 0.91,
-    "sensitivity_at_0p004": 0.189,
-    "sensitivity_at_0p01": 0.05,
-    "sensitivity_at_0p02": 0.011,
+    "slope_at_s_max": 0.01496,
+    "measured_over_ceiling": 0.87,
+    "sensitivity_at_0p004": 0.207,
+    "sensitivity_at_0p01": 0.061,
+    "sensitivity_at_0p02": 0.015,
     "s_matching_measured_slope": null
    },
    "Yim2": {
     "fill": 0.218,
     "s_max": 0.06,
-    "slope_at_s_max": 0.0139,
-    "measured_over_ceiling": 0.79,
-    "sensitivity_at_0p004": 0.18,
-    "sensitivity_at_0p01": 0.047,
-    "sensitivity_at_0p02": 0.009,
+    "slope_at_s_max": 0.0146,
+    "measured_over_ceiling": 0.75,
+    "sensitivity_at_0p004": 0.196,
+    "sensitivity_at_0p01": 0.056,
+    "sensitivity_at_0p02": 0.012,
     "s_matching_measured_slope": null
    },
    "Yim3": {
     "fill": 0.214,
     "s_max": 0.06,
-    "slope_at_s_max": 0.01809,
-    "measured_over_ceiling": 1.0,
-    "sensitivity_at_0p004": 0.275,
-    "sensitivity_at_0p01": 0.113,
-    "sensitivity_at_0p02": 0.035,
-    "s_matching_measured_slope": 0.0282
+    "slope_at_s_max": 0.01899,
+    "measured_over_ceiling": 0.95,
+    "sensitivity_at_0p004": 0.29,
+    "sensitivity_at_0p01": 0.128,
+    "sensitivity_at_0p02": 0.042,
+    "s_matching_measured_slope": 0.0118
    },
    "Yim4": {
     "fill": 0.191,
     "s_max": 0.06,
-    "slope_at_s_max": 0.0216,
-    "measured_over_ceiling": 0.88,
-    "sensitivity_at_0p004": 0.327,
-    "sensitivity_at_0p01": 0.175,
-    "sensitivity_at_0p02": 0.072,
-    "s_matching_measured_slope": 0.00933
+    "slope_at_s_max": 0.02266,
+    "measured_over_ceiling": 0.84,
+    "sensitivity_at_0p004": 0.34,
+    "sensitivity_at_0p01": 0.192,
+    "sensitivity_at_0p02": 0.085,
+    "s_matching_measured_slope": 0.00818
    },
    "Yim5": {
     "fill": 0.2,
     "s_max": 0.06,
-    "slope_at_s_max": 0.0182,
-    "measured_over_ceiling": 0.82,
-    "sensitivity_at_0p004": 0.247,
-    "sensitivity_at_0p01": 0.14,
-    "sensitivity_at_0p02": 0.093,
-    "s_matching_measured_slope": 0.00762
+    "slope_at_s_max": 0.01853,
+    "measured_over_ceiling": 0.81,
+    "sensitivity_at_0p004": 0.252,
+    "sensitivity_at_0p01": 0.143,
+    "sensitivity_at_0p02": 0.094,
+    "s_matching_measured_slope": 0.00702
    },
    "Yim6": {
     "fill": 0.212,
     "s_max": 0.06,
     "slope_at_s_max": 0.01,
     "measured_over_ceiling": 0.83,
-    "sensitivity_at_0p004": 0.1,
-    "sensitivity_at_0p01": 0.032,
+    "sensitivity_at_0p004": 0.097,
+    "sensitivity_at_0p01": 0.03,
     "sensitivity_at_0p02": 0.011,
     "s_matching_measured_slope": null
    },
    "Yim7": {
     "fill": 0.956,
     "s_max": 0.06,
-    "slope_at_s_max": 0.00581,
-    "measured_over_ceiling": 0.86,
+    "slope_at_s_max": 0.00585,
+    "measured_over_ceiling": 0.85,
     "sensitivity_at_0p004": 0.004,
     "sensitivity_at_0p01": 0.0,
-    "sensitivity_at_0p02": 0.001,
+    "sensitivity_at_0p02": -0.003,
     "s_matching_measured_slope": null
    },
    "Yim9": {
     "fill": 0.049,
     "s_max": 0.06,
-    "slope_at_s_max": 0.05928,
-    "measured_over_ceiling": 0.79,
-    "sensitivity_at_0p004": 0.491,
-    "sensitivity_at_0p01": 0.478,
-    "sensitivity_at_0p02": 0.456,
-    "s_matching_measured_slope": 0.0343
+    "slope_at_s_max": 0.0599,
+    "measured_over_ceiling": 0.78,
+    "sensitivity_at_0p004": 0.492,
+    "sensitivity_at_0p01": 0.48,
+    "sensitivity_at_0p02": 0.46,
+    "s_matching_measured_slope": 0.0338
    },
    "Yim10": {
     "fill": 0.104,
     "s_max": 0.06,
-    "slope_at_s_max": 0.03549,
-    "measured_over_ceiling": 0.59,
-    "sensitivity_at_0p004": 0.435,
-    "sensitivity_at_0p01": 0.35,
-    "sensitivity_at_0p02": 0.254,
-    "s_matching_measured_slope": 0.00711
+    "slope_at_s_max": 0.03679,
+    "measured_over_ceiling": 0.57,
+    "sensitivity_at_0p004": 0.439,
+    "sensitivity_at_0p01": 0.36,
+    "sensitivity_at_0p02": 0.268,
+    "s_matching_measured_slope": 0.00694
    },
    "Yim11": {
     "fill": 0.397,
     "s_max": 0.06,
-    "slope_at_s_max": 0.01011,
-    "measured_over_ceiling": 0.99,
-    "sensitivity_at_0p004": 0.06,
-    "sensitivity_at_0p01": 0.004,
+    "slope_at_s_max": 0.01062,
+    "measured_over_ceiling": 0.94,
+    "sensitivity_at_0p004": 0.071,
+    "sensitivity_at_0p01": 0.005,
     "sensitivity_at_0p02": 0.0,
     "s_matching_measured_slope": null
    },
    "Yim12": {
     "fill": 0.201,
     "s_max": 0.06,
-    "slope_at_s_max": 0.02216,
-    "measured_over_ceiling": 0.95,
-    "sensitivity_at_0p004": 0.333,
-    "sensitivity_at_0p01": 0.182,
-    "sensitivity_at_0p02": 0.076,
-    "s_matching_measured_slope": 0.0162
+    "slope_at_s_max": 0.02324,
+    "measured_over_ceiling": 0.9,
+    "sensitivity_at_0p004": 0.345,
+    "sensitivity_at_0p01": 0.199,
+    "sensitivity_at_0p02": 0.089,
+    "s_matching_measured_slope": 0.0125
    },
    "Yim13": {
     "fill": 0.199,
     "s_max": 0.06,
-    "slope_at_s_max": 0.01618,
-    "measured_over_ceiling": 0.87,
-    "sensitivity_at_0p004": 0.24,
-    "sensitivity_at_0p01": 0.083,
-    "sensitivity_at_0p02": 0.021,
-    "s_matching_measured_slope": 0.00471
+    "slope_at_s_max": 0.01698,
+    "measured_over_ceiling": 0.82,
+    "sensitivity_at_0p004": 0.258,
+    "sensitivity_at_0p01": 0.096,
+    "sensitivity_at_0p02": 0.026,
+    "s_matching_measured_slope": 0.00418
    },
    "Yim15": {
     "fill": 0.208,
     "s_max": 0.06,
-    "slope_at_s_max": 0.02073,
-    "measured_over_ceiling": 0.77,
-    "sensitivity_at_0p004": 0.314,
-    "sensitivity_at_0p01": 0.159,
-    "sensitivity_at_0p02": 0.061,
-    "s_matching_measured_slope": 0.00483
+    "slope_at_s_max": 0.02175,
+    "measured_over_ceiling": 0.74,
+    "sensitivity_at_0p004": 0.328,
+    "sensitivity_at_0p01": 0.175,
+    "sensitivity_at_0p02": 0.072,
+    "s_matching_measured_slope": 0.00453
    },
    "Yim16": {
     "fill": 0.196,
     "s_max": 0.06,
-    "slope_at_s_max": 0.02012,
-    "measured_over_ceiling": 0.89,
-    "sensitivity_at_0p004": 0.307,
-    "sensitivity_at_0p01": 0.151,
-    "sensitivity_at_0p02": 0.056,
-    "s_matching_measured_slope": 0.00885
+    "slope_at_s_max": 0.02111,
+    "measured_over_ceiling": 0.85,
+    "sensitivity_at_0p004": 0.32,
+    "sensitivity_at_0p01": 0.167,
+    "sensitivity_at_0p02": 0.066,
+    "s_matching_measured_slope": 0.00759
    },
    "HaimiA": {
     "fill": 0.432,
     "s_max": 0.06,
-    "slope_at_s_max": 0.00885,
-    "measured_over_ceiling": 1.22,
-    "sensitivity_at_0p004": 0.031,
-    "sensitivity_at_0p01": 0.0,
+    "slope_at_s_max": 0.0093,
+    "measured_over_ceiling": 1.16,
+    "sensitivity_at_0p004": 0.038,
+    "sensitivity_at_0p01": 0.002,
     "sensitivity_at_0p02": 0.0,
     "s_matching_measured_slope": null
    },
    "Arts": {
     "fill": 0.184,
     "s_max": 0.06,
-    "slope_at_s_max": 0.00967,
-    "measured_over_ceiling": 0.79,
-    "sensitivity_at_0p004": 0.077,
-    "sensitivity_at_0p01": 0.01,
+    "slope_at_s_max": 0.01015,
+    "measured_over_ceiling": 0.76,
+    "sensitivity_at_0p004": 0.09,
+    "sensitivity_at_0p01": 0.012,
     "sensitivity_at_0p02": 0.002,
     "s_matching_measured_slope": null
    }
@@ -326,52 +326,52 @@
    "Yim1": {
     "fill": 0.213,
     "s_max": 0.04,
-    "slope_at_s_max": 0.0133,
-    "measured_over_ceiling": 0.98,
+    "slope_at_s_max": 0.01387,
+    "measured_over_ceiling": 0.94,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.152,
-    "sensitivity_at_0p02": 0.066,
-    "s_matching_measured_slope": 0.0211
+    "sensitivity_at_0p01": 0.167,
+    "sensitivity_at_0p02": 0.075,
+    "s_matching_measured_slope": 0.014
    },
    "Yim2": {
     "fill": 0.218,
     "s_max": 0.06,
-    "slope_at_s_max": 0.0128,
-    "measured_over_ceiling": 0.86,
+    "slope_at_s_max": 0.01338,
+    "measured_over_ceiling": 0.82,
     "sensitivity_at_0p004": null,
     "sensitivity_at_0p01": null,
-    "sensitivity_at_0p02": 0.074,
-    "s_matching_measured_slope": 0.00944
+    "sensitivity_at_0p02": 0.08,
+    "s_matching_measured_slope": null
    },
    "Yim3": {
     "fill": 0.214,
     "s_max": 0.04,
-    "slope_at_s_max": 0.01612,
-    "measured_over_ceiling": 1.12,
+    "slope_at_s_max": 0.01675,
+    "measured_over_ceiling": 1.07,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.228,
-    "sensitivity_at_0p02": 0.126,
+    "sensitivity_at_0p01": 0.242,
+    "sensitivity_at_0p02": 0.138,
     "s_matching_measured_slope": null
    },
    "Yim4": {
     "fill": 0.191,
     "s_max": 0.06,
-    "slope_at_s_max": 0.01892,
-    "measured_over_ceiling": 1.0,
+    "slope_at_s_max": 0.01958,
+    "measured_over_ceiling": 0.97,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.275,
-    "sensitivity_at_0p02": 0.171,
-    "s_matching_measured_slope": null
+    "sensitivity_at_0p01": 0.286,
+    "sensitivity_at_0p02": 0.184,
+    "s_matching_measured_slope": 0.0387
    },
    "Yim5": {
     "fill": 0.2,
     "s_max": 0.06,
-    "slope_at_s_max": 0.01502,
-    "measured_over_ceiling": 1.0,
+    "slope_at_s_max": 0.01527,
+    "measured_over_ceiling": 0.98,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.194,
-    "sensitivity_at_0p02": 0.116,
-    "s_matching_measured_slope": 0.0583
+    "sensitivity_at_0p01": 0.199,
+    "sensitivity_at_0p02": 0.119,
+    "s_matching_measured_slope": 0.0411
    },
    "Yim6": {
     "fill": 0.212,
@@ -379,9 +379,9 @@
     "slope_at_s_max": 0.00929,
     "measured_over_ceiling": 0.89,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.072,
-    "sensitivity_at_0p02": 0.031,
-    "s_matching_measured_slope": 0.0053
+    "sensitivity_at_0p01": 0.069,
+    "sensitivity_at_0p02": 0.029,
+    "s_matching_measured_slope": null
    },
    "Yim7": {
     "fill": 0.956,
@@ -389,15 +389,15 @@
     "slope_at_s_max": 0.00577,
     "measured_over_ceiling": 0.87,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.005,
-    "sensitivity_at_0p02": 0.002,
+    "sensitivity_at_0p01": 0.001,
+    "sensitivity_at_0p02": -0.004,
     "s_matching_measured_slope": null
    },
    "Yim9": {
     "fill": 0.049,
     "s_max": 0.06,
-    "slope_at_s_max": 0.04123,
-    "measured_over_ceiling": 1.14,
+    "slope_at_s_max": 0.04154,
+    "measured_over_ceiling": 1.13,
     "sensitivity_at_0p004": null,
     "sensitivity_at_0p01": null,
     "sensitivity_at_0p02": 0.406,
@@ -406,134 +406,134 @@
    "Yim10": {
     "fill": 0.104,
     "s_max": 0.06,
-    "slope_at_s_max": 0.02561,
-    "measured_over_ceiling": 0.82,
+    "slope_at_s_max": 0.02604,
+    "measured_over_ceiling": 0.81,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.366,
-    "sensitivity_at_0p02": 0.285,
-    "s_matching_measured_slope": 0.0251
+    "sensitivity_at_0p01": 0.37,
+    "sensitivity_at_0p02": 0.29,
+    "s_matching_measured_slope": 0.0243
    },
    "Yim11": {
     "fill": 0.397,
     "s_max": 0.06,
-    "slope_at_s_max": 0.00974,
-    "measured_over_ceiling": 1.03,
+    "slope_at_s_max": 0.01021,
+    "measured_over_ceiling": 0.98,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.048,
-    "sensitivity_at_0p02": 0.009,
+    "sensitivity_at_0p01": 0.057,
+    "sensitivity_at_0p02": 0.013,
     "s_matching_measured_slope": null
    },
    "Yim12": {
     "fill": 0.201,
     "s_max": 0.06,
-    "slope_at_s_max": 0.01938,
-    "measured_over_ceiling": 1.08,
+    "slope_at_s_max": 0.02015,
+    "measured_over_ceiling": 1.04,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.281,
-    "sensitivity_at_0p02": 0.178,
+    "sensitivity_at_0p01": 0.293,
+    "sensitivity_at_0p02": 0.193,
     "s_matching_measured_slope": null
    },
    "Yim13": {
     "fill": 0.199,
     "s_max": 0.04,
-    "slope_at_s_max": 0.01424,
-    "measured_over_ceiling": 0.98,
+    "slope_at_s_max": 0.01481,
+    "measured_over_ceiling": 0.95,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.192,
-    "sensitivity_at_0p02": 0.089,
-    "s_matching_measured_slope": 0.0259
+    "sensitivity_at_0p01": 0.206,
+    "sensitivity_at_0p02": 0.102,
+    "s_matching_measured_slope": 0.0179
    },
    "Yim15": {
     "fill": 0.208,
     "s_max": 0.06,
-    "slope_at_s_max": 0.01821,
-    "measured_over_ceiling": 0.88,
+    "slope_at_s_max": 0.01889,
+    "measured_over_ceiling": 0.85,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.261,
-    "sensitivity_at_0p02": 0.156,
-    "s_matching_measured_slope": 0.0161
+    "sensitivity_at_0p01": 0.272,
+    "sensitivity_at_0p02": 0.169,
+    "s_matching_measured_slope": 0.0146
    },
    "Yim16": {
     "fill": 0.196,
     "s_max": 0.06,
-    "slope_at_s_max": 0.01791,
-    "measured_over_ceiling": 1.01,
+    "slope_at_s_max": 0.01862,
+    "measured_over_ceiling": 0.97,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.258,
-    "sensitivity_at_0p02": 0.152,
-    "s_matching_measured_slope": null
+    "sensitivity_at_0p01": 0.269,
+    "sensitivity_at_0p02": 0.165,
+    "s_matching_measured_slope": 0.0348
    },
    "HaimiA": {
     "fill": 0.432,
     "s_max": 0.06,
-    "slope_at_s_max": 0.00859,
-    "measured_over_ceiling": 1.26,
+    "slope_at_s_max": 0.00897,
+    "measured_over_ceiling": 1.2,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.024,
+    "sensitivity_at_0p01": 0.031,
     "sensitivity_at_0p02": 0.003,
     "s_matching_measured_slope": null
    },
    "Arts": {
     "fill": 0.184,
     "s_max": 0.03,
-    "slope_at_s_max": 0.00896,
-    "measured_over_ceiling": 0.86,
-    "sensitivity_at_0p004": 0.183,
-    "sensitivity_at_0p01": 0.047,
-    "sensitivity_at_0p02": 0.008,
-    "s_matching_measured_slope": 0.00352
+    "slope_at_s_max": 0.00934,
+    "measured_over_ceiling": 0.82,
+    "sensitivity_at_0p004": 0.198,
+    "sensitivity_at_0p01": 0.053,
+    "sensitivity_at_0p02": 0.01,
+    "s_matching_measured_slope": 0.00318
    }
   },
   "gas+narrowing+spot": {
    "Yim1": {
     "fill": 0.213,
     "s_max": 0.03,
-    "slope_at_s_max": 0.0151,
-    "measured_over_ceiling": 0.86,
+    "slope_at_s_max": 0.01579,
+    "measured_over_ceiling": 0.82,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.125,
-    "sensitivity_at_0p02": 0.044,
-    "s_matching_measured_slope": 0.00606
+    "sensitivity_at_0p01": 0.139,
+    "sensitivity_at_0p02": 0.053,
+    "s_matching_measured_slope": 0.00537
    },
    "Yim2": {
     "fill": 0.218,
     "s_max": 0.06,
-    "slope_at_s_max": 0.01483,
-    "measured_over_ceiling": 0.74,
+    "slope_at_s_max": 0.01553,
+    "measured_over_ceiling": 0.71,
     "sensitivity_at_0p004": null,
     "sensitivity_at_0p01": null,
-    "sensitivity_at_0p02": 0.043,
+    "sensitivity_at_0p02": 0.052,
     "s_matching_measured_slope": null
    },
    "Yim3": {
     "fill": 0.214,
     "s_max": 0.03,
-    "slope_at_s_max": 0.01856,
-    "measured_over_ceiling": 0.97,
+    "slope_at_s_max": 0.01931,
+    "measured_over_ceiling": 0.93,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.214,
-    "sensitivity_at_0p02": 0.113,
-    "s_matching_measured_slope": 0.0201
+    "sensitivity_at_0p01": 0.228,
+    "sensitivity_at_0p02": 0.126,
+    "s_matching_measured_slope": 0.0163
    },
    "Yim4": {
     "fill": 0.191,
     "s_max": 0.06,
-    "slope_at_s_max": 0.02223,
-    "measured_over_ceiling": 0.85,
+    "slope_at_s_max": 0.02315,
+    "measured_over_ceiling": 0.82,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.267,
-    "sensitivity_at_0p02": 0.163,
-    "s_matching_measured_slope": 0.0147
+    "sensitivity_at_0p01": 0.28,
+    "sensitivity_at_0p02": 0.178,
+    "s_matching_measured_slope": 0.0134
    },
    "Yim5": {
     "fill": 0.2,
     "s_max": 0.06,
-    "slope_at_s_max": 0.01737,
-    "measured_over_ceiling": 0.86,
+    "slope_at_s_max": 0.0176,
+    "measured_over_ceiling": 0.85,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.183,
-    "sensitivity_at_0p02": 0.115,
-    "s_matching_measured_slope": 0.0132
+    "sensitivity_at_0p01": 0.186,
+    "sensitivity_at_0p02": 0.117,
+    "s_matching_measured_slope": 0.0122
    },
    "Yim6": {
     "fill": 0.212,
@@ -542,108 +542,108 @@
     "measured_over_ceiling": 0.84,
     "sensitivity_at_0p004": null,
     "sensitivity_at_0p01": 0.052,
-    "sensitivity_at_0p02": 0.02,
+    "sensitivity_at_0p02": 0.018,
     "s_matching_measured_slope": null
    },
    "Yim7": {
     "fill": 0.956,
     "s_max": 0.03,
-    "slope_at_s_max": 0.00616,
-    "measured_over_ceiling": 0.81,
+    "slope_at_s_max": 0.00623,
+    "measured_over_ceiling": 0.8,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.007,
-    "sensitivity_at_0p02": 0.0,
+    "sensitivity_at_0p01": 0.004,
+    "sensitivity_at_0p02": -0.002,
     "s_matching_measured_slope": null
    },
    "Yim9": {
     "fill": 0.049,
     "s_max": 0.06,
-    "slope_at_s_max": 0.05606,
-    "measured_over_ceiling": 0.84,
+    "slope_at_s_max": 0.05664,
+    "measured_over_ceiling": 0.83,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.533,
-    "sensitivity_at_0p02": 0.433,
-    "s_matching_measured_slope": 0.0407
+    "sensitivity_at_0p01": 0.536,
+    "sensitivity_at_0p02": 0.436,
+    "s_matching_measured_slope": 0.0402
    },
    "Yim10": {
     "fill": 0.104,
     "s_max": 0.06,
-    "slope_at_s_max": 0.03186,
-    "measured_over_ceiling": 0.66,
+    "slope_at_s_max": 0.03254,
+    "measured_over_ceiling": 0.65,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.379,
-    "sensitivity_at_0p02": 0.309,
-    "s_matching_measured_slope": 0.0123
+    "sensitivity_at_0p01": 0.385,
+    "sensitivity_at_0p02": 0.317,
+    "s_matching_measured_slope": 0.012
    },
    "Yim11": {
     "fill": 0.397,
     "s_max": 0.06,
-    "slope_at_s_max": 0.01093,
-    "measured_over_ceiling": 0.91,
+    "slope_at_s_max": 0.01147,
+    "measured_over_ceiling": 0.87,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.034,
-    "sensitivity_at_0p02": 0.004,
+    "sensitivity_at_0p01": 0.043,
+    "sensitivity_at_0p02": 0.007,
     "s_matching_measured_slope": null
    },
    "Yim12": {
     "fill": 0.201,
     "s_max": 0.06,
-    "slope_at_s_max": 0.02275,
-    "measured_over_ceiling": 0.92,
+    "slope_at_s_max": 0.02369,
+    "measured_over_ceiling": 0.89,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.277,
-    "sensitivity_at_0p02": 0.169,
-    "s_matching_measured_slope": 0.0236
+    "sensitivity_at_0p01": 0.289,
+    "sensitivity_at_0p02": 0.185,
+    "s_matching_measured_slope": 0.0199
    },
    "Yim13": {
     "fill": 0.199,
     "s_max": 0.06,
-    "slope_at_s_max": 0.01705,
-    "measured_over_ceiling": 0.82,
+    "slope_at_s_max": 0.01784,
+    "measured_over_ceiling": 0.78,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.19,
-    "sensitivity_at_0p02": 0.077,
-    "s_matching_measured_slope": 0.00718
+    "sensitivity_at_0p01": 0.206,
+    "sensitivity_at_0p02": 0.09,
+    "s_matching_measured_slope": 0.00656
    },
    "Yim15": {
     "fill": 0.208,
     "s_max": 0.06,
-    "slope_at_s_max": 0.02146,
-    "measured_over_ceiling": 0.75,
+    "slope_at_s_max": 0.02238,
+    "measured_over_ceiling": 0.71,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.263,
-    "sensitivity_at_0p02": 0.146,
-    "s_matching_measured_slope": 0.00788
+    "sensitivity_at_0p01": 0.275,
+    "sensitivity_at_0p02": 0.162,
+    "s_matching_measured_slope": 0.00748
    },
    "Yim16": {
     "fill": 0.196,
     "s_max": 0.06,
-    "slope_at_s_max": 0.02092,
-    "measured_over_ceiling": 0.86,
+    "slope_at_s_max": 0.02183,
+    "measured_over_ceiling": 0.82,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.248,
-    "sensitivity_at_0p02": 0.141,
-    "s_matching_measured_slope": 0.0134
+    "sensitivity_at_0p01": 0.26,
+    "sensitivity_at_0p02": 0.156,
+    "s_matching_measured_slope": 0.012
    },
    "HaimiA": {
     "fill": 0.432,
     "s_max": 0.06,
-    "slope_at_s_max": 0.00961,
-    "measured_over_ceiling": 1.12,
+    "slope_at_s_max": 0.01009,
+    "measured_over_ceiling": 1.07,
     "sensitivity_at_0p004": null,
-    "sensitivity_at_0p01": 0.016,
+    "sensitivity_at_0p01": 0.019,
     "sensitivity_at_0p02": 0.004,
     "s_matching_measured_slope": null
    },
    "Arts": {
     "fill": 0.184,
     "s_max": 0.03,
-    "slope_at_s_max": 0.00985,
-    "measured_over_ceiling": 0.78,
-    "sensitivity_at_0p004": 0.197,
-    "sensitivity_at_0p01": 0.06,
-    "sensitivity_at_0p02": 0.018,
-    "s_matching_measured_slope": 0.00263
+    "slope_at_s_max": 0.01028,
+    "measured_over_ceiling": 0.75,
+    "sensitivity_at_0p004": 0.212,
+    "sensitivity_at_0p01": 0.068,
+    "sensitivity_at_0p02": 0.02,
+    "s_matching_measured_slope": 0.00245
    }
   }
  },
@@ -655,10 +655,10 @@
      0.0025,
      0.06
     ],
-    "s_best": 0.0183,
-    "rms_ln": 0.169,
-    "s_lo": 0.014,
-    "s_hi": 0.0228,
+    "s_best": 0.0148,
+    "rms_ln": 0.185,
+    "s_lo": 0.0119,
+    "s_hi": 0.0194,
     "open_below": false,
     "open_above": false
    },
@@ -668,10 +668,10 @@
      0.0025,
      0.06
     ],
-    "s_best": 0.00734,
-    "rms_ln": 0.112,
-    "s_lo": 0.00625,
-    "s_hi": 0.00911,
+    "s_best": 0.00659,
+    "rms_ln": 0.114,
+    "s_lo": 0.00561,
+    "s_hi": 0.00775,
     "open_below": false,
     "open_above": false
    }
@@ -684,7 +684,7 @@
      0.03
     ],
     "s_best": 0.03,
-    "rms_ln": 0.144,
+    "rms_ln": 0.14,
     "s_lo": 0.0287,
     "s_hi": 0.03,
     "open_below": false,
@@ -696,9 +696,9 @@
      0.008,
      0.03
     ],
-    "s_best": 0.03,
-    "rms_ln": 0.105,
-    "s_lo": 0.0234,
+    "s_best": 0.0268,
+    "rms_ln": 0.1,
+    "s_lo": 0.021,
     "s_hi": 0.03,
     "open_below": false,
     "open_above": true
@@ -711,10 +711,10 @@
      0.008,
      0.03
     ],
-    "s_best": 0.0196,
-    "rms_ln": 0.161,
-    "s_lo": 0.016,
-    "s_hi": 0.0256,
+    "s_best": 0.0175,
+    "rms_ln": 0.176,
+    "s_lo": 0.014,
+    "s_hi": 0.0214,
     "open_below": false,
     "open_above": false
    },
@@ -724,10 +724,10 @@
      0.008,
      0.03
     ],
-    "s_best": 0.0114,
-    "rms_ln": 0.12,
-    "s_lo": 0.00979,
-    "s_hi": 0.014,
+    "s_best": 0.0105,
+    "rms_ln": 0.128,
+    "s_lo": 0.00895,
+    "s_hi": 0.0125,
     "open_below": false,
     "open_above": false
    }
@@ -740,9 +740,9 @@
    "1000": 3.05
   },
   "gas+narrowing+spot": {
-   "250": 4.79,
-   "500 (mean of samples 4, 12)": 3.99,
-   "1000": 4.42
+   "250": 4.78,
+   "500 (mean of samples 4, 12)": 3.98,
+   "1000": 4.41
   },
   "hydraulic": {
    "250": 6.8,
@@ -750,9 +750,9 @@
    "1000": 4.62
   },
   "hydraulic+narrowing+spot": {
-   "250": 7.75,
-   "500 (mean of samples 4, 12)": 6.42,
-   "1000": 7.35
+   "250": 7.72,
+   "500 (mean of samples 4, 12)": 6.4,
+   "1000": 7.32
   }
  }
 }

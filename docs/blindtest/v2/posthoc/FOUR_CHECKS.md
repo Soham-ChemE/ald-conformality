@@ -3,6 +3,10 @@
 None of this is part of a registered test. Every choice below was made after the results of both blind tests were known.
 Numbers only; each line names the file that holds them.
 
+Correction, 2026-12-10: the numerical cycle average of the narrowing law (`cumulative` in `docs/paper/mechanism_test.py`) was
+corrected. Sections 1, 3 and 7 were recomputed with it and show current numbers. Numbers with narrowing in the later sections
+were computed before the correction; the current values are in the files each line names and in `CLAIMS.md`.
+
 ## 1. Front shape without the optical tail: SEM-EDS line scans (Yim 2020, Fig. 5b and Fig. S8)
 `eds_cycle_series.py`, `eds_cycle_series.csv`, `eds_cycle_series.png`; digitised traces and their provenance in `data/lhar_eds/`.
 The model is the one registered for the second test (hydraulic kernel, s = 0.04, spot of two gaps), with and without narrowing.
@@ -10,11 +14,11 @@ Background 18 a.u. (the level far from the film in the unobstructed 1000-cycle t
 
 | cycles | fill | channel | rms with narrowing | rms without | measured slope (per gap height) |
 |---|---|---|---|---|---|
-| 250 | 0.10 | left / right | 0.039 / 0.051 | 0.045 / 0.056 | 0.040 / 0.040 |
-| 500 | 0.22 | left / right | 0.038 / 0.038 | 0.060 / 0.061 | 0.020 / 0.021 |
-| 1000 | 0.40 | left / right | 0.029 / 0.030 | 0.108 / 0.105 | 0.011 / 0.012 |
+| 250 | 0.10 | left / right | 0.040 / 0.051 | 0.045 / 0.056 | 0.040 / 0.040 |
+| 500 | 0.22 | left / right | 0.034 / 0.035 | 0.060 / 0.061 | 0.020 / 0.021 |
+| 1000 | 0.40 | left / right | 0.025 / 0.025 | 0.108 / 0.105 | 0.011 / 0.012 |
 
-Mean rms 0.038 with narrowing, 0.072 without; six of six channels within 0.06 with narrowing, two of six without.
+Mean rms 0.035 with narrowing, 0.072 without; six of six channels within 0.06 with narrowing, two of six without.
 Limits: three samples from one laboratory and one process; the same samples as the reflectometry series, so this checks the
 measurement, not a new process. The 250-cycle trace is partly hidden behind the others in the source figure (92 of its points
 are flagged) and separates the two models weakly (fill 0.10). A first run with a background estimated per trace failed on the
@@ -76,13 +80,13 @@ Check of the pressure x gap scaling, `docs/paper/slope_table_scaling_check.py`, 
 simulations of the 2000 nm and 100 nm cavities at 300 Pa against the 500 nm tables, 198 points: rms difference in ln(slope)
 0.049, largest 0.154; mean +0.03 to +0.07 for 100 nm and -0.01 to -0.03 for 2000 nm (the pillar spacing in gap units differs:
 490 and 24.5 against 98). With a filled fraction of 0.1 or more and the spot: rms 0.014 to 0.035.
-Example, slope 0.019 per gap at depth 208 gaps and filled fraction 0.19 (Yim 2020 sample 4, nominal gap): s = 0.022 at 100 Pa,
-0.015 at 300 Pa, 0.0096 at 1000 Pa, 0.0068 at 3000 Pa; the slope method gives 0.0050.
+Example, slope 0.019 per gap at depth 208 gaps and filled fraction 0.19 (Yim 2020 sample 4, nominal gap): s = 0.019 at 100 Pa,
+0.014 at 300 Pa, 0.0090 at 1000 Pa, 0.0064 at 3000 Pa; the slope method gives 0.0050.
 
 ## 7. Added after an independent review: the EDS front slopes
 `eds_slopes.py`, `eds_slopes.csv`. The rms of section 1 is over the whole profile and does not show the front slope.
-Between 25 and 75 % of the plateau the EDS fronts are steeper than the model with narrowing (EDS over model 1.21, 1.22 at
-250 cycles; 1.41, 1.50 for the trace of sample 2; 1.16, 1.21 at 1000 cycles), steeper than the reflectometry slopes of the
+Between 25 and 75 % of the plateau the EDS fronts are steeper than the model with narrowing (EDS over model 1.18, 1.19 at
+250 cycles; 1.34, 1.43 for the trace of sample 2; 1.10, 1.15 at 1000 cycles), steeper than the reflectometry slopes of the
 same samples in Yim 2020 Table 1 (1.91, 1.92; 1.79, 1.93; 1.12, 1.17) and at 1.02 to 1.43 times the step-front value
 (1 - f/2)/(f z50). In the model the spot size (1 um against 5.5 um) changes the slope by 3 % at 250 cycles and not at all
 at 500 and 1000. The slope fits use 7, 14 and 23 digitised points. So the two measurements of the same samples disagree
