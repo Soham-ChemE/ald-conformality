@@ -1,0 +1,4 @@
+reading,scans,x50_mean,x50_sd,x50_cv,slope_mean,slope_sd,slope_min,slope_max,slope_x_depth_mean,over_steepest_n1_mean,over_steepest_n1_min,over_steepest_n1_max,table1_slope,table1_x50_um
+as read,8,107.5,1.18,0.011,0.02,0.0008,0.019,0.0214,4.3,0.99,0.93,1.05,0.019,106
+floor subtracted,11,90.6,28.82,0.3181,0.0158,0.0099,-0.0008,0.0235,3.36,0.71,-0.0,1.01,0.019,106
+average of the scans on a 2 um grid (as read),11,107.4,,,0.0201,,,,4.32,,,,0.019,106

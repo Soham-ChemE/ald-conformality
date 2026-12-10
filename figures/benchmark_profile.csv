@@ -1,0 +1,5 @@
+film,film_nm,fill,x50,slope,slope_x_depth,gap_exponent,steepest,v,s_slope_relation
+plateau as read,52.9,0.212,268.6,0.01729,4.64,1.0,4.23,1.1,0.00415
+plateau as read,52.9,0.212,268.6,0.01729,4.64,0.92,4.59,1.01,0.00415
+native oxide and roughness offset 1.9 nm removed,51.0,0.204,268.6,0.01729,4.64,1.0,4.4,1.05,0.00415
+native oxide and roughness offset 1.9 nm removed,51.0,0.204,268.6,0.01729,4.64,0.92,4.79,0.97,0.00415

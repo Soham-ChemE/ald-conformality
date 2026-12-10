@@ -1,0 +1,9 @@
+family,smear,window,profiles_fixed,s_joint_fixed,s_lo95_fixed,s_hi95_fixed,no_upper_limit_fixed,misfit_chi2_fixed,dof_fixed,p_one_value_fixed,profiles_rejecting_95_fixed,left_out_fixed,profiles_narrowing,s_joint_narrowing,s_lo95_narrowing,s_hi95_narrowing,no_upper_limit_narrowing,misfit_chi2_narrowing,dof_narrowing,p_one_value_narrowing,profiles_rejecting_95_narrowing,left_out_narrowing
+gas,15um,1.2,29,0.0159,0.0159,0.0159,False,269.0,28,3.2e-41,16,,29,0.2,0.168,0.2,True,27.0,28,0.52,3,
+gas,15um,1.8,29,0.0159,0.0126,0.0159,False,257.7,28,5.3e-39,13,,28,0.2,0.106,0.2,True,17.5,27,0.92,1,yim03_refl
+gas,stated,1.2,29,0.0126,0.0119,0.0126,False,310.3,28,2.2e-49,18,,29,0.0597,0.0564,0.0752,False,72.3,28,8.8e-06,5,
+gas,stated,1.8,29,0.0126,0.0119,0.0126,False,218.5,28,2.1e-31,13,,28,0.0597,0.0532,0.106,False,39.9,27,0.052,3,yim03_refl
+hydraulic,15um,1.2,29,0.01,0.01,0.01,False,294.5,28,3e-46,18,,29,0.1,0.0946,0.2,True,28.7,28,0.43,2,
+hydraulic,15um,1.8,29,0.00796,0.00796,0.00843,False,269.6,28,2.5e-41,11,,29,0.0597,0.0399,0.067,False,27.9,28,0.47,1,
+hydraulic,stated,1.2,29,0.00632,0.00632,0.00632,False,309.8,28,2.8e-49,21,,29,0.0399,0.0317,0.0597,False,53.4,28,0.0026,6,
+hydraulic,stated,1.8,29,0.00632,0.00632,0.00632,False,243.2,28,3.5e-36,13,,29,0.0252,0.0238,0.0299,False,37.9,28,0.1,2,

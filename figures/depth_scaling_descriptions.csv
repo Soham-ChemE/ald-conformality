@@ -1,0 +1,9 @@
+samples,count,description,parameters,rms_ln_slope,fitted
+all twelve,12,constant slope,1,0.444,
+all twelve,12,slope a power of the number of cycles,2,0.435,-0.54
+all twelve,12,slope x depth a fixed fraction of the steepest front (1 - f/2)/f,1,0.269,0.769
+all twelve,12,slope a power of depth and of the number of cycles,3,0.191,"depth -1.86, cycles -0.79"
+without layout v2a,10,constant slope,1,0.267,
+without layout v2a,10,slope a power of the number of cycles,2,0.213,-0.54
+without layout v2a,10,slope x depth a fixed fraction of the steepest front (1 - f/2)/f,1,0.168,0.807
+without layout v2a,10,slope a power of depth and of the number of cycles,3,0.142,"depth -1.10, cycles -0.69"

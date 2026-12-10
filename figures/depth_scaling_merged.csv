@@ -1,0 +1,2 @@
+samples,count,exponent,se,leave_one_out_min,leave_one_out_max,r,permutations,permutation_p
+"500 cycles, 500 nm, 50x, v1a and v1b, samples 1 and 2 merged",7,-1.2,0.29,-1.44,-0.96,-0.88,5040,0.014

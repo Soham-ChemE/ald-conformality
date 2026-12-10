@@ -1,0 +1,7 @@
+samples,slope_measure,count,exponent,se,leave_one_out_min,leave_one_out_max,r
+"digitised, v1a and v1b",slope_ls_25_75,7,-1.19,0.55,-1.64,-0.6,-0.69
+"digitised, v1a and v1b",slope_secant_40_60,7,-1.62,0.6,-2.07,-0.89,-0.77
+"digitised, v1a and v1b",slope_table1,7,-1.24,0.27,-1.47,-1.03,-0.9
+"digitised, all layouts",slope_ls_25_75,8,-1.22,0.52,-1.66,-0.61,-0.7
+"digitised, all layouts",slope_secant_40_60,8,-1.61,0.55,-2.07,-0.88,-0.77
+"digitised, all layouts",slope_table1,8,-1.26,0.26,-1.48,-1.03,-0.9
