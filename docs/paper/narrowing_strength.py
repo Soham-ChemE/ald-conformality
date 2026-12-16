@@ -20,7 +20,8 @@ import numpy as np, pandas as pd
 sys.path.insert(0, str(Path(__file__).parent))
 import joint_fit as jf
 F = jf.F; MEAS = len(sys.argv) > 2 and sys.argv[2] == "measured"; SUF = "_measured" if MEAS else ""
-KS = (0.7, 0.8, 0.9, 1.0, 1.1, 1.2) if MEAS else (0.5, 0.6, 0.7, 0.8, 0.9, 1.1)
+# measured inputs: steps of 0.025 between 0.85 and 1.05, where both models have their best k (a 0.1 grid set the 95 % range by its own spacing)
+KS = (0.7, 0.8, 0.85, 0.875, 0.9, 0.925, 0.95, 0.975, 1.0, 1.025, 1.05, 1.1, 1.2) if MEAS else (0.5, 0.6, 0.7, 0.8, 0.9, 1.1)
 SETS = {"all": "MAIN", "EDS": ["Yim 2020 EDS"], "Yim reflectometry": ["Yim 2020 reflectometry"], "sample 8 scans": ["Yim 2020 sample 8 single scans"],
         "all optical": ["Yim 2020 reflectometry", "Yim 2020 sample 8 single scans", "Ylilammi 2018", "Gao 2015", "Second reactor", "Haimi 2021"]}
 MAIN = ["Yim 2020 EDS", "Yim 2020 reflectometry", "Yim 2020 sample 8 single scans", "Ylilammi 2018", "Gao 2015", "Second reactor", "Haimi 2021"]

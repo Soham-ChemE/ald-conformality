@@ -26,8 +26,8 @@
    "factor": 2.88,
    "beta": -0.5
   },
-  "dev_k0_hydraulic": 218.7,
-  "dev_k0_gas": 308.8
+  "dev_k0_hydraulic": 217.9,
+  "dev_k0_gas": 312.5
  },
  "fig3": {
   "yim03_refl_without": [

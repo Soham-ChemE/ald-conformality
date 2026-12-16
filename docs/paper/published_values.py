@@ -29,7 +29,7 @@ R = [  # source, system, feature, cycles, fill, v_low, v_high, origin, value, ho
  ("Arts 2019 (JVST A), water-limited 220 C", "Al2O3 TMA/H2O", "500 nm channel", 400, 0.184, 0.68, 0.68, "F", "s(H2O) (0.8-2)e-4", "slope relation"),
  ("Arts 2019 (JVST A), water-limited 310 C", "Al2O3 TMA/H2O", "500 nm channel", 400, 0.184, 0.81, 0.81, "F", "s(H2O) 1.5e-4", "slope relation"),
  ("Arts 2019 (JVST A), water-limited 150 C", "Al2O3 TMA/H2O", "500 nm channel", 400, 0.184, 0.25, 0.25, "F", "s(H2O) (1.5-2.3)e-5", "slope relation"),
- ("Gao 2015 (profile in Yim 2020 ESI)", "Al2O3 TMA/H2O 300 C", "500 nm channel", 1000, 0.43, 0.97, 0.97, "F", "", ""),
+ ("Gao 2015 (profile in Yim 2020 ESI)", "Al2O3 TMA/H2O 300 C", "500 nm channel", 1109, 0.43, 0.97, 0.97, "F", "", ""),
  ("Haimi 2021", "Al2O3 TMA/H2O 300 C", "500 nm channel", 1080, 0.40, 0.91, 1.09, "T", "", ""),
  ("Yim 2022 (simulation, c set 0.01)", "model", "500 nm channel", 500, 0.19, 0.95, 0.95, "T", "13.9 slope^2 = 5.0e-3", "slope relation on the tabulated profile"),
  ("Haimi 2026, sample B", "ZnO DEZ/H2O 200 C", "500 nm channel", 125, 0.090, 0.66, 0.83, "T/F", "c(DEZ) 2e-3", "model fit, fixed gap"),
@@ -58,7 +58,7 @@ for src, sys_, feat, N, f, vl, vh, org, val, how in R:
     if how and "depth" not in how:
         lo, _ = bracket(vl); _, hi = bracket(vh); d["true_over_reported_low"] = lo; d["true_over_reported_high"] = hi
         if src.startswith("Rose"): d["note"] = "sticking coefficient above the range of the rule (table to 0.06); the bracket is indicative only"
-        d["reading"] = "stands within a factor of 1.5" if vh <= 0.5 else ("may be up to %.1f times larger" % hi if np.isfinite(hi) else ("lower bound only" if lo >= 1 else "no upper limit (true value at least %.1f times the reported one)" % lo))
+        d["reading"] = "stands within a factor of 1.5" if vh <= 0.5 else ("may be up to %.1f times larger" % (np.floor(hi * 10 + 0.5 + 1e-9) / 10) if np.isfinite(hi) else ("lower bound only" if lo >= 1 else "no upper limit (true value at least %.1f times the reported one)" % lo))
     rows.append(d)
 D = pd.DataFrame(rows); D.to_csv(ROOT / "figures/published_values.csv", index=False); pd.set_option("display.width", 260); pd.set_option("display.max_colwidth", 44)
 print(D[["source", "system", "fill", "v_low", "v_high", "reported_value", "obtained_by", "reading"]].fillna("").to_string(index=False))

@@ -27,9 +27,11 @@ B.to_csv(F / "bias_rule.csv", index=False); pd.set_option("display.width", 220);
 # applied to the measured fronts: bracket of the correction from the bin of v (v from the measured inputs, and one sd either way)
 Fr = pd.read_csv(F / "front_over_limit.csv"); out = []
 def bracket(v):
-    if v >= edges[-2]: return (float(B.bias_median.iloc[-1]), np.inf)
-    b = B[B.v_bin.apply(lambda iv: iv.left < v <= iv.right)]
-    return (float(b.bias_min.iloc[0]), float(b.bias_max.iloc[0])) if len(b) else (np.nan, np.nan)
+    # the rule as stated in the article and used for its Table 1 (published_values.bracket): the smallest ratio of the bin of v,
+    # and the largest ratio of that bin only up to v = 0.8; above 0.8 the tabulated largest ratio is not a bound (fixed 2026-12-10:
+    # the median of the last bin was taken as the lower end above 0.9, and the largest ratio of the 0.8-0.9 bin as an upper end)
+    k = min(max(int(np.searchsorted(edges, min(v, 1.04), side="left")) - 1, 0), len(B) - 1)
+    return float(B.bias_min.iloc[k]), (float(B.bias_max.iloc[k]) if v <= 0.8 else np.inf)
 for r in Fr.itertuples():
     lo, hi = bracket(max(r.R_measured_inputs - r.R_sd, 0.01))[0], bracket(r.R_measured_inputs + r.R_sd)[1]
     out.append(dict(source=r.source, front=r.front, cycles=r.cycles, fill=r.fill_measured_inputs, v=r.R_measured_inputs, v_sd=r.R_sd, correction_low=lo, correction_high=hi))

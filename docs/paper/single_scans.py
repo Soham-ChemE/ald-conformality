@@ -1,5 +1,6 @@
-"""The eleven individual reflectometer line scans of sample 8 of Yim et al. (2020) (open dataset, doi 10.5281/zenodo.3974438): four
-channels of one chip (lengths 0.1, 0.5, 1 and 5 mm), each scanned one to three times. Table 1 of that paper gives the slope of the
+"""The individual reflectometer line scans of sample 8 of Yim et al. (2020) (open dataset, doi 10.5281/zenodo.3974438): four
+channels of one chip (lengths 0.1, 0.5, 1 and 5 mm), each scanned one to three times, eleven scans in all; the three scans of the
+0.1 mm channel end before the front and are left out, which leaves eight. Table 1 of that paper gives the slope of the
 profile averaged over these scans. Here each scan is analysed on its own: half-thickness depth, front slope (least squares between
 25 and 75 % of the plateau, and secant between 40 and 60 %), and slope x depth against the steepest front of a narrowing channel,
 (1 - f/2)/(n f). The scans are then averaged on a common grid as in the paper, to see how much averaging broadens the front.
@@ -19,7 +20,9 @@ for sh in X.sheet_names:
     d = pd.read_excel(X, sh, header=None); hdr = d.index[d[0].astype(str).str.strip() == "X"][0]; body = d.iloc[hdr + 2:]
     # column F: x after the authors' redefinition of zero at the membrane edge (mm); column G: thickness with their unreliable points removed (nm)
     xs = pd.to_numeric(body[5], errors="coerce").values * 1000.0; th = pd.to_numeric(body[6], errors="coerce").values
-    m = np.isfinite(xs) & np.isfinite(th); x, t, pl, fl = front(xs[m], th[m]); prof[sh.strip()] = (x, t, pl, fl)
+    m = np.isfinite(xs) & np.isfinite(th); x, t, pl, fl = front(xs[m], th[m])
+    if fl > 0.5 * pl: continue                                                              # the 0.1 mm channel ends before the front (its end level is the plateau): no front to read
+    prof[sh.strip()] = (x, t, pl, fl)
     for name, base in (("as read", 0.0), ("floor subtracted", fl)):
         y = (t - base) / (pl - base); k = np.where((y[:-1] >= 0.5) & (y[1:] < 0.5) & (x[:-1] > 20))[0]
         if len(k) == 0: continue
