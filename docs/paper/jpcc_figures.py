@@ -1,4 +1,4 @@
-"""Figures 1 to 5 and the table-of-contents graphic of draft_v7 (J. Phys. Chem. C). Model curves are recomputed from the
+"""Figures 1 to 5 and the table-of-contents graphic of the manuscript. Model curves are recomputed from the
 kernels; every plotted number of the fits comes from the result files of joint_fit.py, front_over_limit.py, bias_rule.py,
 published_values.py and paired_broadening.py.
   PYTHONPATH=src .venv/bin/python docs/paper/jpcc_figures.py   -> docs/paper/figures/jpcc_fig1..5.png, jpcc_toc.png
@@ -48,7 +48,7 @@ def fig1():
     d = D[D.source.str.contains("growth per cycle")]; a.errorbar(d.fill_measured_inputs, d.R_measured_inputs, yerr=d.R_sd, fmt="^", ms=4, mfc="none", mec="k", ecolor="k", elinewidth=0.5, capsize=1.2, lw=0, label="second reactor, 0.095 nm per cycle")
     P = pd.read_csv(FIG / "published_values.csv"); P = P[P.source.str.startswith(("Perez", "Haimi 2021", "Gao 2015", "Yim 2022"))]
     a.errorbar(P.fill, (P.v_low + P.v_high) / 2, yerr=(P.v_high - P.v_low) / 2, fmt="x", ms=4, color="0.35", elinewidth=0.5, capsize=1.2, lw=0, label="other published fronts (Table S7.1)")
-    a.set_xlim(0, 0.46); a.set_ylim(0, 2.15); a.set_xlabel("filled fraction f (measured inputs)"); a.set_ylabel("v = slope × depth / steepest front"); a.legend(loc="upper right", frameon=False, handletextpad=0.2, borderaxespad=0.2, fontsize=6); a.text(0.04, 0.04, "b", transform=a.transAxes, fontsize=9, fontweight="bold")
+    a.set_xlim(0, 0.46); a.set_ylim(0, 2.15); a.set_xlabel("filled fraction f"); a.set_ylabel("v = slope × depth / steepest front"); a.legend(loc="upper right", frameon=False, handletextpad=0.2, borderaxespad=0.2, fontsize=6); a.text(0.04, 0.04, "b", transform=a.transAxes, fontsize=9, fontweight="bold")
     T = pd.read_csv(ROOT / "data/lhar_profiles/yim2020_table1.csv"); T = T[(T.cycles == 500) & (T.H_nm == 500) & (T.magnification == 50) & T.pillar_layout.isin(["v1a", "v1b"])]; a = ax[2]
     a.loglog(T.x50_tilde, T.slope_dtheta_dxtilde, "o", ms=4, mfc="none", mec=BLUE, label="eight samples, 500 cycles"); c, cv = np.polyfit(np.log(T.x50_tilde), np.log(T.slope_dtheta_dxtilde), 1, cov="unscaled"); se = float(np.sqrt(cv[0, 0] * np.sum((np.log(T.slope_dtheta_dxtilde) - np.polyval(c, np.log(T.x50_tilde))) ** 2) / (len(T) - 2))); g = np.array([180, 300.0])
     a.loglog(g, np.exp(c[1]) * g ** c[0], "-", color=BLUE, lw=0.9, label=f"power law, exponent {c[0]:.2f} ± {se:.2f}"); fm = float((2 * T.S_IIb_nm / 500).mean()); a.loglog(g, (1 - fm / 2) / fm / g, "-", color="k", lw=0.8, label=f"steepest front, eq 3 (n = 1, f = {fm:.2f})")
@@ -83,11 +83,19 @@ def fig2():
         a.axhspan(0.004, 0.00572, color="0.85", lw=0, zorder=0); a.text(0.006, 0.0048, "benchmark\nvalues", fontsize=5.8, va="center", color="0.3")
         a.set_yscale("log"); a.set_ylim(0.0009, 1.6); a.set_xlim(0, 0.44); a.set_xlabel("filled fraction f (measured inputs)"); a.set_title(name); lab(a, t)
     ax[0].set_ylabel("fitted sticking coefficient s"); ax[1].set_yticklabels([])
-    N = pd.read_csv(FIG / "narrowing_strength_measured.csv"); a = ax[2]
-    for fam, col, mk, name in (("hydraulic", "k", "o", "hydraulic"), ("gas", RED, "s", "carrier gas")):
-        d = N[(N.set == "all") & (N.family == fam) & (N.smear == REF["smear"]) & (N.window == REF["window"])].sort_values("k"); e = d[d.k > 0]
-        k0 = float(d[d.k == 0].dev_k.iloc[0]); out[f"dev_k0_{fam}"] = k0; a.plot(e.k, e.dev_k, mk + "-", color=col, ms=3, lw=0.9, label=f"{name} (k = 0: +{k0:.0f})")
-    a.axvline(1.0, ymax=0.8, color="0.5", lw=0.6, ls=":"); a.set_xlabel("narrowing strength k (stretch k f)"); a.set_ylabel("Δ(−2 ln L), summed over profiles"); a.set_ylim(-5, 200); a.set_xlim(0.67, 1.23); a.legend(loc="upper left", frameon=False, bbox_to_anchor=(0.10, 1.0), fontsize=5.6, handlelength=1.6); lab(a, "c")
+    N = pd.read_csv(FIG / "narrowing_strength_measured.csv"); K3 = pd.read_csv(FIG / "k_scan_models.csv"); a = ax[2]      # k_scan_models.csv: docs/paper/robustness_checks.py kscan
+    for fam, col, name in (("hydraulic", "k", "hydraulic"), ("gas", RED, "carrier gas")):
+        d = N[(N.set == "all") & (N.family == fam) & (N.smear == REF["smear"]) & (N.window == REF["window"])].sort_values("k"); out[f"dev_k0_{fam}"] = float(d[d.k == 0].dev_k.iloc[0])
+        d = K3[(K3.family == fam) & (K3.smear == REF["smear"]) & (K3.window == REF["window"])].sort_values("k"); e = d[d.k > 0]
+        for c, ls, mname in (("one_value", "-", "one s"), ("random_effects", "--", "scatter in s"), ("free_per_profile", ":", "s per profile")):
+            k0 = float(d[d.k == 0]["dev_" + c].iloc[0]); out[f"dev_k0_{fam}_{c}"] = k0; out[f"k_best_{fam}_{c}"] = float(d.k[d["dev_" + c].idxmin()])
+            a.plot(e.k, e["dev_" + c], ls, color=col, lw=0.9, marker="o" if c == "one_value" else None, ms=2.2)
+    for sub in ("EDS", "Yim reflectometry"):                                                                             # each instrument alone, hydraulic model: numbers for the text
+        d = N[(N.set == sub) & (N.family == "hydraulic") & (N.smear == REF["smear"]) & (N.window == REF["window"])]; out[f"dev_k0_hydraulic_{sub.split()[-1]}"] = float(d[d.k == 0].dev_k.iloc[0])
+    a.axvline(1.0, ymax=0.60, color="0.5", lw=0.6, ls="-"); a.set_xlabel("narrowing strength k (stretch k f)"); a.set_ylabel("Δ(−2 ln L), summed over profiles"); a.set_ylim(-5, 300); a.set_xlim(0.67, 1.23); lab(a, "c")
+    hc = [plt.Line2D([], [], color="k", lw=0.9, label="hydraulic"), plt.Line2D([], [], color=RED, lw=0.9, label="carrier gas"), plt.Line2D([], [], color="0.4", lw=0.9, marker="o", ms=2.2, label="one s for all"),
+          plt.Line2D([], [], color="0.4", lw=0.9, ls="--", label="scatter in s"), plt.Line2D([], [], color="0.4", lw=0.9, ls=":", label="s per profile")]
+    a.legend(handles=hc, loc="upper left", frameon=False, bbox_to_anchor=(0.13, 1.0), fontsize=5.4, handlelength=2.0, labelspacing=0.3, borderaxespad=0.3)
     h = [plt.Line2D([], [], marker="o", mfc="none", mec=BLUE, color=BLUE, lw=0.5, ms=3.6, label="fixed gap"), plt.Line2D([], [], marker="s", mfc="none", mec=RED, color=RED, lw=0.5, ms=3.6, label="narrowing gap"),
          plt.Line2D([], [], marker="s", mfc="0.3", mec="0.3", lw=0, ms=3.6, label="EDS (filled)"), plt.Line2D([], [], marker="^", mfc="0.3", mec="0.3", lw=0, ms=4.2, label="other sources"), plt.Line2D([], [], marker=7, color="0.3", lw=0, ms=4, label="no upper limit below 0.2")]
     fig.legend(handles=h, loc="lower center", frameon=False, ncol=5, columnspacing=1.2, fontsize=6.6); fig.tight_layout(pad=0.4, w_pad=0.6, rect=(0, 0.07, 1, 1)); fig.savefig(OUT / "jpcc_fig2.png"); plt.close(fig); return out
@@ -149,17 +157,21 @@ def fig5():
 
 
 def toc():
-    """ACS table-of-contents graphic: 3.25 in x 1.75 in. One measured profile at 40 % filling: fixed gap at its own best fit, narrowing gap at the random-effects median."""
-    PR = {p["id"]: p for p in jf.profiles()}; p = PR["yim_eds_1000_left"]; fig = plt.figure(figsize=(3.25, 1.75)); a = fig.add_axes([0.13, 0.22, 0.85, 0.74])
-    w = (p["z"] >= 0.1 * p["z50"]) & (p["z"] <= REF["window"] * p["z50"]); a.plot(p["z"][w], p["y"][w], ".", color="0.3", ms=2.2)
-    P = pd.read_csv(FIG / "joint_fit_profiles.csv"); s0 = float(P[(P.id == p["id"]) & (P.family == "hydraulic") & ~P.narrowing & (P.smear == REF["smear"]) & (P.window == REF["window"])].s_best.iloc[0])
-    R = pd.read_csv(FIG / "random_effects_summary.csv"); s1 = float(R[(R.analysis == "main") & (R.family == "hydraulic") & R.narrowing & (R.smear == REF["smear"]) & (R.window == REF["window"])].s_median.iloc[0])
-    for narrow, col, ls, s in ((False, BLUE, "--", s0), (True, RED, "-", s1)):
-        g, m, rms, sk = jf.curve_at(p, "hydraulic", narrow, REF["smear"], REF["window"], s); a.plot(g, m, ls, color=col, lw=1.3)
-    a.text(0.03, 0.40, f"fixed gap, best fit s = {s0:.4f};\nfitted s falls tenfold\nas the channel fills", color=BLUE, fontsize=6.3, transform=a.transAxes, va="top"); a.text(0.97, 0.95, f"narrowing gap, s = {s1:.3f}:\nno significant trend with\nfilling in 29 published profiles", color=RED, fontsize=6.3, transform=a.transAxes, va="top", ha="right")
-    a.set_xlim(60, 330); a.set_ylim(-0.05, 1.15); a.set_xlabel("depth into the channel (gap heights)", fontsize=7, labelpad=1); a.set_ylabel("Al$_2$O$_3$ thickness", fontsize=7, labelpad=1); a.set_yticks([0, 0.5, 1]); a.tick_params(labelsize=6, length=2)
-    fig.savefig(OUT / "jpcc_toc.png"); plt.close(fig)
-
+    """ACS table-of-contents graphic: 3.25 in x 1.75 in. The value fitted to each of the 29 profiles against its filled fraction (hydraulic model,
+    reference variant): with a fixed gap it falls with filling (trend of the random-effects reading); with the narrowing gap it scatters about the median."""
+    P = pd.read_csv(FIG / "joint_fit_profiles.csv"); R = pd.read_csv(FIG / "random_effects_summary.csv"); R = R[(R.analysis == "main") & (R.family == "hydraulic") & (R.smear == REF["smear"]) & (R.window == REF["window"])]
+    fig = plt.figure(figsize=(3.25, 1.75)); a = fig.add_axes([0.135, 0.215, 0.845, 0.755]); g = np.linspace(0.03, 0.44, 50); info = {}
+    for narrow, col, mk in ((False, BLUE, "o"), (True, RED, "s")):
+        d = P[(P.family == "hydraulic") & (P.narrowing == narrow) & (P.smear == REF["smear"]) & (P.window == REF["window"]) & (P.kernel_too_short != True) & ~P.id.str.contains("gpc0104|arts|epma")]; q = R[R.narrowing == narrow].iloc[0]
+        op = d.no_upper_limit.fillna(False).astype(bool) if narrow else pd.Series(False, index=d.index)
+        a.plot(d.fill_meas, d.s_best, mk, ms=2.6, mfc=col, mec=col, mew=0.5, alpha=0.85)
+        if narrow: a.axhline(q.s_median, color=col, lw=1.1); a.fill_between(g, q.s_lo95, q.s_hi95, color=col, alpha=0.13, lw=0); info["median"] = float(q.s_median)
+        else: a.plot(g, q.s_trend_at_mean_f * np.exp(q.beta * (g - q.f_mean)), "--", color=col, lw=1.1); info["fold"] = float(np.exp(-q.beta * (d.fill_meas.max() - d.fill_meas.min())))
+    a.axhspan(0.004, 0.00572, color="0.82", lw=0, zorder=0); a.text(0.012, 0.0048, "benchmark values", fontsize=5.6, va="center", color="0.25")
+    a.text(0.025, 0.045, f"fixed gap: fitted value falls\n{info['fold']:.0f}-fold as the channel fills", color=BLUE, fontsize=6.0, transform=a.transAxes, va="bottom", ha="left")
+    a.text(0.985, 0.965, "narrowing gap: about 0.02, at least 0.007", color=RED, fontsize=6.0, transform=a.transAxes, va="top", ha="right")
+    a.set_yscale("log"); a.set_ylim(0.0009, 0.6); a.set_xlim(0, 0.44); a.set_xticks([0, 0.1, 0.2, 0.3, 0.4]); a.set_xlabel("fraction of the channel gap filled by the film", fontsize=7, labelpad=1); a.set_ylabel("sticking coefficient", fontsize=7, labelpad=1); a.tick_params(labelsize=6, length=2)
+    fig.savefig(OUT / "jpcc_toc.png"); plt.close(fig); return info
 
 LABEL = {"ylilammi2018_fig6": "Ylilammi 2018", "gao2015_fig5a": "Gao 2015", "haimi2021_A_opt": "Haimi 2021", "second_reactor_250": "second reactor, 250 cycles", "second_reactor_500": "second reactor, 500 cycles"}
 SCANS = ["yim08_scan_W100L5mm_20161216", "yim08_scan_W100L5mm_20170121", "yim08_scan_W80L0.5mm_20170121_1st", "yim08_scan_W80L0.5mm_20170121_2nd", "yim08_scan_W80L0.5mm_20170121_3rd", "yim08_scan_W90L1mm_20161221", "yim08_scan_W90L1mm_20170121_1st", "yim08_scan_W90L1mm_20170121_2nd"]
@@ -191,5 +203,5 @@ def figS1():
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     if "S1" in sys.argv: print(figS1()); sys.exit()
-    info = dict(fig1=fig1()); info["fig2"] = fig2(); info["fig3"] = fig3(); info["fig4"] = fig4(); info["fig5"] = fig5(); toc(); info["figS1"] = figS1()
+    info = dict(fig1=fig1()); info["fig2"] = fig2(); info["fig3"] = fig3(); info["fig4"] = fig4(); info["fig5"] = fig5(); info["toc"] = toc(); info["figS1"] = figS1()
     (OUT / "jpcc_figures_audit.json").write_text(json.dumps(info, indent=1)); print(json.dumps(info, indent=1))

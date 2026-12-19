@@ -1,0 +1,24 @@
+# Vandalon & Kessels, Langmuir 2019, 35, 10374, Fig. 4, TMA half-cycles at 100 C on SiO2 (relative -CH3 coverage), read from
+# the vector drawing of the PDF (marker centres, pt): per panel theta = (y0 - y)/20.82 with y0 = 106.73, 148.12, 189.50, 230.89;
+# t = (x - 113.13)/0.4084 ms. Fit time constants printed in the figure: 28, 10, 9, 9 ms.
+panel,t_ms,theta
+cycle1,0,0.000
+cycle1,20,0.483
+cycle1,40,0.770
+cycle1,60,0.874
+cycle1,80,0.913
+cycle1,100,0.952
+cycle1,120,0.972
+cycle1,140,0.987
+cycle1,160,1.000
+cycle2,0,0.543
+cycle2,20,0.950
+cycle2,40,1.000
+cycle3,0,0.619
+cycle3,20,0.956
+cycle3,40,0.998
+cycle3,60,1.000
+steady_growth,0,0.568
+steady_growth,20,0.892
+steady_growth,40,0.938
+steady_growth,60,0.930

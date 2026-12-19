@@ -71,8 +71,11 @@ docs/paper/SI_outline.md
 docs/novelty/
 figures/ballistic_frames/
 figures/pillar_mc/
+figures/pillar_mc_steps/
 lib/pillarmc/pillarmc
 figures/mechanism_hydraulic_kernel*.npz
+figures/profile_fits_hydraulic_ext*.npz
+figures/precursor_kernel*.npz
 figures/pillar_mc_multicycle/
 
 # source-figure crops used for digitising (not redistributed)

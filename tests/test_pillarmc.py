@@ -44,7 +44,7 @@ def test_gas_diffusion_matches_chapman_enskog_and_thermalises(exe):
 
 def test_ideal_slit_front_and_tail(exe, tmp_path):
     z50, tail, _ = run(exe, tmp_path, "ideal")
-    assert 189 < z50 < 201                                    # 195 heights at s = 0.02, 3.0 Pa s (Machball: within 2.4 %)
+    assert 189 < z50 < 201                                    # 195 heights at s = 0.02, 3.0 Pa s (Machball: front depth within 1.6 %, figures/pillar_mc_machball.csv)
     assert 0.06 < tail < 0.12                                 # the free-molecular tail 60 heights ahead of the front
 
 

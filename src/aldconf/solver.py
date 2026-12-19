@@ -155,6 +155,51 @@ def simulate(proc: Process) -> Result:
     return Result(x=x, theta=theta, thickness=thickness, opening=opening, n_last=n, process=proc)
 
 
+def simulate_exposures(proc: Process, exposures, substeps: int = 100):
+    """Coverage of an initially bare feature after each of a rising list of exposures (Pa s): one half-cycle, gap fixed.
+
+    The march is cumulative. The coverage after exposure E_k is the start of the interval to E_{k+1}, and every interval is
+    split into `substeps` coverage updates, with the gas profile solved again before each. With exposures spaced as
+    E_end (k / K)^2 the front advances by the same distance in every interval, so the step stays a fixed fraction of the
+    distance over which the gas decays ahead of the front. `simulate`, called once per exposure with a fixed number of
+    sub-steps, takes steps that grow with the exposure; its front then lags at large exposures and large sticking
+    coefficients (tests/test_exposure_ladder.py).
+    `proc.p_partial` sets the pressure at the mouth and the time of exposure E is E / p_partial; `proc.t_dose`, `cycles`,
+    `n_substeps` and `narrowing` are not used. Returns (x, theta) with theta of shape (len(exposures), n_cells)."""
+    g = proc.geometry
+    pr = proc.precursor
+    N = proc.n_cells
+    x = (np.arange(N) + 0.5) * g.length / N
+    opening = _initial_opening(g, x)
+    vbar = mean_speed(proc.T, pr.mass_amu)
+    n0 = number_density(proc.p_partial, proc.T)
+    D = knudsen_diffusivity(g.hydraulic_diameter(opening), proc.T, pr.mass_amu, proc.knudsen_factor * _geometry_factor(g))
+    if proc.p_total is not None:
+        D = bosanquet(D, gas_diffusivity(proc.T, proc.p_total, pr.mass_amu, pr.sigma))
+    D_face = np.empty(N + 1)
+    D_face[1:-1] = 2.0 * D[:-1] * D[1:] / (D[:-1] + D[1:])
+    D_face[0] = D[0]
+    D_face[-1] = D[-1]
+    sv = g.surface_to_volume(opening)
+    A_face, A_cell = _area_terms(g, opening)
+    exposures = np.asarray(exposures, dtype=float)
+    if exposures.ndim != 1 or len(exposures) == 0 or exposures[0] <= 0 or np.any(np.diff(exposures) <= 0):
+        raise ValueError("exposures must be a rising list of positive values")
+    theta = np.zeros(N)
+    out = np.empty((len(exposures), N))
+    t_prev = 0.0
+    for i, e in enumerate(exposures):
+        t = e / proc.p_partial
+        dt = (t - t_prev) / substeps
+        for _ in range(substeps):
+            k = sv * (vbar / 4.0) * (pr.sticking * (1.0 - theta) + pr.recombination)
+            n = _solve_gas(x, D_face, k, n0, A_face, A_cell)
+            theta = 1.0 - (1.0 - theta) * np.exp(-pr.sticking * (vbar / 4.0) * n * dt / pr.site_density)
+        t_prev = t
+        out[i] = theta
+    return x, out
+
+
 def step_coverage(res: Result, depth: Optional[float] = None, entrance_fraction: float = 0.02):
     """Thickness at `depth` (default: feature bottom) over thickness near the mouth."""
     ref = res.thickness[: max(1, int(entrance_fraction * len(res.x)))].mean()

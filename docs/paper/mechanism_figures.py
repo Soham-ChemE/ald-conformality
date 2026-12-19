@@ -25,7 +25,7 @@ for name, label, c, ls in VARIANTS:
     run = K[S0]; E, TH, z = run
     z50 = np.array([mt.front(run, e, 0)[0] for e in E]); ok = np.isfinite(z50)
     if ok.sum() < 5 or np.nanmax(z50) < Z0: continue
-    e = float(np.interp(Z0, z50[ok], E[ok])); th = mt.at(E, TH, e); sl = mt.front(run, e, 0)[1]
+    e = float(np.interp(Z0, z50[ok], E[ok])); th = mt.at(E, TH, e, z); sl = mt.front(run, e, 0)[1]
     diag[name] = dict(label=label.replace("$", ""), exposure_Pa_s=round(e, 2), A=round(S0 / sl ** 2, 1), slope=round(float(sl), 4), tail_plus_60=round(float(np.interp(Z0 + 60, z, th)), 4), tail_plus_100=round(float(np.interp(Z0 + 100, z, th)), 4))
     curves[name] = (z, th)
 (FIG / "mechanism_transport.json").write_text(json.dumps(dict(s=S0, z50=Z0, variants=diag), indent=1))
@@ -46,7 +46,7 @@ fig.tight_layout(); fig.savefig(OUT / "fig9_transport_candidates.png"); plt.clos
 from aldconf import Slit, Precursor, Process, simulate
 def prof(H, cyc, s, narrow):
     pr = Precursor(sticking=s, site_density=4e18, mass_amu=72.09, gpc=1e-10)
-    r = simulate(Process(Slit(H, 250e-6 * H / 500e-9, knudsen_correction="none"), pr, T=573.15, p_partial=25, t_dose=0.1, cycles=cyc, n_cells=400, n_substeps=60, knudsen_factor=1.0, narrowing=narrow))
+    r = simulate(Process(Slit(H, 250e-6 * H / 500e-9, knudsen_correction="none"), pr, T=573.15, p_partial=25, t_dose=0.1, cycles=cyc, n_cells=400, n_substeps=600, knudsen_factor=1.0, narrowing=narrow))     # 600 steps per cycle since 2026-12-18 (60 before; the comparison is between two runs of the same solver)
     return r.x / H, r.thickness / r.thickness[:10].mean()
 rows = []; fig, ax = plt.subplots(1, 3, figsize=(11, 3.4))
 for (H, cyc), c in zip(((500e-9, 250), (500e-9, 500), (500e-9, 1000), (100e-9, 500), (2000e-9, 500)), ("C0", "C1", "C2", "C3", "C4")):

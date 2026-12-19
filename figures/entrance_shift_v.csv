@@ -1,0 +1,26 @@
+source,front,z50_um,v,v_minus_5um,v_plus_5um,change_5um_pct,crosses_5um,v_minus_10um,v_plus_10um,change_10um_pct,crosses_10um
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 1 (v1a, 0.1-4.0-0.1-4.0)",140.0,0.76,0.733,0.787,3.6,,0.706,0.814,7.1,0.8
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 2 (v1b, 0.1-4.0-0.1-4.0)",140.0,0.66,0.636,0.684,3.6,,0.613,0.707,7.1,
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 3 (v2a, 0.1-4.0-0.1-4.0)",110.0,0.83,0.792,0.868,4.5,0.8,0.755,0.905,9.1,0.8
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 4 (v1b, 0.1-4.0-0.1-4.0)",105.0,0.73,0.695,0.765,4.8,,0.66,0.8,9.5,
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 8 (v1b, 0.1-4.0-0.1-4.0)",106.0,0.81,0.772,0.848,4.7,0.8,0.734,0.886,9.4,0.8
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 10 (v1b, 0.1-4.0-0.1-4.0)",115.0,0.47,0.45,0.49,4.3,,0.429,0.511,8.7,0.5
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 11 (v1b, 0.1-4.0-0.1-4.0)",95.0,0.82,0.777,0.863,5.3,0.8,0.734,0.906,10.5,0.8
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 12 (v1b, 0.1-4.0-0.1-4.0)",96.0,0.79,0.749,0.831,5.2,0.8,0.708,0.872,10.4,0.8
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 13 (v1b, 0.2-4.0-0.1-4.0)",133.0,0.72,0.693,0.747,3.8,,0.666,0.774,7.5,
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 14 (v2a, 0.4-4.0-0.1-4.0)",197.0,0.34,0.331,0.349,2.5,,0.323,0.357,5.1,
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 15 (v1b, 0.1-1.0-0.1-1.0)",99.0,0.65,0.617,0.683,5.1,,0.584,0.716,10.1,
+"Yim 2020 Table 1 (reflectometry, authors' line fit)","sample 16 (v1b, 0.1-10.0-0.1-10.0)",109.0,0.75,0.716,0.784,4.6,,0.681,0.819,9.2,0.8
+"Yim 2020 sample 8, eight single scans (this work, LS 25-75 %)",sample 8 mean of scans,107.5,0.87,0.83,0.91,4.7,,0.789,0.951,9.3,0.8
+"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","250 cycles, left channel",116.0,0.82,0.785,0.855,4.3,0.8,0.749,0.891,8.6,0.8
+"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","250 cycles, right channel",116.2,0.83,0.794,0.866,4.3,0.8,0.759,0.901,8.6,0.8
+"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","500 cycles, left channel",139.2,1.1,1.061,1.139,3.6,,1.021,1.179,7.2,
+"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","500 cycles, right channel",137.2,1.17,1.127,1.213,3.6,,1.085,1.255,7.3,
+"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","1000 cycles, left channel",99.5,0.87,0.826,0.914,5.0,,0.783,0.957,10.0,0.8
+"Yim 2020 ESI Fig. S8 (SEM-EDS, digitised)","1000 cycles, right channel",99.4,0.91,0.864,0.956,5.0,,0.818,1.002,10.1,1.0
+"second reactor, guide Fig. 20 (reflectometry, digitised), entrance 5 um before the step","250 cycles, nominal gap",162.0,0.85,0.824,0.876,3.1,,0.798,0.902,6.2,0.8
+"second reactor, guide Fig. 20 (reflectometry, digitised), entrance 5 um before the step","250 cycles, gap 460 nm (Ikonen 2026)",162.0,0.93,0.901,0.959,3.1,,0.873,0.987,6.2,
+"second reactor, film from a growth per cycle of 0.095 nm","250 cycles, nominal gap",162.0,0.67,0.649,0.691,3.1,,0.629,0.711,6.2,
+"second reactor, guide Fig. 20 (reflectometry, digitised), entrance 5 um before the step","500 cycles, nominal gap",153.7,1.17,1.132,1.208,3.3,,1.094,1.246,6.5,
+"second reactor, guide Fig. 20 (reflectometry, digitised), entrance 5 um before the step","500 cycles, gap 460 nm (Ikonen 2026)",153.7,1.29,1.248,1.332,3.3,,1.206,1.374,6.5,
+"second reactor, film from a growth per cycle of 0.095 nm","500 cycles, nominal gap",153.7,0.96,0.929,0.991,3.3,,0.898,1.022,6.5,1.0

@@ -27,7 +27,10 @@
 //   molecule in a light gas is kept. Walls re-emit (and the mouth admits) with the flux-weighted Maxwell speed at T.
 //   Defaults: T=573.15 K, m1=72.09 (TMA monomer), m2=28.0134 (N2), d12=4.825 A (TMA 5.91 A, N2 3.74 A; Ylilammi 2018).
 // usage: pillarmc s E_end_Pa_s N_steps M_per_step H_um L_um  a_um(0 = no pillars) R_um  W_um(0 = unbounded)  seed threads out.csv [n_cos f_spec f_retro lambda_um] [key=value ...]
-//   keys: ncos fspec fretro lambda(um) p(Pa) T(K) m1(amu) m2(amu) d12(Angstrom) tfile(path)
+//   keys: ncos fspec fretro lambda(um) p(Pa) T(K) m1(amu) m2(amu) d12(Angstrom) tfile(path) every(steps)
+// Time step: the gas field of a step is that of the coverage at its start, so the front may advance only a small part of its
+//   own width per step. For a given number of test particles in all (N x M) the cost does not depend on N: use many steps
+//   with few particles each, and every=<n> to write only every n-th step (and the last). docs/paper/run_pillar_mc.py.
 // Film already on the plates (channel narrowing): tfile=<path> gives one film thickness in um per x-bin (bin = one initial gap
 //   height H); the lower plate surface is then z = t(x) and the upper z = H - t(x), linear between bin centres, with the cosine
 //   law about the local (slightly tilted) normal. The mouth admits molecules over its open height H - 2 t(0). Pillars keep
@@ -51,6 +54,7 @@ struct Geo { double H, L, a, R, W, rowdx, x1; int nrows; bool pillars, walls; };
 static const double PI = 3.14159265358979323846, INF = 1e300;
 static double NCOS = 1.0, FSPEC = 0.0, FRETRO = 0.0, LAMBDA = 0.0;
 static double PGAS = 0.0, TEMP = 573.15, M1 = 72.09, M2 = 28.0134, D12 = 4.825;       // Pa, K, amu, amu, Angstrom
+static int EVERY = 1;                                                                   // write every EVERY-th step
 static double C1 = 0, C2 = 0, NSIGMA = 0;                                               // most probable speeds (m/s), n*sigma (1/m)
 static const double KB = 1.380649e-23, AMU = 1.66053906660e-27;
 static std::vector<double> TF;                                                        // film thickness per bin (m); empty = bare plates
@@ -201,6 +205,7 @@ int main(int argc, char **argv) {
   { double *pos[4] = {&NCOS, &FSPEC, &FRETRO, &LAMBDA}; const char *keys[9] = {"ncos", "fspec", "fretro", "lambda", "p", "T", "m1", "m2", "d12"}; double *val[9] = {&NCOS, &FSPEC, &FRETRO, &LAMBDA, &PGAS, &TEMP, &M1, &M2, &D12}; int np = 0;
     for (int i = 13; i < argc; i++) { std::string a(argv[i]); size_t e = a.find('=');
       if (e == std::string::npos) { if (np < 4) *pos[np++] = atof(argv[i]); continue; }
+      if (a.substr(0, e) == "every") { EVERY = std::max(1, atoi(a.c_str() + e + 1)); continue; }
       if (a.substr(0, e) == "tfile") { FILE *tf = std::fopen(a.c_str() + e + 1, "r"); if (!tf) { std::fprintf(stderr, "cannot read %s\n", a.c_str() + e + 1); return 2; } double x; while (std::fscanf(tf, "%lf", &x) == 1) TF.push_back(x * 1e-6); std::fclose(tf); continue; }
       bool ok = false; for (int k = 0; k < 9; k++) if (a.substr(0, e) == keys[k]) { *val[k] = atof(a.c_str() + e + 1); ok = true; }
       if (!ok) { std::fprintf(stderr, "unknown option %s\n", argv[i]); return 2; } }
@@ -213,7 +218,7 @@ int main(int argc, char **argv) {
   double Aplate = 2 * G.H * Wy, Awall = 2 * G.H * G.H;         // per x-bin: both plates; both side walls
   double npil_per_row = G.pillars ? (G.walls ? std::floor(G.W / G.a) : 1.0) : 0, Apil = npil_per_row * 2 * PI * G.R * G.H;
   FILE *f = std::fopen(out, "w"); if (!f) return 3;
-  std::fprintf(f, "# s=%g H=%g L=%g a=%g R=%g W=%g M=%ld N=%d seed=%llu n_cos=%g f_spec=%g f_retro=%g lambda=%g p=%g T=%g m1=%g m2=%g d12=%g\n", s, G.H, G.L, G.a, G.R, G.W, M, N, (unsigned long long)seed, NCOS, FSPEC, FRETRO, LAMBDA, PGAS, TEMP, M1, M2, D12);
+  std::fprintf(f, "# s=%g H=%g L=%g a=%g R=%g W=%g M=%ld N=%d seed=%llu n_cos=%g f_spec=%g f_retro=%g lambda=%g p=%g T=%g m1=%g m2=%g d12=%g every=%d\n", s, G.H, G.L, G.a, G.R, G.W, M, N, (unsigned long long)seed, NCOS, FSPEC, FRETRO, LAMBDA, PGAS, TEMP, M1, M2, D12, EVERY);
   double Eprev = 0;
   for (int k = 1; k <= N; k++) {
     double E = Eend * (double(k) / N) * (double(k) / N), dE = E - Eprev; Eprev = E;
@@ -226,7 +231,7 @@ int main(int argc, char **argv) {
     for (int b = 0; b < nb; b++) { double c = 0, cw = 0; for (int i = 0; i < nt; i++) { c += T[i].plate[b]; cw += T[i].wall[b]; }
       thP[b] = 1 - (1 - thP[b]) * std::exp(-s * w * scale * c / (N0 * Aplate)); if (G.walls) thW[b] = 1 - (1 - thW[b]) * std::exp(-s * w * scale * cw / (N0 * Awall)); }
     for (size_t r = 0; r < thPil.size() && G.pillars; r++) { double c = 0; for (int i = 0; i < nt; i++) c += T[i].pil[r]; thPil[r] = 1 - (1 - thPil[r]) * std::exp(-s * w * scale * c / (N0 * Apil)); }
-    std::fprintf(f, "%.6g", E); for (int b = 0; b < nb; b++) std::fprintf(f, ",%.5f", thP[b]); std::fprintf(f, "\n");
-    if (k % 20 == 0 || k == N) { int i50 = 0; while (i50 < nb && thP[i50] > 0.5) i50++; std::fprintf(stderr, "step %d/%d  E %.3f Pa s  z50 ~ %d H\n", k, N, E, i50); }
+    if (k % EVERY == 0 || k == N) { std::fprintf(f, "%.6g", E); for (int b = 0; b < nb; b++) std::fprintf(f, ",%.5f", thP[b]); std::fprintf(f, "\n"); }
+    if (k % (20 * EVERY) == 0 || k == N) { int i50 = 0; while (i50 < nb && thP[i50] > 0.5) i50++; std::fprintf(stderr, "step %d/%d  E %.3f Pa s  z50 ~ %d H\n", k, N, E, i50); }
   }
   std::fclose(f); return 0; }

@@ -1,0 +1,17 @@
+curve,quantity,value
+cycle 1 on SiO2,best K,0.93
+cycle 1 on SiO2,"K, lower 95 %",0.48
+cycle 1 on SiO2,"K, upper 95 %",1.95
+cycle 1 on SiO2,"time constant of the Langmuir fit, ms",28.6
+cycle 1 on SiO2,rms at K = 0.03,0.0468
+cycle 1 on SiO2,rms at K = 0.1,0.042
+cycle 1 on SiO2,rms at K = 0.3,0.028
+cycle 1 on SiO2,rms at K = 1,0.0132
+cycle 1 on SiO2,rms at K = 3,0.0251
+cycle 1 on SiO2,rms at K = 10,0.0347
+steady growth,fraction of the rise at 20 ms,0.885
+steady growth,"time constant, ms",9.2
+steady growth,"time constant, lower 95 % (point scatter of cycle 1), ms",5.8
+steady growth,"time constant, upper 95 %, ms",12.3
+steady growth,S_exp at the upper time constant,0.0029
+steady growth,S_exp at the lower time constant,0.0062

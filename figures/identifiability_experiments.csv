@@ -1,13 +1,13 @@
 test,s,exposure,z50_0Pa,z50_100Pa,z50_300Pa,z50_1000Pa,monte_carlo,hydraulic_bosanquet,quantity,monte_carlo_no_gas,measured
-"depth against carrier pressure, 500 nm gap, 500 cycles",0.008,3.0,185.7,180.5,171.1,154.4,0.855,0.976,depth at 1000 Pa / depth at 100 Pa,,
-"depth against carrier pressure, 500 nm gap, 500 cycles",0.008,4.0,218.2,210.8,199.0,179.1,0.85,0.976,depth at 1000 Pa / depth at 100 Pa,,
-"depth against carrier pressure, 500 nm gap, 500 cycles",0.0158,3.0,186.2,180.2,172.5,154.4,0.856,0.976,depth at 1000 Pa / depth at 100 Pa,,
-"depth against carrier pressure, 500 nm gap, 500 cycles",0.0158,4.0,218.4,210.1,200.6,178.8,0.851,0.976,depth at 1000 Pa / depth at 100 Pa,,
-"reduced depth, 2000 nm gap over 500 nm gap",0.0125,3.5,,,,,0.912,0.976,Yim 2020 samples 9 and 8; not stated to share a run,0.981,0.903
-"reduced depth, 100 nm gap over 500 nm gap",0.0125,3.5,,,,,0.716,,Yim 2020 samples 7 and 8; depth of sample 7 tabulated as 10 um; membrane sag not modelled,0.646,0.451
-"reduced depth, 2000 nm gap over 500 nm gap",0.0125,4.5,,,,,0.911,0.976,Yim 2020 samples 9 and 8; not stated to share a run,0.974,0.903
-"reduced depth, 100 nm gap over 500 nm gap",0.0125,4.5,,,,,0.72,,Yim 2020 samples 7 and 8; depth of sample 7 tabulated as 10 um; membrane sag not modelled,0.649,0.451
-"reduced depth, 2000 nm gap over 500 nm gap",0.02,3.5,,,,,0.912,0.976,Yim 2020 samples 9 and 8; not stated to share a run,0.977,0.903
-"reduced depth, 100 nm gap over 500 nm gap",0.02,3.5,,,,,0.718,,Yim 2020 samples 7 and 8; depth of sample 7 tabulated as 10 um; membrane sag not modelled,0.644,0.451
-"reduced depth, 2000 nm gap over 500 nm gap",0.02,4.5,,,,,0.908,0.976,Yim 2020 samples 9 and 8; not stated to share a run,0.97,0.903
-"reduced depth, 100 nm gap over 500 nm gap",0.02,4.5,,,,,0.722,,Yim 2020 samples 7 and 8; depth of sample 7 tabulated as 10 um; membrane sag not modelled,0.649,0.451
+"depth against carrier pressure, 500 nm gap, 500 cycles",0.008,3.0,187.3,183.1,173.8,157.0,0.857,0.976,depth at 1000 Pa / depth at 100 Pa,,
+"depth against carrier pressure, 500 nm gap, 500 cycles",0.008,4.0,220.2,214.1,202.1,182.3,0.851,0.976,depth at 1000 Pa / depth at 100 Pa,,
+"depth against carrier pressure, 500 nm gap, 500 cycles",0.0158,3.0,188.5,184.2,174.8,158.1,0.859,0.976,depth at 1000 Pa / depth at 100 Pa,,
+"depth against carrier pressure, 500 nm gap, 500 cycles",0.0158,4.0,221.3,215.1,203.1,183.2,0.852,0.976,depth at 1000 Pa / depth at 100 Pa,,
+"reduced depth, 2000 nm gap over 500 nm gap",0.0125,3.5,,,,,0.922,0.976,Yim 2020 samples 9 and 8; not stated to share a run,0.999,0.903
+"reduced depth, 100 nm gap over 500 nm gap",0.0125,3.5,,,,,0.716,,Yim 2020 samples 7 and 8; depth of sample 7 tabulated as 10 um; membrane sag not modelled,0.653,0.451
+"reduced depth, 2000 nm gap over 500 nm gap",0.0125,4.5,,,,,0.921,0.976,Yim 2020 samples 9 and 8; not stated to share a run,0.993,0.903
+"reduced depth, 100 nm gap over 500 nm gap",0.0125,4.5,,,,,0.724,,Yim 2020 samples 7 and 8; depth of sample 7 tabulated as 10 um; membrane sag not modelled,0.657,0.451
+"reduced depth, 2000 nm gap over 500 nm gap",0.02,3.5,,,,,0.923,0.976,Yim 2020 samples 9 and 8; not stated to share a run,1.0,0.903
+"reduced depth, 100 nm gap over 500 nm gap",0.02,3.5,,,,,0.718,,Yim 2020 samples 7 and 8; depth of sample 7 tabulated as 10 um; membrane sag not modelled,0.651,0.451
+"reduced depth, 2000 nm gap over 500 nm gap",0.02,4.5,,,,,0.923,0.976,Yim 2020 samples 9 and 8; not stated to share a run,0.995,0.903
+"reduced depth, 100 nm gap over 500 nm gap",0.02,4.5,,,,,0.726,,Yim 2020 samples 7 and 8; depth of sample 7 tabulated as 10 um; membrane sag not modelled,0.659,0.451

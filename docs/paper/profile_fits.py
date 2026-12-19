@@ -33,20 +33,7 @@ HI = {"gas300": "gas300hi", "gas300_deep": "gas300deephi", "walls90_pillars49": 
 S_HYD_EXT = (0.001, 0.0016, 0.1, 0.2)
 def hyd_ext(deep):
     """The hydraulic kernel of mechanism_test at four more sticking coefficients (same solver, grid and exposure ladder)."""
-    cache = mt.FIG / ("profile_fits_hydraulic_ext_deep.npz" if deep else "profile_fits_hydraulic_ext.npz")
-    if cache.exists():
-        z = np.load(cache); return {float(s): (z["E"], z[f"th_{s}"], z["z"]) for s in z["s"]}
-    from aldconf import Slit, Precursor, Process, simulate
-    E = (90.0 if deep else 16.0) * (np.arange(1, 121) / 120.0) ** 2; zz = np.arange(1200 if deep else 400) + 0.5; out = {}
-    for s in S_HYD_EXT:
-        TH = []
-        for e in E:
-            pr = Precursor(sticking=s, site_density=4e18, mass_amu=72.09, gpc=1e-10)
-            r = simulate(Process(Slit(500e-9, 600e-6 if deep else 200e-6, knudsen_correction="none"), pr, T=573.15, p_partial=e / 0.1, t_dose=0.1, cycles=1, n_cells=1200 if deep else 400, n_substeps=60, knudsen_factor=1.0, narrowing=False))
-            TH.append(np.interp(zz, r.x / 500e-9, r.thickness / 1e-10))
-        out[s] = (E, np.array(TH), zz); print("hydraulic kernel", "deep" if deep else "", s, flush=True)
-    np.savez_compressed(cache, E=E, z=zz, s=np.array(list(out)), **{f"th_{s}": v[1] for s, v in out.items()})
-    return out
+    return mt.hydraulic_runs(S_HYD_EXT, deep, "profile_fits_hydraulic_ext")
 def kern(name):
     K = dict(mt.kernel(name))
     if name in HI: K.update(mt.mc_kernel(HI[name]))
@@ -56,8 +43,8 @@ def kern(name):
 ND = 81
 def tables(z, y, fill, spot, K, n, narrow):
     """Model on the data grid for every simulated s, tabulated at ND common half-depths around the measured one (0.8 to 1.25
-    times it). For each s the model is computed on a fine exposure ladder and interpolated between neighbouring exposures to
-    each target depth, so that entry k of every s has the same front position and only the shape differs."""
+    times it). For each s the exposure that puts the front at each target depth is read from a fine exposure ladder and the
+    model is computed at that exposure, so that entry k of every s has the same front position and only the shape differs."""
     k50 = int(np.argmax(y < 0.5)); z50 = z[k50 - 1] + (y[k50 - 1] - 0.5) / (y[k50 - 1] - y[k50]) * (z[k50] - z[k50 - 1]) if k50 > 0 else z[0]; DT = np.linspace(0.8, 1.25, ND) * z50; S = sorted(K); out = []; zz = np.concatenate([[1.0, 2.0, 3.0, 4.0], z]); xd = np.arange(2.0, 1.6 * z50, 2.0)
     for s in S:
         run = K[s]; E = run[0]; f = fill if narrow else 0.0
@@ -65,12 +52,12 @@ def tables(z, y, fill, spot, K, n, narrow):
         if ok.sum() < 2 or np.nanmax(d) < 0.7 * z50: out.append(np.full((ND, len(z)), np.nan)); continue
         lo = Ec[ok][np.searchsorted(d[ok], 0.7 * z50).clip(0, ok.sum() - 1)]; hi = Ec[ok][np.searchsorted(d[ok], 1.4 * z50).clip(0, ok.sum() - 1)]
         lo, hi = min(lo, hi) * 0.8, min(max(lo, hi) * 1.25, E[-1]); G = np.geomspace(max(lo, E[1]), hi, NE)
-        M = np.array([mt.cumulative(run, e, f, np.concatenate([zz, xd]), spot, n) for e in G]); M = M / M[:, :4].mean(1)[:, None]; P = M[:, 4:4 + len(z)]; Q = M[:, 4 + len(z):]
+        M = np.array([mt.cumulative(run, e, f, np.concatenate([zz[:4], xd]), spot, n) for e in G]); Q = M[:, 4:] / M[:, :4].mean(1)[:, None]
         d50 = np.array([xd[max(int(np.argmax(q < 0.5)), 1) - 1] + (q[max(int(np.argmax(q < 0.5)), 1) - 1] - 0.5) / max(q[max(int(np.argmax(q < 0.5)), 1) - 1] - q[max(int(np.argmax(q < 0.5)), 1)], 1e-9) * 2.0 if (q < 0.5).any() else np.nan for q in Q])
-        T = np.full((ND, len(z)), np.nan); g = np.isfinite(d50) & (np.concatenate([[True], np.diff(d50) > 0]) if len(d50) > 1 else True); dd, PP = d50[g], P[g]
-        for k, t in enumerate(DT):
-            if len(dd) < 2 or t < dd[0] or t > dd[-1]: continue
-            a = int(np.searchsorted(dd, t)); a = min(max(a, 1), len(dd) - 1); w = (t - dd[a - 1]) / (dd[a] - dd[a - 1]); T[k] = (1 - w) * PP[a - 1] + w * PP[a]
+        T = np.full((ND, len(z)), np.nan); g = np.isfinite(d50) & (np.concatenate([[True], np.diff(d50) > 0]) if len(d50) > 1 else True); dd = d50[g]
+        for k, t in enumerate(DT):                                  # the model at the exposure that puts its front at depth t (since 2026-12-18; before, the two
+            if len(dd) < 2 or t < dd[0] or t > dd[-1]: continue     # neighbouring ladder profiles were mixed, which broadens a steep front)
+            m = mt.cumulative(run, float(np.exp(np.interp(t, dd, np.log(G[g])))), f, zz, spot, n); T[k] = m[4:] / m[:4].mean()
         out.append(T)
     return np.array(S), np.array(out)                                   # (nS,), (nS, ND, nz); NaN where a depth is not reached
 NSUB = 6

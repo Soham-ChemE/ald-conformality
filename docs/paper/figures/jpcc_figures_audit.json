@@ -7,40 +7,54 @@
  },
  "fig2": {
   "hydraulic_fixed": {
-   "median": 0.0067,
-   "factor": 1.84,
+   "median": 0.00651,
+   "factor": 1.76,
    "beta": -5.5
   },
   "hydraulic_narrowing": {
-   "median": 0.0245,
-   "factor": 2.11,
-   "beta": -1.5
+   "median": 0.0231,
+   "factor": 2.01,
+   "beta": -1.0
   },
   "gas_fixed": {
-   "median": 0.0112,
+   "median": 0.0116,
    "factor": 1.84,
-   "beta": -6.0
+   "beta": -7.0
   },
   "gas_narrowing": {
-   "median": 0.058,
-   "factor": 2.88,
-   "beta": -0.5
+   "median": 0.0532,
+   "factor": 2.69,
+   "beta": -1.5
   },
-  "dev_k0_hydraulic": 217.9,
-  "dev_k0_gas": 312.5
+  "dev_k0_hydraulic": 243.6,
+  "dev_k0_hydraulic_one_value": 243.6,
+  "k_best_hydraulic_one_value": 0.925,
+  "dev_k0_hydraulic_random_effects": 153.8,
+  "k_best_hydraulic_random_effects": 0.85,
+  "dev_k0_hydraulic_free_per_profile": 123.2,
+  "k_best_hydraulic_free_per_profile": 0.85,
+  "dev_k0_gas": 361.9,
+  "dev_k0_gas_one_value": 361.9,
+  "k_best_gas_one_value": 1.0,
+  "dev_k0_gas_random_effects": 237.0,
+  "k_best_gas_random_effects": 0.925,
+  "dev_k0_gas_free_per_profile": 207.1,
+  "k_best_gas_free_per_profile": 0.9,
+  "dev_k0_hydraulic_EDS": 196.4,
+  "dev_k0_hydraulic_reflectometry": 89.6
  },
  "fig3": {
   "yim03_refl_without": [
    0.02,
-   0.0374
+   0.0388
   ],
   "yim03_refl_with": [
    0.025,
-   0.0154
+   0.0153
   ],
   "ylilammi2018_fig6_without": [
    0.02,
-   0.0417
+   0.0421
   ],
   "ylilammi2018_fig6_with": [
    0.025,
@@ -48,31 +62,31 @@
   ],
   "second_reactor_500_without": [
    0.02,
-   0.0633
+   0.0629
   ],
   "second_reactor_500_with": [
    0.025,
-   0.0324
+   0.0318
   ],
   "yim_eds_1000_left_without": [
    0.02,
-   0.081
+   0.0818
   ],
   "yim_eds_1000_left_with": [
    0.025,
-   0.0171
+   0.0166
   ],
   "gao2015_fig5a_without": [
    0.02,
-   0.0435
+   0.0456
   ],
   "gao2015_fig5a_with": [
    0.025,
-   0.0255
+   0.0254
   ],
   "haimi2021_A_opt_without": [
    0.02,
-   0.0882
+   0.0888
   ],
   "haimi2021_A_opt_with": [
    0.025,
@@ -116,53 +130,57 @@
    "Schwille 2017: s(TMA) 0.02"
   ]
  },
+ "toc": {
+  "fold": 7.6522521254786415,
+  "median": 0.0231
+ },
  "figS1": {
   "yim09_refl": [
-   0.0355,
-   0.0142
+   0.0351,
+   0.0134
   ],
   "yim_eds_250_left": [
-   0.0443,
-   0.0266
+   0.0441,
+   0.0264
   ],
   "yim_eds_250_right": [
-   0.0438,
-   0.0333
+   0.0432,
+   0.0328
   ],
   "second_reactor_250": [
-   0.0289,
-   0.0224
+   0.0292,
+   0.0221
   ],
   "yim04_refl": [
-   0.0252,
-   0.0165
+   0.0251,
+   0.0166
   ],
   "yim16_refl": [
    0.0609,
    0.0586
   ],
   "yim13_refl": [
-   0.0439,
-   0.0381
+   0.0438,
+   0.0378
   ],
   "yim12_refl": [
-   0.0954,
+   0.0955,
    0.0886
   ],
   "yim08_scan_W80L0.5mm_20170121_1st": [
-   0.0139,
-   0.0211
+   0.0137,
+   0.0212
   ],
   "yim08_scan_W80L0.5mm_20170121_2nd": [
-   0.0436,
+   0.0435,
    0.0411
   ],
   "yim08_scan_W80L0.5mm_20170121_3rd": [
-   0.0194,
-   0.02
+   0.0192,
+   0.0202
   ],
   "yim08_scan_W90L1mm_20161221": [
-   0.0223,
+   0.0222,
    0.027
   ],
   "yim08_scan_W90L1mm_20170121_1st": [
@@ -170,68 +188,68 @@
    0.072
   ],
   "yim08_scan_W90L1mm_20170121_2nd": [
-   0.0232,
-   0.025
+   0.0231,
+   0.0249
   ],
   "yim08_scan_W100L5mm_20161216": [
-   0.015,
-   0.0176
+   0.0146,
+   0.0172
   ],
   "yim08_scan_W100L5mm_20170121": [
-   0.0518,
+   0.0516,
    0.0489
   ],
   "yim15_refl": [
    0.0509,
-   0.0545
+   0.0543
   ],
   "yim01_refl": [
-   0.0507,
-   0.0435
+   0.0506,
+   0.0436
   ],
   "yim03_refl": [
    0.0117,
-   0.0154
+   0.0153
   ],
   "yim02_refl": [
-   0.0192,
-   0.0177
+   0.0183,
+   0.0175
   ],
   "yim_eds_500_left": [
-   0.0238,
-   0.0276
+   0.0237,
+   0.0274
   ],
   "yim_eds_500_right": [
-   0.0245,
-   0.0272
+   0.0234,
+   0.027
   ],
   "ylilammi2018_fig6": [
-   0.0164,
+   0.0167,
    0.0155
   ],
   "second_reactor_500": [
-   0.0265,
-   0.0324
+   0.0259,
+   0.0318
   ],
   "yim11_refl": [
-   0.0485,
-   0.0144
+   0.0489,
+   0.0145
   ],
   "yim_eds_1000_left": [
-   0.048,
-   0.0171
+   0.0485,
+   0.0166
   ],
   "yim_eds_1000_right": [
-   0.0445,
-   0.0161
+   0.0446,
+   0.0159
   ],
   "haimi2021_A_opt": [
-   0.072,
+   0.0723,
    0.0632
   ],
   "gao2015_fig5a": [
-   0.0196,
-   0.0255
+   0.0201,
+   0.0254
   ]
  }
 }

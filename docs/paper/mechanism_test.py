@@ -24,7 +24,7 @@ the Zenodo profile gives 0.019 against 0.0206 for the secant (8 %).
 The test is out of sample but not blind and not pre-registered: the held-out table was known when the models were built.
   PYTHONPATH=src .venv/bin/python docs/paper/mechanism_test.py calibrate|predict|compare
 """
-import sys, json, os
+import sys, json, os, re
 from pathlib import Path
 import numpy as np, pandas as pd
 from scipy.optimize import minimize_scalar, brentq
@@ -41,37 +41,65 @@ MEAS = os.environ.get("MECH_GAPS") == "measured"; SUF = "_measgap" if MEAS else 
 SPOT_UM = {50: 5.5, 10: 25.0, 5: 50.0, 0: 1.0, 100: 10.0}   # objective -> spot width; 0 = EDS line scan; 100 = Arts 2019 reflectometer
 
 
-def at(E, TH, e):
-    i = min(max(np.searchsorted(E, e), 1), len(E) - 1); w = (e - E[i - 1]) / (E[i] - E[i - 1]); return (1 - w) * TH[i - 1] + w * TH[i]
+def at(E, TH, e, z=None):
+    """Coverage at exposure e from the two neighbouring rows of the exposure ladder. Each row is first brought to the depth of
+    the target by stretching its depth axis as the square root of the exposure ratio (the front of a diffusion-limited
+    exposure moves as sqrt(E)), then the two are mixed linearly. Mixing the rows as they stand (the form used before
+    2026-12-18) averages two fronts a row apart and broadens a steep front; figures/kernel_convergence.csv."""
+    if z is None: z = np.arange(TH.shape[1]) + 0.5
+    i = min(max(np.searchsorted(E, e), 1), len(E) - 1); w = (e - E[i - 1]) / (E[i] - E[i - 1])
+    return (1 - w) * np.interp(z * np.sqrt(E[i - 1] / e), z, TH[i - 1]) + w * np.interp(z * np.sqrt(E[i] / e), z, TH[i])
 
 
 def mc_kernel(case):
     out = {}
     for f in sorted(MC.glob(f"{case}_s*.csv")):
-        lines = [l for l in f.read_text().split("\n") if l and not l.startswith("#")]
+        text = f.read_text().split("\n"); lines = [l for l in text if l and not l.startswith("#")]
         if len(lines) < 100: continue
         n = lines[0].count(","); d = np.array([np.fromstring(l, sep=",") for l in lines if l.count(",") == n and l[-1].isdigit()])
-        if len(d) not in (150, 200, 300): continue                                       # an unfinished run is not used
+        steps = int(re.search(r" N=(\d+)", text[0]).group(1)); ev = re.search(r" every=(\d+)", text[0]); ev = int(ev.group(1)) if ev else 1
+        if len(d) != steps // ev + (1 if steps % ev else 0): continue                    # an unfinished run is not used
         out[float(f.stem.split("_s")[-1])] = (d[:, 0], d[:, 1:], np.arange(d.shape[1] - 1) + 0.5)
     return dict(sorted(out.items()))
 
 
-def hydraulic_kernel(deep=False):
-    """Single-exposure coverage of the 1D hydraulic-diameter model (deep: to 1200 gaps and 90 Pa s, for deep fronts)."""
-    cache = FIG / ("mechanism_hydraulic_kernel_deep.npz" if deep else "mechanism_hydraulic_kernel.npz")
+# Hydraulic kernels (revised 2026-12-18). The coverage is marched once through the exposure ladder with
+# aldconf.simulate_exposures: HYD_ROWS exposures E_end (k / rows)^2, so that the front advances by the same distance from row
+# to row (1.8 gaps for the 1200-gap kernel, 1.5 for the 400-gap one), and HYD_STEPS coverage updates in all. Halving the
+# step or doubling the rows changes the slope of a model front at a given depth by less than 0.5 %.
+# Until that date every exposure was simulated on its own in 60 steps, on a ladder of 120 exposures. Two errors followed:
+# the step grew with the exposure, so the front lagged (at 90 Pa s and s = 0.025: 645 gaps against 880) and at a given
+# depth was 1 to 6 % too steep; and neighbouring rows lay 3 to 7 gaps apart, so the linear interpolation between them
+# broadened a steep front (slope up to 14 % low for s = 0.06 at fillings below 0.1 and a 1 um spot).
+# MECH_KERNEL=steps60 reproduces those kernels (cache files without the suffix _conv); the registered blind-test
+# predictions under docs/blindtest and every result file dated before 2026-12-18 were made with them.
+LEGACY = os.environ.get("MECH_KERNEL") == "steps60"; HYD_ROWS = {True: 480, False: 240}; HYD_STEPS = 24000
+
+
+def hydraulic_runs(svals, deep, stem):
+    """Single-exposure coverage of the 1D hydraulic-diameter model for each s in `svals` (deep: to 1200 gaps and 90 Pa s),
+    cached in figures/<stem>[_deep][_conv].npz."""
+    cache = FIG / (stem + ("_deep" if deep else "") + ("" if LEGACY else "_conv") + ".npz")
     if cache.exists():
         z = np.load(cache); return {float(s): (z["E"], z[f"th_{s}"], z["z"]) for s in z["s"]}
-    from aldconf import Slit, Precursor, Process, simulate
-    E = (90.0 if deep else 16.0) * (np.arange(1, 121) / 120.0) ** 2; zz = np.arange(1200 if deep else 400) + 0.5; out = {}
-    for s in S_HYD:
-        TH = []
-        for e in E:
-            pr = Precursor(sticking=s, site_density=4e18, mass_amu=72.09, gpc=1e-10)
-            r = simulate(Process(Slit(500e-9, 600e-6 if deep else 200e-6, knudsen_correction="none"), pr, T=573.15, p_partial=e / 0.1, t_dose=0.1, cycles=1, n_cells=1200 if deep else 400, n_substeps=60, knudsen_factor=1.0, narrowing=False))
-            TH.append(np.interp(zz, r.x / 500e-9, r.thickness / 1e-10))
-        out[s] = (E, np.array(TH), zz)
+    from aldconf import Slit, Precursor, Process, simulate, simulate_exposures
+    rows = 120 if LEGACY else HYD_ROWS[deep]; E = (90.0 if deep else 16.0) * (np.arange(1, rows + 1) / rows) ** 2; zz = np.arange(1200 if deep else 400) + 0.5; out = {}
+    for s in svals:
+        pr = Precursor(sticking=s, site_density=4e18, mass_amu=72.09, gpc=1e-10)
+        P = lambda p: Process(Slit(500e-9, 600e-6 if deep else 200e-6, knudsen_correction="none"), pr, T=573.15, p_partial=p, t_dose=0.1, cycles=1, n_cells=1200 if deep else 400, n_substeps=60, knudsen_factor=1.0, narrowing=False)
+        if LEGACY:
+            TH = []
+            for e in E: r = simulate(P(e / 0.1)); TH.append(np.interp(zz, r.x / 500e-9, r.thickness / 1e-10))
+        else:
+            x, th = simulate_exposures(P(1.0), E, HYD_STEPS // rows); TH = [np.interp(zz, x / 500e-9, t) for t in th]
+        out[s] = (E, np.array(TH, dtype=np.float32 if not LEGACY else float), zz); print("hydraulic kernel", "deep" if deep else "", s, flush=True)
     np.savez_compressed(cache, E=E, z=zz, s=np.array(list(out)), **{f"th_{s}": v[1] for s, v in out.items()})
     return out
+
+
+def hydraulic_kernel(deep=False):
+    """The hydraulic kernel at the sticking coefficients S_HYD."""
+    return hydraulic_runs(S_HYD, deep, "mechanism_hydraulic_kernel")
 
 
 _KC = {}
@@ -80,13 +108,14 @@ def kernel(name):
     return _KC[name]
 
 
-def cumulative(run, e, fill, x, spot=0.0, n=1.0):
+def cumulative(run, e, fill, x, spot=0.0, n=1.0, nodes=21):
     """Normalised thickness after many cycles at reduced distance x (units of the initial gap): average over the gap
-    stretch f^n (channel narrowing) and over a top-hat measurement spot of full width `spot`."""
-    E, TH, z = run; th = at(E, TH, e)
-    if spot > 0: return np.mean([cumulative(run, e, fill, np.abs(x + d), 0.0, n) for d in ((np.arange(9) + 0.5) / 9 - 0.5) * spot], 0)
+    stretch f^n (channel narrowing) and over a top-hat measurement spot of full width `spot`. The average over the stretch
+    is a midpoint rule on `nodes` values of the remaining gap fraction; 21 are converged (figures/kernel_convergence.csv)."""
+    E, TH, z = run; th = at(E, TH, e, z)
+    if spot > 0: return np.mean([cumulative(run, e, fill, np.abs(x + d), 0.0, n, nodes) for d in ((np.arange(9) + 0.5) / 9 - 0.5) * spot], 0)
     if fill <= 0: return np.interp(x, z, th, right=0.0)
-    lo = max(1 - fill, 0.02); fs = (lo + (np.arange(21) + 0.5) / 21 * (1.0 - lo)) ** n      # midpoint rule: equal weights on the ends biased fronts 4.8 % shallow (fixed 2026-12-10)
+    lo = max(1 - fill, 0.02); fs = (lo + (np.arange(nodes) + 0.5) / nodes * (1.0 - lo)) ** n      # midpoint rule: equal weights on the ends biased fronts 4.8 % shallow (fixed 2026-12-10)
     return np.mean([np.interp(x / f, z, th, right=0.0) for f in fs], 0)
 
 

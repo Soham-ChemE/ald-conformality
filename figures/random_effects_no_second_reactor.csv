@@ -1,0 +1,33 @@
+family,narrowing,smear,window,subset,units,s_median,s_lo95,s_hi95,tau,beta,beta_lo95,beta_hi95
+gas,False,15um,1.2,all,29,0.013,0.00974,0.0173,0.749,-8.5,-9.5,-7.0
+gas,False,15um,1.2,without the second reactor,27,0.0126,0.00946,0.0164,0.699,-8.0,-9.0,-7.0
+gas,False,15um,1.8,all,29,0.015,0.0112,0.02,0.749,-8.0,-9.5,-6.0
+gas,False,15um,1.8,without the second reactor,27,0.0138,0.0106,0.0183,0.652,-7.0,-8.0,-6.5
+gas,False,stated,1.2,all,29,0.01,0.00774,0.0126,0.652,-7.5,-8.5,-6.0
+gas,False,stated,1.2,without the second reactor,27,0.00974,0.00752,0.0126,0.652,-7.0,-8.5,-6.0
+gas,False,stated,1.8,all,29,0.0116,0.00893,0.0146,0.608,-7.0,-8.0,-5.5
+gas,False,stated,1.8,without the second reactor,27,0.0112,0.00868,0.0146,0.608,-6.5,-8.0,-5.5
+gas,True,15um,1.2,all,29,0.13,0.0796,0.224,0.922,1.5,-8.5,19.5
+gas,True,15um,1.2,without the second reactor,27,0.123,0.073,0.212,0.922,2.0,-8.0,19.5
+gas,True,15um,1.8,all,28,0.0974,0.0564,0.178,0.988,-1.5,-7.5,4.5
+gas,True,15um,1.8,without the second reactor,26,0.0843,0.0488,0.159,0.922,-1.0,-6.5,5.5
+gas,True,stated,1.2,all,29,0.0399,0.0283,0.0597,0.749,-3.5,-7.5,2.0
+gas,True,stated,1.2,without the second reactor,27,0.0377,0.0267,0.0548,0.749,-3.0,-7.0,2.5
+gas,True,stated,1.8,all,28,0.0532,0.0336,0.0946,0.988,-1.5,-6.5,4.5
+gas,True,stated,1.8,without the second reactor,26,0.0448,0.0291,0.0796,0.86,-0.5,-5.5,5.0
+hydraulic,False,15um,1.2,all,29,0.00774,0.00597,0.01,0.699,-7.0,-8.5,-5.5
+hydraulic,False,15um,1.2,without the second reactor,27,0.00752,0.00564,0.00974,0.652,-6.5,-8.0,-5.0
+hydraulic,False,15um,1.8,all,29,0.00796,0.00615,0.0103,0.652,-6.0,-7.5,-5.0
+hydraulic,False,15um,1.8,without the second reactor,27,0.00774,0.00597,0.00974,0.608,-6.5,-7.0,-4.5
+hydraulic,False,stated,1.2,all,29,0.00597,0.00474,0.00752,0.608,-6.0,-11.5,-5.0
+hydraulic,False,stated,1.2,without the second reactor,27,0.00597,0.00461,0.00752,0.608,-6.0,-7.5,-5.0
+hydraulic,False,stated,1.8,all,29,0.00651,0.00517,0.00819,0.567,-5.5,-7.0,-4.5
+hydraulic,False,stated,1.8,without the second reactor,27,0.00632,0.00502,0.00819,0.567,-5.5,-7.0,-4.0
+hydraulic,True,15um,1.2,all,29,0.0819,0.0474,0.15,1.14,-4.5,-10.5,2.5
+hydraulic,True,15um,1.2,without the second reactor,27,0.0752,0.0435,0.142,1.14,-4.0,-10.0,3.5
+hydraulic,True,15um,1.8,all,29,0.0388,0.0267,0.073,0.699,-1.0,-5.5,4.0
+hydraulic,True,15um,1.8,without the second reactor,27,0.0317,0.0231,0.0517,0.494,-0.5,-4.0,4.0
+hydraulic,True,stated,1.2,all,29,0.0245,0.0183,0.0346,0.652,-3.5,-6.5,0.0
+hydraulic,True,stated,1.2,without the second reactor,27,0.0231,0.0173,0.0326,0.652,-3.0,-6.5,0.5
+hydraulic,True,stated,1.8,all,29,0.0231,0.0168,0.0356,0.699,-1.0,-5.0,3.0
+hydraulic,True,stated,1.8,without the second reactor,27,0.0206,0.0154,0.0308,0.608,-1.0,-4.0,3.0

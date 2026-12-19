@@ -23,6 +23,7 @@ import sys, io, json, contextlib, warnings
 from pathlib import Path
 from multiprocessing import Pool
 import numpy as np, pandas as pd
+from scipy.optimize import minimize_scalar
 warnings.filterwarnings("ignore")
 ROOT = Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT / "src")); sys.path.insert(0, str(Path(__file__).parent)); F = ROOT / "figures"
 with contextlib.redirect_stdout(io.StringIO()):
@@ -93,16 +94,31 @@ def fit_run(p, run, fill, n, spot, zw, yw):
     if ok.sum() < 3 or np.nanmax(d[ok]) < 0.75 * p["z50"]: return None                       # the exposure ladder does not reach this front
     lo = Ec[ok][np.searchsorted(d[ok], 0.7 * p["z50"]).clip(0, ok.sum() - 1)]; hi = Ec[ok][np.searchsorted(d[ok], 1.4 * p["z50"]).clip(0, ok.sum() - 1)]
     G = np.geomspace(max(min(lo, hi) * 0.85, E[1]), min(max(lo, hi) * 1.2, E[-1]), NEX); best = None; emax_ok = 0.0; skipped = 0.0
+    def left(e):
+        th = mt.at(E, run[1], e, run[2]); return th[-1] > 0.02 * max(th[:5].mean(), 1e-12) and zw.max() / max(1 - fill, 0.02) ** n > 0.98 * zmax   # the front has left the simulated length
+    def trial(e):
+        m = mt.cumulative(run, e, fill, zw, spot, n); A = np.c_[m, np.ones_like(m)]
+        if p.get("floor_fixed") is not None: c = np.array([float(m @ (yw - p["floor_fixed"]) / (m @ m)), p["floor_fixed"]])   # floor held at the level measured behind the front (robustness_checks.py)
+        else:
+            c = np.linalg.lstsq(A, yw, rcond=None)[0]
+            if c[1] < 0: c = np.array([float(m @ yw / (m @ m)), 0.0])
+        if c[0] <= 0: return None
+        r = A @ c - yw; return float(np.mean(r ** 2)), e, c[0], c[1], r
     for e in G:
-        th = mt.at(E, run[1], e)
-        if th[-1] > 0.02 * max(th[:5].mean(), 1e-12) and zw.max() / max(1 - fill, 0.02) ** n > 0.98 * zmax: skipped = max(skipped, e); continue   # the front has left the simulated length
-        m = mt.cumulative(run, e, fill, zw, spot, n); A = np.c_[m, np.ones_like(m)]; c = np.linalg.lstsq(A, yw, rcond=None)[0]
-        if c[1] < 0: c = np.array([float(m @ yw / (m @ m)), 0.0])
-        if c[0] <= 0: continue
-        r = A @ c - yw; mse = float(np.mean(r ** 2))
+        if left(e): skipped = max(skipped, e); continue
+        t = trial(e)
+        if t is None: continue
         emax_ok = max(emax_ok, e)
-        if best is None or mse < best[0]: best = (mse, e, c[0], c[1], r)
-    return None if best is None else best + (bool(skipped > 0 and best[1] >= emax_ok),)
+        if best is None or t[0] < best[0]: best = t
+    if best is None: return None
+    # the scan moves the front by about 1 % of its depth per step: the exposure is refined between the neighbours of the best one
+    q = (G[-1] / G[0]) ** (1.0 / (NEX - 1)); lo_e, hi_e = max(best[1] / q, G[0]), min(best[1] * q, G[-1])
+    if hi_e > lo_e:
+        def cost(le):
+            e = float(np.exp(le)); t = None if left(e) else trial(e); return 1e30 if t is None else t[0]
+        res = minimize_scalar(cost, bounds=(np.log(lo_e), np.log(hi_e)), method="bounded", options={"xatol": 2e-5}); e = float(np.exp(res.x)); t = None if left(e) else trial(e)
+        if t is not None and t[0] < best[0]: best = t
+    return best + (bool(skipped > 0 and best[1] >= emax_ok),)
 
 
 def setup(p, fam, narrow, smear, wend):

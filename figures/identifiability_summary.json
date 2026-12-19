@@ -3,12 +3,12 @@
  "z50": 215.0,
  "rule": {
   "form": "sensitivity / sensitivity_unfilled = 1 / (1 + (u / a)^p), u = f x z50 / (1 - f/2) x slope_unfilled",
-  "a": 1.004,
-  "p": 2.911,
-  "rms_residual": 0.075,
+  "a": 1.0,
+  "p": 2.887,
+  "rms_residual": 0.067,
   "n_points": 773,
-  "u_for_80_percent": 0.623,
-  "u_for_50_percent": 1.004,
+  "u_for_80_percent": 0.619,
+  "u_for_50_percent": 1.0,
   "mean_unfilled_sensitivity": {
    "free": 0.408,
    "gas100": 0.427,
@@ -17,82 +17,82 @@
    "gas30": 0.417,
    "gas300": 0.433,
    "gas3000": 0.457,
-   "hydraulic": 0.448
+   "hydraulic": 0.459
   }
  },
  "designs_500nm_gap": {
   "gas300": {
    "50 cycles (2 % filled)": {
-    "sigma_ln_s_profile": 0.1065,
+    "sigma_ln_s_profile": 0.1017,
     "factor_1sigma": 1.11,
-    "sigma_ln_s_slope": 0.288
+    "sigma_ln_s_slope": 0.283
    },
    "125 cycles (5 % filled)": {
-    "sigma_ln_s_profile": 0.11,
-    "factor_1sigma": 1.12,
-    "sigma_ln_s_slope": 0.289
+    "sigma_ln_s_profile": 0.1041,
+    "factor_1sigma": 1.11,
+    "sigma_ln_s_slope": 0.3
    },
    "250 cycles (10 % filled)": {
-    "sigma_ln_s_profile": 0.1191,
-    "factor_1sigma": 1.13,
-    "sigma_ln_s_slope": 0.334
+    "sigma_ln_s_profile": 0.1153,
+    "factor_1sigma": 1.12,
+    "sigma_ln_s_slope": 0.359
    },
    "375 cycles (15 % filled)": {
-    "sigma_ln_s_profile": 0.1414,
-    "factor_1sigma": 1.15,
-    "sigma_ln_s_slope": 0.46
+    "sigma_ln_s_profile": 0.1349,
+    "factor_1sigma": 1.14,
+    "sigma_ln_s_slope": 0.451
    },
    "500 cycles (20 % filled)": {
-    "sigma_ln_s_profile": 0.1723,
-    "factor_1sigma": 1.19,
-    "sigma_ln_s_slope": 0.674
+    "sigma_ln_s_profile": 0.1651,
+    "factor_1sigma": 1.18,
+    "sigma_ln_s_slope": 0.69
    },
    "750 cycles (30 % filled)": {
-    "sigma_ln_s_profile": 0.2764,
-    "factor_1sigma": 1.32,
-    "sigma_ln_s_slope": 2.908
+    "sigma_ln_s_profile": 0.2548,
+    "factor_1sigma": 1.29,
+    "sigma_ln_s_slope": 2.825
    },
    "1000 cycles (40 % filled)": {
-    "sigma_ln_s_profile": 0.4219,
-    "factor_1sigma": 1.52,
-    "sigma_ln_s_slope": 25.24
+    "sigma_ln_s_profile": 0.3763,
+    "factor_1sigma": 1.46,
+    "sigma_ln_s_slope": 21.457
    }
   },
   "hydraulic": {
    "50 cycles (2 % filled)": {
-    "sigma_ln_s_profile": 0.084,
+    "sigma_ln_s_profile": 0.0835,
     "factor_1sigma": 1.09,
-    "sigma_ln_s_slope": 0.275
+    "sigma_ln_s_slope": 0.273
    },
    "125 cycles (5 % filled)": {
-    "sigma_ln_s_profile": 0.0866,
+    "sigma_ln_s_profile": 0.0861,
     "factor_1sigma": 1.09,
-    "sigma_ln_s_slope": 0.281
+    "sigma_ln_s_slope": 0.282
    },
    "250 cycles (10 % filled)": {
-    "sigma_ln_s_profile": 0.0956,
+    "sigma_ln_s_profile": 0.095,
     "factor_1sigma": 1.1,
-    "sigma_ln_s_slope": 0.322
+    "sigma_ln_s_slope": 0.324
    },
    "375 cycles (15 % filled)": {
-    "sigma_ln_s_profile": 0.1121,
+    "sigma_ln_s_profile": 0.1114,
     "factor_1sigma": 1.12,
-    "sigma_ln_s_slope": 0.416
+    "sigma_ln_s_slope": 0.421
    },
    "500 cycles (20 % filled)": {
-    "sigma_ln_s_profile": 0.138,
+    "sigma_ln_s_profile": 0.1371,
     "factor_1sigma": 1.15,
-    "sigma_ln_s_slope": 0.642
+    "sigma_ln_s_slope": 0.64
    },
    "750 cycles (30 % filled)": {
-    "sigma_ln_s_profile": 0.2196,
-    "factor_1sigma": 1.25,
-    "sigma_ln_s_slope": 2.734
+    "sigma_ln_s_profile": 0.2179,
+    "factor_1sigma": 1.24,
+    "sigma_ln_s_slope": 2.662
    },
    "1000 cycles (40 % filled)": {
-    "sigma_ln_s_profile": 0.3308,
+    "sigma_ln_s_profile": 0.3274,
     "factor_1sigma": 1.39,
-    "sigma_ln_s_slope": 30.33
+    "sigma_ln_s_slope": 27.632
    }
   }
  },
@@ -102,9 +102,9 @@
    "s_true": 0.0158,
    "fill": 0.0,
    "fitted_with": "hydraulic",
-   "s_fitted": 0.00802,
+   "s_fitted": 0.00814,
    "bias_factor": 0.51,
-   "rms_misfit": 0.0054,
+   "rms_misfit": 0.0062,
    "at_grid_edge": false
   },
   {
@@ -112,9 +112,9 @@
    "s_true": 0.0158,
    "fill": 0.0,
    "fitted_with": "free",
-   "s_fitted": 0.032,
-   "bias_factor": 2.03,
-   "rms_misfit": 0.0238,
+   "s_fitted": 0.0333,
+   "bias_factor": 2.11,
+   "rms_misfit": 0.0224,
    "at_grid_edge": false
   },
   {
@@ -122,29 +122,29 @@
    "s_true": 0.0158,
    "fill": 0.05,
    "fitted_with": "hydraulic",
-   "s_fitted": 0.00797,
-   "bias_factor": 0.5,
-   "rms_misfit": 0.0051,
-   "at_grid_edge": false
-  },
-  {
-   "truth": "gas300",
-   "s_true": 0.0158,
-   "fill": 0.05,
-   "fitted_with": "free",
-   "s_fitted": 0.0345,
-   "bias_factor": 2.18,
-   "rms_misfit": 0.023,
-   "at_grid_edge": false
-  },
-  {
-   "truth": "gas300",
-   "s_true": 0.0158,
-   "fill": 0.1,
-   "fitted_with": "hydraulic",
-   "s_fitted": 0.00804,
+   "s_fitted": 0.00807,
    "bias_factor": 0.51,
-   "rms_misfit": 0.0045,
+   "rms_misfit": 0.0055,
+   "at_grid_edge": false
+  },
+  {
+   "truth": "gas300",
+   "s_true": 0.0158,
+   "fill": 0.05,
+   "fitted_with": "free",
+   "s_fitted": 0.0369,
+   "bias_factor": 2.34,
+   "rms_misfit": 0.0217,
+   "at_grid_edge": false
+  },
+  {
+   "truth": "gas300",
+   "s_true": 0.0158,
+   "fill": 0.1,
+   "fitted_with": "hydraulic",
+   "s_fitted": 0.00802,
+   "bias_factor": 0.51,
+   "rms_misfit": 0.005,
    "at_grid_edge": false
   },
   {
@@ -152,9 +152,9 @@
    "s_true": 0.0158,
    "fill": 0.1,
    "fitted_with": "free",
-   "s_fitted": 0.0416,
-   "bias_factor": 2.63,
-   "rms_misfit": 0.0215,
+   "s_fitted": 0.043,
+   "bias_factor": 2.72,
+   "rms_misfit": 0.0202,
    "at_grid_edge": false
   },
   {
@@ -162,7 +162,7 @@
    "s_true": 0.0158,
    "fill": 0.2,
    "fitted_with": "hydraulic",
-   "s_fitted": 0.0087,
+   "s_fitted": 0.00871,
    "bias_factor": 0.55,
    "rms_misfit": 0.0042,
    "at_grid_edge": false
@@ -172,9 +172,9 @@
    "s_true": 0.0158,
    "fill": 0.2,
    "fitted_with": "free",
-   "s_fitted": 0.0527,
-   "bias_factor": 3.34,
-   "rms_misfit": 0.0192,
+   "s_fitted": 0.06,
+   "bias_factor": 3.8,
+   "rms_misfit": 0.0173,
    "at_grid_edge": true
   },
   {
@@ -182,8 +182,8 @@
    "s_true": 0.0158,
    "fill": 0.4,
    "fitted_with": "hydraulic",
-   "s_fitted": 0.0133,
-   "bias_factor": 0.84,
+   "s_fitted": 0.0139,
+   "bias_factor": 0.88,
    "rms_misfit": 0.0069,
    "at_grid_edge": false
   },
@@ -192,9 +192,9 @@
    "s_true": 0.0158,
    "fill": 0.4,
    "fitted_with": "free",
-   "s_fitted": 0.0553,
-   "bias_factor": 3.5,
-   "rms_misfit": 0.0182,
+   "s_fitted": 0.06,
+   "bias_factor": 3.8,
+   "rms_misfit": 0.0175,
    "at_grid_edge": true
   }
  ]

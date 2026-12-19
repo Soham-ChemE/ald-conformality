@@ -1,0 +1,9 @@
+treatment,family,smear,window,profiles,k_best_one_value,k_lo95_one_value,k_hi95_one_value,dev_k0_one_value,dev_k1_one_value,k_best_free_per_profile,k_lo95_free_per_profile,k_hi95_free_per_profile,dev_k0_free_per_profile,dev_k1_free_per_profile,k_best_random_effects,k_lo95_random_effects,k_hi95_random_effects,dev_k0_random_effects,dev_k1_random_effects,s_median,s_lo95,s_hi95,tau,s_median_k1,s_lo95_k1,s_hi95_k1
+floor measured,gas,stated,1.2,29,1.0,0.988,1.025,430.1,0.0,0.9,0.886,0.916,287.2,26.2,0.95,0.89,0.971,305.3,8.6,0.0267,0.0173,0.0411,0.922,0.0299,0.0218,0.0448
+floor measured,gas,stated,1.8,28,1.0,0.95,1.012,323.8,0.0,0.9,0.878,0.95,194.6,22.2,0.9,0.886,0.962,219.4,14.4,0.0308,0.0194,0.071,1.06,0.0488,0.0291,0.0893
+floor measured,hydraulic,stated,1.2,29,0.9,0.892,0.922,218.7,22.3,0.8,0.786,0.854,108.7,141.9,0.8,0.785,0.859,125.4,107.4,0.01,0.00752,0.0159,0.803,0.0168,0.013,0.0231
+floor measured,hydraulic,stated,1.8,29,0.9,0.886,0.933,187.5,31.4,0.85,0.79,0.866,109.2,106.3,0.85,0.815,0.868,136.5,95.5,0.013,0.00919,0.0183,0.803,0.0212,0.0142,0.0346
+"floor measured, peaks masked",gas,stated,1.2,29,1.05,0.998,1.054,491.5,1.5,0.9,0.889,0.956,309.9,10.3,0.95,0.927,1.004,338.6,1.4,0.0267,0.0189,0.0411,0.922,0.0308,0.0224,0.0448
+"floor measured, peaks masked",gas,stated,1.8,28,1.0,0.967,1.014,354.6,0.0,0.9,0.886,0.952,236.8,20.5,0.95,0.898,0.964,266.7,13.3,0.0388,0.0245,0.0651,0.988,0.0474,0.0308,0.0843
+"floor measured, peaks masked",hydraulic,stated,1.2,29,0.95,0.893,0.961,265.1,17.6,0.8,0.791,0.854,138.5,133.3,0.85,0.797,0.859,153.0,97.4,0.0112,0.00843,0.0154,0.803,0.0173,0.0134,0.0238
+"floor measured, peaks masked",hydraulic,stated,1.8,29,0.9,0.845,0.952,201.5,34.2,0.85,0.797,0.862,134.0,121.3,0.85,0.817,0.865,160.6,104.9,0.013,0.00974,0.0178,0.749,0.0206,0.015,0.0308

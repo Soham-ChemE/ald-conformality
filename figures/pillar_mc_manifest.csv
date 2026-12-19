@@ -1,206 +1,223 @@
-file,steps,bins,header,sha256
-arts_free_s0.002.csv,200,1200,s=0.002 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=120000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=493.15 m1=72.09 m2=28.0134 d12=4.825,cb4eefc19750c101
-arts_free_s0.004.csv,200,1200,s=0.004 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=120000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=493.15 m1=72.09 m2=28.0134 d12=4.825,5e95db0d405e20ca
-arts_free_s0.008.csv,200,1200,s=0.008 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=120000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=493.15 m1=72.09 m2=28.0134 d12=4.825,62cbf1b6f85d5fbe
-arts_free_s0.016.csv,200,1200,s=0.016 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=120000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=493.15 m1=72.09 m2=28.0134 d12=4.825,089656ae9142285f
-arts_free_s0.03.csv,200,1200,s=0.03 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=120000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=493.15 m1=72.09 m2=28.0134 d12=4.825,4e543312ee040196
-arts_gas27_s0.002.csv,200,1200,s=0.002 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=120000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=27 T=493.15 m1=72.09 m2=39.948 d12=4.66,8d39358b2b450e4b
-arts_gas27_s0.004.csv,200,1200,s=0.004 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=120000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=27 T=493.15 m1=72.09 m2=39.948 d12=4.66,5c2f26e3b2915a6f
-arts_gas27_s0.008.csv,200,1200,s=0.008 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=120000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=27 T=493.15 m1=72.09 m2=39.948 d12=4.66,48c72373ee7338fd
-arts_gas27_s0.016.csv,200,1200,s=0.016 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=120000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=27 T=493.15 m1=72.09 m2=39.948 d12=4.66,c43df729e7de5c76
-arts_gas27_s0.03.csv,200,1200,s=0.03 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=120000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=27 T=493.15 m1=72.09 m2=39.948 d12=4.66,f01e743024309fc0
-cos2_s0.0158.csv,150,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=80000 N=150 seed=1 n_cos=2 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,13c09d3460818de2
-cos4_s0.0158.csv,150,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=80000 N=150 seed=1 n_cos=4 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,d24138646e10095c
-cos8_s0.0158.csv,150,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=80000 N=150 seed=1 n_cos=8 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,44f9b99433b46b6d
-free_deep_s0.008.csv,200,400,s=0.008 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,b0ddfdb1a4cd3602
-free_deep_s0.0158.csv,200,400,s=0.0158 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,5ac032c62032768a
-free_deep_s0.03.csv,200,400,s=0.03 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,4679287b58d10a79
-free_deep_s0.06.csv,200,400,s=0.06 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,61cd7e8223171c49
-gao_gas150_s0.005.csv,200,400,s=0.005 H=5e-07 L=0.0002 a=1e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=150 T=573.15 m1=72.09 m2=28.0134 d12=4.825,8035b99e45761749
-gao_gas150_s0.008.csv,200,400,s=0.008 H=5e-07 L=0.0002 a=1e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=150 T=573.15 m1=72.09 m2=28.0134 d12=4.825,c1d7052ce25f8616
-gao_gas150_s0.0125.csv,200,400,s=0.0125 H=5e-07 L=0.0002 a=1e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=150 T=573.15 m1=72.09 m2=28.0134 d12=4.825,770c31187c59a478
-gao_gas150_s0.02.csv,200,400,s=0.02 H=5e-07 L=0.0002 a=1e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=150 T=573.15 m1=72.09 m2=28.0134 d12=4.825,1b5038d900b9bc76
-gao_gas150_s0.03.csv,200,400,s=0.03 H=5e-07 L=0.0002 a=1e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=150 T=573.15 m1=72.09 m2=28.0134 d12=4.825,bea976220763640d
-gas1000_s0.004.csv,200,800,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,4a584bb426c81480
-gas1000_s0.0063.csv,200,800,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,c0efe3c5e1299f61
-gas1000_s0.01.csv,200,800,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,80a8889c85fd080b
-gas1000_s0.0158.csv,200,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,b5b77c36e4353cf3
-gas1000_s0.025.csv,200,800,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,da6423c78d12b191
-gas1000_s0.04.csv,200,800,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,afb74ceee1a5ba84
-gas100_s0.004.csv,200,800,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=100 T=573.15 m1=72.09 m2=28.0134 d12=4.825,a52d60c3c5ff69e3
-gas100_s0.0063.csv,200,800,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=100 T=573.15 m1=72.09 m2=28.0134 d12=4.825,ea77cf9794d7fd38
-gas100_s0.01.csv,200,800,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=100 T=573.15 m1=72.09 m2=28.0134 d12=4.825,4b582895e383d142
-gas100_s0.0158.csv,200,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=100 T=573.15 m1=72.09 m2=28.0134 d12=4.825,367fcc4a43b7bd84
-gas100_s0.025.csv,200,800,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=100 T=573.15 m1=72.09 m2=28.0134 d12=4.825,3d411646a0bcad3f
-gas100_s0.04.csv,200,800,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=100 T=573.15 m1=72.09 m2=28.0134 d12=4.825,154512a15f3113b3
-gas300_deep_s0.008.csv,200,400,s=0.008 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,3fc768f1f18aeb2b
-gas300_deep_s0.0158.csv,200,400,s=0.0158 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,5ad479edd13be7a4
-gas300_deep_s0.03.csv,200,400,s=0.03 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,e35057004cb3afd4
-gas300_deep_s0.06.csv,200,400,s=0.06 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,bb7a80b75ed4f665
-gas300_s0.004.csv,300,800,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=400000 N=300 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,7f290e07edbafc37
-gas300_s0.005.csv,200,800,s=0.005 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,90caf7da65417f01
-gas300_s0.0063.csv,300,800,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=400000 N=300 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,32d797c74071fe68
-gas300_s0.008.csv,200,800,s=0.008 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,80d463b1bf08cf41
-gas300_s0.01.csv,300,800,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=400000 N=300 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,38b1b9670b9dbc70
-gas300_s0.0125.csv,200,800,s=0.0125 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,3befdf99caad9396
-gas300_s0.0158.csv,300,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=400000 N=300 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,f3a9f0ec2556e1fe
-gas300_s0.02.csv,200,800,s=0.02 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,34bf2b673b170f56
-gas300_s0.025.csv,300,800,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=400000 N=300 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,6c94439a9f5f2831
-gas300_s0.03.csv,200,800,s=0.03 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,013ca2aec3e197be
-gas300_s0.04.csv,300,800,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=400000 N=300 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,caebf0645c7d5efe
-gas300_s0.06.csv,200,800,s=0.06 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,6c09790d1954862e
-gas300seed2_s0.02.csv,200,800,s=0.02 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=2 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,16298efecef1ab5d
-gas300seed3_s0.02.csv,200,800,s=0.02 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=3 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,05513b4b0c46465f
-h100_free_s0.005.csv,200,400,s=0.005 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,1369bb303c0581d4
-h100_free_s0.0125.csv,200,400,s=0.0125 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,1c0fb52c390474ce
-h100_free_s0.03.csv,200,400,s=0.03 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,a6f742472a5ec8df
-h100_gas300_s0.005.csv,200,400,s=0.005 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,d34e2f538b8e1eed
-h100_gas300_s0.008.csv,200,400,s=0.008 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,068cf7facbb9b0e1
-h100_gas300_s0.0125.csv,200,400,s=0.0125 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,43d8cfafacab762e
-h100_gas300_s0.02.csv,200,400,s=0.02 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,7a17f6219f2746e3
-h100_gas300_s0.03.csv,200,400,s=0.03 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,6b9f0bcef12fad7c
-h2000_free_s0.0125.csv,200,400,s=0.0125 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,1fbf18b20ee461a1
-h2000_free_s0.02.csv,200,400,s=0.02 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,dca89afcba3e6d04
-h2000_free_s0.03.csv,200,400,s=0.03 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,2d94082428e470cf
-h2000_free_s0.04.csv,200,400,s=0.04 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,ee8714a05711b61c
-h2000_free_s0.06.csv,200,400,s=0.06 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,65bf30ecebacc06c
-h2000_gas300_s0.005.csv,200,400,s=0.005 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,a97b9cbe2c410a19
-h2000_gas300_s0.008.csv,200,400,s=0.008 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,14cf77266075d02c
-h2000_gas300_s0.0125.csv,200,400,s=0.0125 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,ea75fcb7619628f9
-h2000_gas300_s0.02.csv,200,400,s=0.02 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,171a8b854a51fa0e
-h2000_gas300_s0.03.csv,200,400,s=0.03 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,adbd30effb3b64c4
-h2000_gas300_s0.04.csv,200,400,s=0.04 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,208e31e38470aaec
-h2000_gas300_s0.06.csv,200,400,s=0.06 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,b719950a70d3c926
-h400_free_s0.025.csv,200,800,s=0.025 H=4e-07 L=0.00032 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,9b618efad5158a89
-h400_gas300_s0.02.csv,200,800,s=0.02 H=4e-07 L=0.00032 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,464460b4fc3da669
-ideal_s0.004.csv,300,800,s=0.004 H=5e-07 L=0.0004 a=0 R=2e-06 W=0 M=400000 N=300 seed=1,43e2f1088ac45aaa
-ideal_s0.0063.csv,300,800,s=0.0063 H=5e-07 L=0.0004 a=0 R=2e-06 W=0 M=400000 N=300 seed=1,fad4432babe182e8
-ideal_s0.01.csv,300,800,s=0.01 H=5e-07 L=0.0004 a=0 R=2e-06 W=0 M=400000 N=300 seed=1,50248122e4846a8f
-ideal_s0.0158.csv,300,800,s=0.0158 H=5e-07 L=0.0004 a=0 R=2e-06 W=0 M=400000 N=300 seed=1,34e25037d26aab1f
-ideal_s0.025.csv,300,800,s=0.025 H=5e-07 L=0.0004 a=0 R=2e-06 W=0 M=400000 N=300 seed=1,dd9ca6dcd92c1739
-ideal_s0.04.csv,300,800,s=0.04 H=5e-07 L=0.0004 a=0 R=2e-06 W=0 M=400000 N=300 seed=1,e9bea4bb80995b80
-pillars10_s0.004.csv,300,800,s=0.004 H=5e-07 L=0.0004 a=1e-05 R=2e-06 W=0 M=400000 N=300 seed=1,24dba65a79beca05
-pillars10_s0.0063.csv,300,800,s=0.0063 H=5e-07 L=0.0004 a=1e-05 R=2e-06 W=0 M=400000 N=300 seed=1,f43385f083a415ae
-pillars10_s0.01.csv,300,800,s=0.01 H=5e-07 L=0.0004 a=1e-05 R=2e-06 W=0 M=400000 N=300 seed=1,52c46177723c25f6
-pillars10_s0.0158.csv,300,800,s=0.0158 H=5e-07 L=0.0004 a=1e-05 R=2e-06 W=0 M=400000 N=300 seed=1,450897799252bacc
-pillars10_s0.025.csv,300,800,s=0.025 H=5e-07 L=0.0004 a=1e-05 R=2e-06 W=0 M=400000 N=300 seed=1,cc07bae6c4fbcb27
-pillars10_s0.04.csv,300,800,s=0.04 H=5e-07 L=0.0004 a=1e-05 R=2e-06 W=0 M=400000 N=300 seed=1,4a4280a2c0f54876
-pillars28_s0.004.csv,300,800,s=0.004 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=400000 N=300 seed=1,c1f6e072ed4d7758
-pillars28_s0.0063.csv,300,800,s=0.0063 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=400000 N=300 seed=1,4de70a9bcf29fd55
-pillars28_s0.01.csv,300,800,s=0.01 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=400000 N=300 seed=1,9ce422c0a947b961
-pillars28_s0.0158.csv,300,800,s=0.0158 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=400000 N=300 seed=1,2b9ffe4cb90bda8e
-pillars28_s0.025.csv,300,800,s=0.025 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=400000 N=300 seed=1,782758fb055eaac2
-pillars28_s0.04.csv,300,800,s=0.04 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=400000 N=300 seed=1,d62ad41428aac5fa
-pillars49_s0.004.csv,300,800,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=0 M=400000 N=300 seed=1,f1d1818869f91ef7
-pillars49_s0.0063.csv,300,800,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=0 M=400000 N=300 seed=1,f85d051bd41fd6e1
-pillars49_s0.01.csv,300,800,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=0 M=400000 N=300 seed=1,d67612bfdf0c5674
-pillars49_s0.0158.csv,300,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=0 M=400000 N=300 seed=1,65973a53a3b5ee3c
-pillars49_s0.025.csv,300,800,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=0 M=400000 N=300 seed=1,309cc68ace35adef
-pillars49_s0.04.csv,300,800,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=0 M=400000 N=300 seed=1,6bca17b499db4f84
-retro20_s0.0158.csv,150,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=80000 N=150 seed=1 n_cos=1 f_spec=0 f_retro=0.2 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,cc827a61c1f620cf
-retro50_s0.0158.csv,150,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=80000 N=150 seed=1 n_cos=1 f_spec=0 f_retro=0.5 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,cb5b8f019521d3b9
-spec20_s0.0158.csv,150,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=80000 N=150 seed=1 n_cos=1 f_spec=0.2 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,f437c68feb88d124
-spec50_s0.0158.csv,150,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=80000 N=150 seed=1 n_cos=1 f_spec=0.5 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,b7b74f1e025b4b78
-v1a_gas300_s0.005.csv,200,400,s=0.005 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,d7ffa226b752adc5
-v1a_gas300_s0.008.csv,200,400,s=0.008 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,27ff4c460bb90e5e
-v1a_gas300_s0.0125.csv,200,400,s=0.0125 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,c60dd281a9753a09
-v1a_gas300_s0.02.csv,200,400,s=0.02 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,0d90813d64ef6b9b
-v1a_gas300_s0.03.csv,200,400,s=0.03 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,1f70bc5ebd74fbf5
-v2a_gas300_s0.005.csv,200,400,s=0.005 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,6741efb1163c7638
-v2a_gas300_s0.008.csv,200,400,s=0.008 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,447a555286ec55ca
-v2a_gas300_s0.0125.csv,200,400,s=0.0125 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,84b954b9878bbb10
-v2a_gas300_s0.02.csv,200,400,s=0.02 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,f60f1637aa6d04d4
-v2a_gas300_s0.03.csv,200,400,s=0.03 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,e7e487693347d23d
-walls90_pillars49_s0.004.csv,300,800,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=400000 N=300 seed=1,5123de9f0fe66e7a
-walls90_pillars49_s0.0063.csv,300,800,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=400000 N=300 seed=1,8f8dc2af9918133c
-walls90_pillars49_s0.01.csv,300,800,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=400000 N=300 seed=1,f8c2ef4f19f94b22
-walls90_pillars49_s0.0158.csv,300,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=400000 N=300 seed=1,5b928e4f3c7b3627
-walls90_pillars49_s0.025.csv,300,800,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=400000 N=300 seed=1,7b2495ca04c8282a
-walls90_pillars49_s0.04.csv,300,800,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=400000 N=300 seed=1,01219a117f246f28
-walls90_pillars49_s0.06.csv,200,800,s=0.06 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,be74c50b70f2345f
-walls90_s0.004.csv,300,800,s=0.004 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=400000 N=300 seed=1,f44326eb6e420261
-walls90_s0.0063.csv,300,800,s=0.0063 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=400000 N=300 seed=1,c048bd19ce1c3061
-walls90_s0.01.csv,300,800,s=0.01 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=400000 N=300 seed=1,d7408a33dfa578ea
-walls90_s0.0158.csv,300,800,s=0.0158 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=400000 N=300 seed=1,54436564b5ffb363
-walls90_s0.025.csv,300,800,s=0.025 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=400000 N=300 seed=1,9b2d8b77a4d72bff
-walls90_s0.04.csv,300,800,s=0.04 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=400000 N=300 seed=1,aef4bd5e3f9cc924
-gas10000_s0.004.csv,200,800,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=10000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,7cbd8da532210f4c
-gas10000_s0.0063.csv,200,800,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=10000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,54f2181baf0cb00e
-gas10000_s0.01.csv,200,800,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=10000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,993a267a0d11de32
-gas10000_s0.0158.csv,200,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=10000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,e29728b9437273b9
-gas10000_s0.025.csv,200,800,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=10000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,07884db87e736c42
-gas10000_s0.04.csv,200,800,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=10000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,57fb5d03bacf03ea
-gas3000_s0.004.csv,200,800,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,f342c983db154a00
-gas3000_s0.0063.csv,200,800,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,6f32c898d7337004
-gas3000_s0.01.csv,200,800,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,574e14a2c82f91c6
-gas3000_s0.0158.csv,200,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,7b6f3be89a479a70
-gas3000_s0.025.csv,200,800,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,010957f045efb638
-gas3000_s0.04.csv,200,800,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825,24cb0f435dc2928a
-gas30_s0.004.csv,200,800,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=30 T=573.15 m1=72.09 m2=28.0134 d12=4.825,8a2d62e2383505a6
-gas30_s0.0063.csv,200,800,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=30 T=573.15 m1=72.09 m2=28.0134 d12=4.825,ea8426eac855e78b
-gas30_s0.01.csv,200,800,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=30 T=573.15 m1=72.09 m2=28.0134 d12=4.825,32cc421e867df8ff
-gas30_s0.0158.csv,200,800,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=30 T=573.15 m1=72.09 m2=28.0134 d12=4.825,915e6a72dfd89e48
-gas30_s0.025.csv,200,800,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=30 T=573.15 m1=72.09 m2=28.0134 d12=4.825,6d298ef6d9229a7c
-gas30_s0.04.csv,200,800,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=30 T=573.15 m1=72.09 m2=28.0134 d12=4.825,876622d42207166b
-freedeephi_s0.0016.csv,200,400,s=0.0016 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,702c984bb91e429e
-freedeephi_s0.0025.csv,200,400,s=0.0025 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,8b8bab0133cf4be1
-freedeephi_s0.1.csv,200,400,s=0.1 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,21dddf6e3eae6357
-freedeephi_s0.2.csv,200,400,s=0.2 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,58bdf3ce922b102e
-freehi_s0.0016.csv,200,800,s=0.0016 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,9ece7bc2ef3d85f6
-freehi_s0.0025.csv,200,800,s=0.0025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,c64a40f26dff6c57
-freehi_s0.1.csv,200,800,s=0.1 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,cada975ba959ccdf
-freehi_s0.2.csv,200,800,s=0.2 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,c517eb4537257e5e
-gas300deephi_s0.0016.csv,200,400,s=0.0016 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,69f9f23b8970121a
-gas300deephi_s0.0025.csv,200,400,s=0.0025 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,67f73e4ceadd61f5
-gas300deephi_s0.1.csv,200,400,s=0.1 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,2b569116b7bc0152
-gas300deephi_s0.2.csv,200,400,s=0.2 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,20d1bb3c19d8be83
-gas300hi_s0.0016.csv,200,800,s=0.0016 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,f68c49cc745cdfef
-gas300hi_s0.0025.csv,200,800,s=0.0025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,27ce01684c09cddc
-gas300hi_s0.1.csv,200,800,s=0.1 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,a79eb03bb0d5411b
-gas300hi_s0.2.csv,200,800,s=0.2 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,f867ea89ec6d2717
-h2000_freehi_s0.0016.csv,200,400,s=0.0016 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,d9f355503d1a8720
-h2000_freehi_s0.0025.csv,200,400,s=0.0025 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,7f885738507a1307
-h2000_freehi_s0.005.csv,200,400,s=0.005 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,7d67fc8914237421
-h2000_freehi_s0.008.csv,200,400,s=0.008 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,c9237ea637c6fcb4
-h2000_freehi_s0.1.csv,200,400,s=0.1 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,866690107c33235b
-h2000_freehi_s0.2.csv,200,400,s=0.2 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,b9e958b45d75643a
-h2000_gas300hi_s0.0016.csv,200,400,s=0.0016 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,615e49fc814ca85b
-h2000_gas300hi_s0.0025.csv,200,400,s=0.0025 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,4a75acc96a2ad72a
-h2000_gas300hi_s0.1.csv,200,400,s=0.1 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,bbf78c8d047cff8c
-h2000_gas300hi_s0.2.csv,200,400,s=0.2 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,2659c03b16cde96e
-pillars28hi_s0.0016.csv,200,800,s=0.0016 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,62ebf9d0477d39f1
-pillars28hi_s0.0025.csv,200,800,s=0.0025 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,d0192e69d23b58a5
-pillars28hi_s0.06.csv,200,800,s=0.06 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,dac5909d7694d242
-pillars28hi_s0.1.csv,200,800,s=0.1 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,3ae17454714dc77c
-pillars28hi_s0.2.csv,200,800,s=0.2 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,2c073f542692638a
-v1a_gas300hi_s0.0016.csv,200,400,s=0.0016 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,24e4dc785a9f433d
-v1a_gas300hi_s0.0025.csv,200,400,s=0.0025 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,c2374f1e0ff5a610
-v1a_gas300hi_s0.04.csv,200,400,s=0.04 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,a4dd06712b470966
-v1a_gas300hi_s0.06.csv,200,400,s=0.06 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,23f518f9a3aab204
-v1a_gas300hi_s0.1.csv,200,400,s=0.1 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,8ca7058dbd3d5ff0
-v1a_gas300hi_s0.2.csv,200,400,s=0.2 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,7a49fbb1fe34723d
-v2a_gas300hi_s0.0016.csv,200,400,s=0.0016 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,360c93fcb8c172cf
-v2a_gas300hi_s0.0025.csv,200,400,s=0.0025 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,67ec7b1a80d09dc6
-v2a_gas300hi_s0.04.csv,200,400,s=0.04 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,9c87841ad09ecafd
-v2a_gas300hi_s0.06.csv,200,400,s=0.06 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,a1d0713df22f4558
-v2a_gas300hi_s0.1.csv,200,400,s=0.1 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,04d51d87f1129488
-v2a_gas300hi_s0.2.csv,200,400,s=0.2 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,40e4184f7f2791cb
-walls90hi_s0.0016.csv,200,800,s=0.0016 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,245efa5cd69d20b5
-walls90hi_s0.0025.csv,200,800,s=0.0025 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,dee097aa9cfc405f
-walls90hi_s0.06.csv,200,800,s=0.06 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,77b0970bfbea5a4b
-walls90hi_s0.1.csv,200,800,s=0.1 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,467a4e07279784d6
-walls90hi_s0.2.csv,200,800,s=0.2 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,0bf9f7dc7da790b2
-freedeephi_s0.004.csv,200,400,s=0.004 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,49a0f209316ca106
-freedeephi_s0.0063.csv,200,400,s=0.0063 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,078e1ae48500d1ea
-freedeephi_s0.01.csv,200,400,s=0.01 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,bcb8d9d4433a616d
-freedeephi_s0.0125.csv,200,400,s=0.0125 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,22105d84f252d7d2
-freedeephi_s0.02.csv,200,400,s=0.02 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,a56fbb7bd6d3ada9
-freedeephi_s0.025.csv,200,400,s=0.025 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,95f8ed908455d5c4
-freedeephi_s0.04.csv,200,400,s=0.04 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825,a93f881e4fdc7222
-gas300deephi_s0.004.csv,200,400,s=0.004 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,5c2321197b10918c
-gas300deephi_s0.0063.csv,200,400,s=0.0063 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,cf7c89ed9de401a4
-gas300deephi_s0.01.csv,200,400,s=0.01 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,d06f96441a847a0e
-gas300deephi_s0.0125.csv,200,400,s=0.0125 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,f074959a06fbfe3f
-gas300deephi_s0.02.csv,200,400,s=0.02 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,618801b28e9f1f8c
-gas300deephi_s0.025.csv,200,400,s=0.025 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,ac2a7ff313e1eff2
-gas300deephi_s0.04.csv,200,400,s=0.04 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=150000 N=200 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825,f27772e2737e779f
+file,steps,bins,E_end_Pa_s,header,sha256
+arts_free_s0.002.csv,800,1200,21.6,s=0.002 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=493.15 m1=72.09 m2=28.0134 d12=4.825 every=8,821acde5ba5a0975
+arts_free_s0.004.csv,800,1200,21.6,s=0.004 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=493.15 m1=72.09 m2=28.0134 d12=4.825 every=8,cd1987696b9a47e4
+arts_free_s0.008.csv,800,1200,21.6,s=0.008 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=493.15 m1=72.09 m2=28.0134 d12=4.825 every=8,663040325842be22
+arts_free_s0.016.csv,800,1200,21.6,s=0.016 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=493.15 m1=72.09 m2=28.0134 d12=4.825 every=8,cc74766e5fc465a1
+arts_free_s0.03.csv,800,1200,21.6,s=0.03 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=493.15 m1=72.09 m2=28.0134 d12=4.825 every=8,96a03fc718d396a4
+arts_gas27_s0.002.csv,800,1200,22.8,s=0.002 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=27 T=493.15 m1=72.09 m2=39.948 d12=4.66 every=8,48450e74f7f1a2bc
+arts_gas27_s0.004.csv,800,1200,22.8,s=0.004 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=27 T=493.15 m1=72.09 m2=39.948 d12=4.66 every=8,7c76d19b765c434a
+arts_gas27_s0.008.csv,800,1200,22.8,s=0.008 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=27 T=493.15 m1=72.09 m2=39.948 d12=4.66 every=8,90ea4347105f28f0
+arts_gas27_s0.016.csv,800,1200,22.8,s=0.016 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=27 T=493.15 m1=72.09 m2=39.948 d12=4.66 every=8,2213d0e4b929a5e9
+arts_gas27_s0.03.csv,800,1200,22.8,s=0.03 H=5e-07 L=0.0006 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=27 T=493.15 m1=72.09 m2=39.948 d12=4.66 every=8,b3b7ac857dad448b
+cos2_s0.0158.csv,400,800,9.6,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=2 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,df31c12e8bdcbf93
+cos4_s0.0158.csv,400,800,15.6,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=4 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,95cb2f4826192fad
+cos8_s0.0158.csv,800,800,27.0,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=8 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,e5b23032b02ecd01
+free_deep_s0.008.csv,400,400,10.8,s=0.008 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,9e6801f9ca497694
+free_deep_s0.0158.csv,400,400,10.8,s=0.0158 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,5d41a13141a21761
+free_deep_s0.03.csv,400,400,10.8,s=0.03 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,590062316b8d71fd
+free_deep_s0.06.csv,400,400,10.8,s=0.06 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,fef91ea6cb0246fa
+freedeephi_s0.0016.csv,400,400,10.8,s=0.0016 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,3e9f45a214687196
+freedeephi_s0.0025.csv,400,400,10.8,s=0.0025 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,c36bb932a604574b
+freedeephi_s0.004.csv,400,400,10.8,s=0.004 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,46c0ac50667388ff
+freedeephi_s0.0063.csv,400,400,10.8,s=0.0063 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,cf1ab1de5ba9bd0b
+freedeephi_s0.01.csv,400,400,10.8,s=0.01 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,c1a7a617ba9ac0ea
+freedeephi_s0.0125.csv,400,400,10.8,s=0.0125 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e09e37dcefdba9ba
+freedeephi_s0.02.csv,400,400,10.8,s=0.02 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,911c4078c535cc9a
+freedeephi_s0.025.csv,400,400,10.8,s=0.025 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,7ecadb9f4ef1da30
+freedeephi_s0.04.csv,400,400,10.8,s=0.04 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,f9047421b7c58097
+freedeephi_s0.1.csv,400,400,10.8,s=0.1 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,f7798ac2e16a544e
+freedeephi_s0.2.csv,400,400,10.8,s=0.2 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,3f42bc2dfd6c9743
+freehi_s0.0016.csv,400,800,6.0,s=0.0016 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e62c1ea6e80034d1
+freehi_s0.0025.csv,400,800,6.0,s=0.0025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,f06890c4c6c5b95a
+freehi_s0.1.csv,400,800,6.0,s=0.1 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,be0f7bdf8e456967
+freehi_s0.2.csv,400,800,6.0,s=0.2 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,c953134a9a31b858
+gao_gas150_s0.005.csv,400,400,16.8,s=0.005 H=5e-07 L=0.0002 a=1e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=150 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,a0bb6d9f1aaae532
+gao_gas150_s0.008.csv,400,400,16.8,s=0.008 H=5e-07 L=0.0002 a=1e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=150 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,973a5aafcf52c06e
+gao_gas150_s0.0125.csv,400,400,16.8,s=0.0125 H=5e-07 L=0.0002 a=1e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=150 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,d7c621166c85dccb
+gao_gas150_s0.02.csv,400,400,16.8,s=0.02 H=5e-07 L=0.0002 a=1e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=150 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,3951037e60c2d61a
+gao_gas150_s0.03.csv,400,400,16.8,s=0.03 H=5e-07 L=0.0002 a=1e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=150 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,4939c9bcf43a1a43
+gao_gas150_s0.06.csv,400,400,16.8,s=0.06 H=5e-07 L=0.0002 a=1e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=150 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,f027af02d711c02c
+gao_gas150_s0.1.csv,400,400,16.8,s=0.1 H=5e-07 L=0.0002 a=1e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=150 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,a5e0f45d42dba89b
+gao_gas150_s0.2.csv,400,400,16.8,s=0.2 H=5e-07 L=0.0002 a=1e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=150 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,c48926d4829c396d
+gas10000_s0.004.csv,800,800,21.6,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=10000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,42560fc3ee54e65b
+gas10000_s0.0063.csv,800,800,21.6,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=10000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,f0b084f4ba7c1a79
+gas10000_s0.01.csv,800,800,21.6,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=10000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,cc8a60a98c75a3fd
+gas10000_s0.0158.csv,800,800,21.6,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=10000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,b24e2ee1aef82a85
+gas10000_s0.025.csv,800,800,21.6,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=10000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,ca3c8dfb2b632413
+gas10000_s0.04.csv,800,800,21.6,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=10000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,56d720bce997364b
+gas1000_s0.004.csv,400,800,10.2,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,0407d64d53601b18
+gas1000_s0.0063.csv,400,800,10.2,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,79a9673634619f10
+gas1000_s0.01.csv,400,800,10.2,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,a0583f81791e17f1
+gas1000_s0.0158.csv,400,800,10.2,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,5638cd59c9d18ab3
+gas1000_s0.025.csv,400,800,10.2,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,de0446ebfacc0a68
+gas1000_s0.04.csv,400,800,10.2,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,31462fb99a1c10d7
+gas100_s0.004.csv,400,800,6.6,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=100 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,a0cb1918b63ba32e
+gas100_s0.0063.csv,400,800,6.6,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=100 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,7e044ceede1307be
+gas100_s0.01.csv,400,800,6.6,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=100 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,55a1c0c543ab61f3
+gas100_s0.0158.csv,400,800,6.6,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=100 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,a5163af9cbb88328
+gas100_s0.025.csv,400,800,6.6,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=100 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,cc68c59b3a1ab193
+gas100_s0.04.csv,400,800,6.6,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=100 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,2e9b6c1ba837773a
+gas3000_s0.004.csv,400,800,14.4,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,7f8f9578f6b58f97
+gas3000_s0.0063.csv,400,800,14.4,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,99d94a5f98db924b
+gas3000_s0.01.csv,400,800,14.4,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,1f3d41b42ec23835
+gas3000_s0.0158.csv,400,800,14.4,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,19fdddf10522a3ca
+gas3000_s0.025.csv,400,800,14.4,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,be78d8ca4c3e3183
+gas3000_s0.04.csv,400,800,14.4,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,2a542fdbd07f5621
+gas300_deep_s0.008.csv,400,400,13.2,s=0.008 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,7ff70e7d5d4a1656
+gas300_deep_s0.0158.csv,400,400,13.2,s=0.0158 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,39d239c605e162ca
+gas300_deep_s0.03.csv,400,400,13.2,s=0.03 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,8f9c332e3d93baac
+gas300_deep_s0.06.csv,400,400,13.2,s=0.06 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,7993cce98e0d0a59
+gas300_long_s0.0025.csv,800,800,24.0,s=0.0025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,340f947d5258d1f6
+gas300_long_s0.004.csv,800,800,24.0,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,81251a13498ea0a4
+gas300_long_s0.0063.csv,800,800,24.0,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,c96a2b9dcc945d3e
+gas300_long_s0.01.csv,800,800,24.0,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,adeca958d9879908
+gas300_long_s0.0158.csv,800,800,24.0,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,563d500f449e8002
+gas300_long_s0.025.csv,800,800,24.0,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,eaf25c0bf3463119
+gas300_long_s0.04.csv,800,800,24.0,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,e942c596023087c7
+gas300_long_s0.06.csv,800,800,24.0,s=0.06 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,d789269d15b2aee0
+gas300_long_s0.1.csv,800,800,24.0,s=0.1 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,0fc1812865e87f08
+gas300_long_s0.2.csv,800,800,24.0,s=0.2 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,78f9e4984ffa81c1
+gas300_s0.004.csv,400,800,7.8,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,fee3ddbf0e386b75
+gas300_s0.005.csv,400,800,7.8,s=0.005 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,84c8371a7596fbba
+gas300_s0.0063.csv,400,800,7.8,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,bd63f0e8fefa959b
+gas300_s0.008.csv,400,800,7.8,s=0.008 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,59eb60133bd67eca
+gas300_s0.01.csv,400,800,7.8,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,bec8dd22bcc60ccf
+gas300_s0.0125.csv,400,800,7.8,s=0.0125 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,0ef0822b526a0c2a
+gas300_s0.0158.csv,400,800,7.8,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,de1ab2b68da7472f
+gas300_s0.02.csv,400,800,7.8,s=0.02 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,ee9846db605f7cbb
+gas300_s0.025.csv,400,800,7.8,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,c1fc288dd96d5762
+gas300_s0.03.csv,400,800,7.8,s=0.03 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,07b1d3bcc1cd2807
+gas300_s0.04.csv,400,800,7.8,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,48cce2390fd29989
+gas300_s0.06.csv,400,800,7.8,s=0.06 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,744d332ca1ba3284
+gas300deephi_s0.0016.csv,400,400,13.2,s=0.0016 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,04cd96e7e93ac3b0
+gas300deephi_s0.0025.csv,400,400,13.2,s=0.0025 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e0b74d8fa0ddec00
+gas300deephi_s0.004.csv,400,400,13.2,s=0.004 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,8e0903d3f3511d06
+gas300deephi_s0.0063.csv,400,400,13.2,s=0.0063 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,6d338758a3d3c1cb
+gas300deephi_s0.01.csv,400,400,13.2,s=0.01 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,c59974e29391ad1b
+gas300deephi_s0.0125.csv,400,400,13.2,s=0.0125 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,6eb9ade8fdbc9460
+gas300deephi_s0.02.csv,400,400,13.2,s=0.02 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e5c3b9f0edec5066
+gas300deephi_s0.025.csv,400,400,13.2,s=0.025 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,f7178b7a7ba24215
+gas300deephi_s0.04.csv,400,400,13.2,s=0.04 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,ae79882e7fe62ec0
+gas300deephi_s0.1.csv,400,400,13.2,s=0.1 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,898e14f87b805ade
+gas300deephi_s0.2.csv,400,400,13.2,s=0.2 H=5e-07 L=0.0002 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,0a5d8f1cdca6900d
+gas300hi_s0.0016.csv,400,800,7.8,s=0.0016 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,28edfc9773313cdb
+gas300hi_s0.0025.csv,400,800,7.8,s=0.0025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e9981e4bb9db6da6
+gas300hi_s0.1.csv,400,800,7.8,s=0.1 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,a40c5d027258b3fc
+gas300hi_s0.2.csv,400,800,7.8,s=0.2 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,9407aeee6e4f3d22
+gas300seed2_s0.02.csv,400,800,7.8,s=0.02 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=2 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,05337ac1b4f2a535
+gas300seed3_s0.02.csv,400,800,7.8,s=0.02 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=3 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,002a66b8d5d15e96
+gas30_s0.004.csv,400,800,6.9,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=30 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,4f1944cc8846994f
+gas30_s0.0063.csv,400,800,6.9,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=30 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,22a74771a3601c74
+gas30_s0.01.csv,400,800,6.9,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=30 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,2a9a4ff3fb64b574
+gas30_s0.0158.csv,400,800,6.9,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=30 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,81b1dfc0e9d33291
+gas30_s0.025.csv,400,800,6.9,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=30 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,ac1f3dae7c77d559
+gas30_s0.04.csv,400,800,6.9,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=30 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,df95017655466912
+h100_free_s0.005.csv,400,400,6.0,s=0.005 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,446bf6adae87a22e
+h100_free_s0.0125.csv,400,400,6.0,s=0.0125 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,76eae6c7eb1b7eb4
+h100_free_s0.03.csv,400,400,6.0,s=0.03 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,245a37580d60451c
+h100_gas300_s0.005.csv,400,400,6.6,s=0.005 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,cd0323213cf5a94d
+h100_gas300_s0.008.csv,400,400,6.6,s=0.008 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,d5dcdd7ec46fbc80
+h100_gas300_s0.0125.csv,400,400,6.6,s=0.0125 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,421843c4168f6867
+h100_gas300_s0.02.csv,400,400,6.6,s=0.02 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,1ea000127498fda2
+h100_gas300_s0.03.csv,400,400,6.6,s=0.03 H=1e-07 L=4e-05 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,2592b76cf221762f
+h2000_free_s0.0125.csv,400,400,15.6,s=0.0125 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,b63cba574d73f20a
+h2000_free_s0.02.csv,400,400,15.6,s=0.02 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,892d82a21c2b1c50
+h2000_free_s0.03.csv,400,400,15.6,s=0.03 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,2194d3d0cd90f63c
+h2000_free_s0.04.csv,400,400,15.6,s=0.04 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,c7886830e710b8ef
+h2000_free_s0.06.csv,400,400,15.6,s=0.06 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,3dd421e697630129
+h2000_freehi_s0.0016.csv,400,400,15.6,s=0.0016 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,00a5f1d3a61d2a42
+h2000_freehi_s0.0025.csv,400,400,15.6,s=0.0025 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,b5c530b37cd1dd1f
+h2000_freehi_s0.005.csv,400,400,15.6,s=0.005 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,dfee03e3500f7363
+h2000_freehi_s0.008.csv,400,400,15.6,s=0.008 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,9f16da3170d34e66
+h2000_freehi_s0.1.csv,400,400,15.6,s=0.1 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,55f927194e24a13a
+h2000_freehi_s0.2.csv,400,400,15.6,s=0.2 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,1af3b29e2dd2fde3
+h2000_gas300_s0.005.csv,400,400,15.6,s=0.005 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,634c1f73c9c67800
+h2000_gas300_s0.008.csv,400,400,15.6,s=0.008 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,44f8b90aecc12831
+h2000_gas300_s0.0125.csv,400,400,15.6,s=0.0125 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,faf9eb49468f93e5
+h2000_gas300_s0.02.csv,400,400,15.6,s=0.02 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,3f8c00e59b6ef465
+h2000_gas300_s0.03.csv,400,400,15.6,s=0.03 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,cc50a1ff6cd5acde
+h2000_gas300_s0.04.csv,400,400,15.6,s=0.04 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,248777be46e0796c
+h2000_gas300_s0.06.csv,400,400,15.6,s=0.06 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e292b97f50564d48
+h2000_gas300hi_s0.0016.csv,400,400,15.6,s=0.0016 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e7a0be2d2ed201c3
+h2000_gas300hi_s0.0025.csv,400,400,15.6,s=0.0025 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e85949765b20a3f0
+h2000_gas300hi_s0.1.csv,400,400,15.6,s=0.1 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e98229ccb98196d6
+h2000_gas300hi_s0.2.csv,400,400,15.6,s=0.2 H=2e-06 L=0.0008 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,7fbb211e595d1283
+h400_free_s0.025.csv,400,800,6.0,s=0.025 H=4e-07 L=0.00032 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,f01ea3fe4574e323
+h400_gas300_s0.02.csv,400,800,7.8,s=0.02 H=4e-07 L=0.00032 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,130b66ab2d4aeb7d
+ideal_s0.004.csv,400,800,6.0,s=0.004 H=5e-07 L=0.0004 a=0 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,608a78c148898e19
+ideal_s0.0063.csv,400,800,6.0,s=0.0063 H=5e-07 L=0.0004 a=0 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,900c8a3dccfe2189
+ideal_s0.01.csv,400,800,6.0,s=0.01 H=5e-07 L=0.0004 a=0 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,67161e42d8ca5192
+ideal_s0.0158.csv,400,800,6.0,s=0.0158 H=5e-07 L=0.0004 a=0 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,9bc109a5678c9130
+ideal_s0.025.csv,400,800,6.0,s=0.025 H=5e-07 L=0.0004 a=0 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,17c97a48b344e697
+ideal_s0.04.csv,400,800,6.0,s=0.04 H=5e-07 L=0.0004 a=0 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,90592973954c181c
+pillars10_s0.004.csv,400,800,15.0,s=0.004 H=5e-07 L=0.0004 a=1e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,ac25437525b641fc
+pillars10_s0.0063.csv,400,800,15.0,s=0.0063 H=5e-07 L=0.0004 a=1e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,d3d006af6103ab30
+pillars10_s0.01.csv,400,800,15.0,s=0.01 H=5e-07 L=0.0004 a=1e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,d36298337d971b14
+pillars10_s0.0158.csv,400,800,15.0,s=0.0158 H=5e-07 L=0.0004 a=1e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,02f74d5601eb009c
+pillars10_s0.025.csv,400,800,15.0,s=0.025 H=5e-07 L=0.0004 a=1e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,5005f5acf19aa29c
+pillars10_s0.04.csv,400,800,15.0,s=0.04 H=5e-07 L=0.0004 a=1e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,68622f096ccb02e7
+pillars28_s0.004.csv,400,800,15.0,s=0.004 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e8e5d34501d5977d
+pillars28_s0.0063.csv,400,800,15.0,s=0.0063 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,9e2485676bb2abe4
+pillars28_s0.01.csv,400,800,15.0,s=0.01 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e188c6f66cceacd5
+pillars28_s0.0158.csv,400,800,15.0,s=0.0158 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,9b4b4b9790c8306c
+pillars28_s0.025.csv,400,800,15.0,s=0.025 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,3ebc468e0a98e145
+pillars28_s0.04.csv,400,800,15.0,s=0.04 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,d3821fc36d160c68
+pillars28hi_s0.0016.csv,400,800,15.0,s=0.0016 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,6a989ee3459e2bc8
+pillars28hi_s0.0025.csv,400,800,15.0,s=0.0025 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,de5b01ae6548fe22
+pillars28hi_s0.06.csv,400,800,15.0,s=0.06 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,41b694531383da8a
+pillars28hi_s0.1.csv,400,800,15.0,s=0.1 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,73c85fbf4fa489bf
+pillars28hi_s0.2.csv,400,800,15.0,s=0.2 H=5e-07 L=0.0004 a=2.8e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,ea94a53307afb947
+pillars49_s0.004.csv,400,800,6.0,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,5851871139bbb7ee
+pillars49_s0.0063.csv,400,800,6.0,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e35fbb745de38a6a
+pillars49_s0.01.csv,400,800,6.0,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,91d2a65511b324e4
+pillars49_s0.0158.csv,400,800,6.0,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,2531dabba8e59ea0
+pillars49_s0.025.csv,400,800,6.0,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,25ad409c8861531f
+pillars49_s0.04.csv,400,800,6.0,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=0 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,9c3b3869dad8c719
+retro20_s0.0158.csv,400,800,10.8,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0.2 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,bc8720db889cb8fc
+retro50_s0.0158.csv,800,800,24.0,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0.5 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=8,22d3a5982052fd0b
+scale_p1400_h0.4_s0.02.csv,400,800,14.0,s=0.02 H=4e-07 L=0.00032 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1400 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,3110725cc212746b
+scale_p1400_h0.5_s0.02.csv,400,800,14.0,s=0.02 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=1400 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,ff58681522e3bdee
+scale_p3000_h0.4_s0.02.csv,400,800,14.0,s=0.02 H=4e-07 L=0.00032 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,71b9f33f2448f24d
+scale_p3000_h0.5_s0.02.csv,400,800,14.0,s=0.02 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=3000 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,1b10d92e70303f83
+spec20_s0.0158.csv,400,800,6.0,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0.2 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,11314e0c13cb3f56
+spec50_s0.0158.csv,400,800,6.0,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0.5 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,c97ed0afc1722b89
+v1a_gas300_s0.005.csv,400,400,9.0,s=0.005 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,0745be711c817fb7
+v1a_gas300_s0.008.csv,400,400,9.0,s=0.008 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,5d1924c23c8d0b6d
+v1a_gas300_s0.0125.csv,400,400,9.0,s=0.0125 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,6e42ee0e7d197fdc
+v1a_gas300_s0.02.csv,400,400,9.0,s=0.02 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,1006871bebb8ebaf
+v1a_gas300_s0.03.csv,400,400,9.0,s=0.03 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,9c90c54c0053f70e
+v1a_gas300hi_s0.0016.csv,400,400,9.0,s=0.0016 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,aa7be8f379871365
+v1a_gas300hi_s0.0025.csv,400,400,9.0,s=0.0025 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,8f43871360def4e7
+v1a_gas300hi_s0.04.csv,400,400,9.0,s=0.04 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,ab19228a2c44765e
+v1a_gas300hi_s0.06.csv,400,400,9.0,s=0.06 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,8c2da3454d5beb62
+v1a_gas300hi_s0.1.csv,400,400,9.0,s=0.1 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,a48a7c5585d606fe
+v1a_gas300hi_s0.2.csv,400,400,9.0,s=0.2 H=5e-07 L=0.0002 a=2.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,d44ecadbd08053ee
+v2a_gas300_s0.005.csv,400,400,7.8,s=0.005 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,4e15d463e1352729
+v2a_gas300_s0.008.csv,400,400,7.8,s=0.008 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,35e9118d2aacef76
+v2a_gas300_s0.0125.csv,400,400,7.8,s=0.0125 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,5bd5876db6bc133b
+v2a_gas300_s0.02.csv,400,400,7.8,s=0.02 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e6bc5b7cc7bd1237
+v2a_gas300_s0.03.csv,400,400,7.8,s=0.03 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,d55084d2acebb6a3
+v2a_gas300hi_s0.0016.csv,400,400,7.8,s=0.0016 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,9582e8d3755efac9
+v2a_gas300hi_s0.0025.csv,400,400,7.8,s=0.0025 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,5f49e3d48243ce10
+v2a_gas300hi_s0.04.csv,400,400,7.8,s=0.04 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e7cd463c321cd5d5
+v2a_gas300hi_s0.06.csv,400,400,7.8,s=0.06 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,cc01ba5e7634f7fc
+v2a_gas300hi_s0.1.csv,400,400,7.8,s=0.1 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,09721c8fc15d28aa
+v2a_gas300hi_s0.2.csv,400,400,7.8,s=0.2 H=5e-07 L=0.0002 a=9.8e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=300 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,9e83756b3eeb846f
+walls90_pillars49_s0.004.csv,400,800,6.0,s=0.004 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,84cfa8775afe1168
+walls90_pillars49_s0.0063.csv,400,800,6.0,s=0.0063 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,42411ef46a94133f
+walls90_pillars49_s0.01.csv,400,800,6.0,s=0.01 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,2d859b8f8c17fae7
+walls90_pillars49_s0.0158.csv,400,800,6.0,s=0.0158 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,0d26de5bd733c788
+walls90_pillars49_s0.025.csv,400,800,6.0,s=0.025 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,01fc727127409ff3
+walls90_pillars49_s0.04.csv,400,800,6.0,s=0.04 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,5480f4fd8ddeadd3
+walls90_pillars49_s0.06.csv,400,800,6.0,s=0.06 H=5e-07 L=0.0004 a=4.9e-05 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,5e87f5f2e561d53b
+walls90_s0.004.csv,400,800,6.0,s=0.004 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,11e7f048af3ff728
+walls90_s0.0063.csv,400,800,6.0,s=0.0063 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,e4a05a9de42ca8fa
+walls90_s0.01.csv,400,800,6.0,s=0.01 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,ecc267396509c0dd
+walls90_s0.0158.csv,400,800,6.0,s=0.0158 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,c77ad3d8db5667f5
+walls90_s0.025.csv,400,800,6.0,s=0.025 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,a4a54f657be4d604
+walls90_s0.04.csv,400,800,6.0,s=0.04 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,2633af3c6a557e7a
+walls90hi_s0.0016.csv,400,800,6.0,s=0.0016 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,68ce8eaddf418415
+walls90hi_s0.0025.csv,400,800,6.0,s=0.0025 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,80021a71d8820fed
+walls90hi_s0.06.csv,400,800,6.0,s=0.06 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,4f819c69e439e8ad
+walls90hi_s0.1.csv,400,800,6.0,s=0.1 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,cd36b30b2de68a04
+walls90hi_s0.2.csv,400,800,6.0,s=0.2 H=5e-07 L=0.0004 a=0 R=2e-06 W=9e-05 M=3125 N=6400 seed=1 n_cos=1 f_spec=0 f_retro=0 lambda=0 p=0 T=573.15 m1=72.09 m2=28.0134 d12=4.825 every=16,42f93030239bcae6

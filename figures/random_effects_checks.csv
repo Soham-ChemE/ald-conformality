@@ -1,0 +1,33 @@
+family,smear,window,analysis,units,s_median,s_lo95,s_hi95,tau,beta,beta_lo95,beta_hi95
+gas,15um,1.2,main,29,0.13,0.0796,0.224,0.922,1.5,-8.5,19.5
+gas,15um,1.2,support ends at 0.2,29,0.106,0.0752,0.194,0.304,1.0,-4.0,3.0
+gas,15um,1.2,without the three fronts above the limit,26,0.116,0.0689,0.206,0.922,-0.5,-9.0,7.5
+gas,15um,1.2,profiles with an upper limit only,8,0.0399,0.0168,0.0597,0.0,-7.5,-12.5,-1.5
+gas,15um,1.8,main,28,0.0974,0.0564,0.178,0.988,-1.5,-7.5,4.5
+gas,15um,1.8,support ends at 0.2,28,0.0689,0.0488,0.112,0.567,-1.5,-5.5,4.0
+gas,15um,1.8,without the three fronts above the limit,25,0.0796,0.0461,0.15,0.922,-1.5,-7.0,4.5
+gas,15um,1.8,profiles with an upper limit only,6,0.0274,0.013,0.058,0.652,-6.5,-8.0,-3.5
+gas,stated,1.2,main,29,0.0399,0.0283,0.0597,0.749,-3.5,-7.5,2.0
+gas,stated,1.2,support ends at 0.2,29,0.0388,0.0283,0.0532,0.699,-3.5,-7.0,1.5
+gas,stated,1.2,without the three fronts above the limit,26,0.0336,0.0252,0.0474,0.608,-4.0,-7.5,0.5
+gas,stated,1.2,profiles with an upper limit only,16,0.0274,0.02,0.0356,0.43,-9.0,-12.0,-5.0
+gas,stated,1.8,main,28,0.0532,0.0336,0.0946,0.988,-1.5,-6.5,4.5
+gas,stated,1.8,support ends at 0.2,28,0.0435,0.0308,0.0632,0.749,-1.5,-5.5,2.5
+gas,stated,1.8,without the three fronts above the limit,25,0.0399,0.0267,0.0689,0.803,-1.5,-6.0,3.5
+gas,stated,1.8,profiles with an upper limit only,11,0.0224,0.0146,0.0356,0.608,-6.5,-9.0,-5.0
+hydraulic,15um,1.2,main,29,0.0819,0.0474,0.15,1.14,-4.5,-10.5,2.5
+hydraulic,15um,1.2,support ends at 0.2,29,0.0597,0.0399,0.0868,0.699,-4.0,-8.0,1.5
+hydraulic,15um,1.2,without the three fronts above the limit,26,0.0752,0.0423,0.142,1.22,-4.5,-10.5,2.5
+hydraulic,15um,1.2,profiles with an upper limit only,8,0.0194,0.0112,0.0326,0.529,-4.5,-8.0,-0.5
+hydraulic,15um,1.8,main,29,0.0388,0.0267,0.073,0.699,-1.0,-5.5,4.0
+hydraulic,15um,1.8,support ends at 0.2,29,0.0366,0.0259,0.0548,0.608,-1.0,-5.0,3.0
+hydraulic,15um,1.8,without the three fronts above the limit,26,0.0326,0.0231,0.058,0.608,-1.5,-5.0,3.0
+hydraulic,15um,1.8,profiles with an upper limit only,10,0.02,0.0159,0.0238,0.0,-3.5,-6.0,-1.0
+hydraulic,stated,1.2,main,29,0.0245,0.0183,0.0346,0.652,-3.5,-6.5,0.0
+hydraulic,stated,1.2,support ends at 0.2,29,0.0245,0.0183,0.0336,0.652,-3.5,-6.5,0.0
+hydraulic,stated,1.2,without the three fronts above the limit,26,0.0218,0.0164,0.0299,0.608,-3.5,-6.5,0.0
+hydraulic,stated,1.2,profiles with an upper limit only,18,0.0189,0.0142,0.0231,0.349,-5.0,-8.0,-1.5
+hydraulic,stated,1.8,main,29,0.0231,0.0168,0.0356,0.699,-1.0,-5.0,3.0
+hydraulic,stated,1.8,support ends at 0.2,29,0.0231,0.0168,0.0336,0.699,-1.0,-5.0,2.5
+hydraulic,stated,1.8,without the three fronts above the limit,26,0.0194,0.0146,0.0283,0.567,-1.5,-4.5,2.0
+hydraulic,stated,1.8,profiles with an upper limit only,12,0.013,0.00946,0.0173,0.374,-5.0,-6.5,-3.5

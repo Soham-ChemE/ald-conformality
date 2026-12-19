@@ -30,6 +30,7 @@ import numpy as np, pandas as pd
 ROOT = Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT / "src"))
 EXE = ROOT / "lib/pillarmc/pillarmc"; OUT = ROOT / "figures/pillar_mc"; OUT.mkdir(exist_ok=True)
 CASES = {"ideal": (0, 2, 0), "pillars49": (49, 2, 0), "walls90": (0, 2, 90), "walls90_pillars49": (49, 2, 90), "pillars28": (28, 2, 0), "pillars10": (10, 2, 0)}
+FIT_CASES = tuple(CASES)          # the six geometries fitted to the measured profiles by "fit"; the variants below have frames at one sticking value or for other structures
 # name: (n_cos, f_spec, f_retro, end-exposure multiplier); geometry is walls90_pillars49
 SCATTER = {"cos2": (2, 0, 0, 1.6), "cos4": (4, 0, 0, 2.6), "cos8": (8, 0, 0, 4.5), "spec20": (1, 0.2, 0, 1.0), "spec50": (1, 0.5, 0, 1.0), "retro20": (1, 0, 0.2, 1.8), "retro50": (1, 0, 0.5, 4.0)}
 GAS = {"gas30": (30, 1.15), "gas100": (100, 1.1), "gas300": (300, 1.3), "gas1000": (1000, 1.7), "gas3000": (3000, 2.4), "gas10000": (10000, 3.6)}   # name: (pressure Pa, end-exposure multiplier)
@@ -44,9 +45,17 @@ GEO = {"h2000_gas300": (2.0, 49, 2, 90, 300, 2.6), "h100_gas300": (0.1, 49, 2, 9
 GEO_X = {"gas300_long": (800, []), "arts_free": (1200, ["T=493.15"]), "arts_gas27": (1200, ["T=493.15", "m2=39.948", "d12=4.66"])}   # cavity depth in gaps, extra options          # the same structures without carrier gas
 for _k, _v in GEO.items(): CASES[_k] = (_v[1], _v[2], _v[3])
 S_GRID = (0.004, 0.0063, 0.01, 0.0158, 0.025, 0.04)
-E_END, NSTEP, M, H, L = 6.0, 300, 400000, 0.5, 400
+E_END, H, L = 6.0, 0.5, 400
+# Time stepping (revised 2026-12-18; pillar_mc_rerun.py gives the step ladder). The cost of a run is set by the number of test
+# particles in all, not by the number of steps, so the exposure is advanced in many steps of few particles: with N_STEPS = 6400
+# the front moves by less than 0.1 gap per step. Before, 200 or 300 steps of 1e5 to 4e5 particles were used and the fronts lagged.
+N_STEPS, PARTICLES = 6400, 2e7
+NSTEP, M = N_STEPS, int(PARTICLES // N_STEPS)
+def rows_for(e_end): return 800 if e_end >= 20 else 400                 # rows written: the front advances by about one gap per row or less
+def build():
+    if not EXE.exists() or EXE.stat().st_mtime < (ROOT / "lib/pillarmc/pillarmc.cpp").stat().st_mtime: subprocess.check_call(["clang++", "-O3", "-std=c++17", "-o", str(EXE), str(ROOT / "lib/pillarmc/pillarmc.cpp")])
 def run():
-    if not EXE.exists(): subprocess.check_call(["clang++", "-O3", "-std=c++17", "-o", str(EXE), str(ROOT / "lib/pillarmc/pillarmc.cpp")])
+    build()
     only = [v for v in sys.argv[2:] if "=" not in v]; sv = [v for v in sys.argv[2:] if v.startswith("s=")]
     sgrid = tuple(float(x) for x in sv[0][2:].split(",")) if sv else S_GRID
     kv = dict(v.split("=") for v in sys.argv[2:] if "=" in v); m_run, n_run = int(kv.get("M", M)), int(kv.get("N", NSTEP))   # M=, N= override the budget
@@ -62,7 +71,7 @@ def run():
             f = OUT / f"{name}_s{s:g}.csv"
             if f.exists(): continue
             # the hydraulic-like cases need more exposure for the same depth: give every run the same generous end exposure scaled by 1/s^0
-            subprocess.check_call([str(EXE), f"{s:g}", f"{E_END * mult:g}", str(n_run), str(m_run), str(h), str(l), str(a), str(R), str(W), "1", "8", str(f)] + extra, stderr=subprocess.DEVNULL)
+            subprocess.check_call([str(EXE), f"{s:g}", f"{E_END * mult:g}", str(n_run), str(m_run), str(h), str(l), str(a), str(R), str(W), "1", "8", str(f)] + extra + [f"every={max(1, n_run // rows_for(E_END * mult))}"], stderr=subprocess.DEVNULL)
             print("done", f.name, flush=True)
 def load(f):
     d = np.loadtxt(f, delimiter=",", comments="#"); return d[:, 0], d[:, 1:]
@@ -72,7 +81,10 @@ def front(z, th):
     c = [cross(l) for l in (0.6, 0.5, 0.4)]
     return None if any(v is None for v in c) else (c[1], 0.2 / (c[2] - c[0]))
 def at(E, TH, e):
-    i = min(max(np.searchsorted(E, e), 1), len(E) - 1); w = (e - E[i - 1]) / (E[i] - E[i - 1]); return (1 - w) * TH[i - 1] + w * TH[i]
+    """Coverage at exposure e from the two neighbouring rows, each stretched in depth to the target as sqrt(exposure) before
+    they are mixed (as mechanism_test.at; mixing the rows as they stand broadens a steep front)."""
+    z = np.arange(TH.shape[1]) + 0.5; i = min(max(np.searchsorted(E, e), 1), len(E) - 1); w = (e - E[i - 1]) / (E[i] - E[i - 1])
+    return (1 - w) * np.interp(z * np.sqrt(E[i - 1] / e), z, TH[i - 1]) + w * np.interp(z * np.sqrt(E[i] / e), z, TH[i])
 def measured(ds):
     from aldconf.data import load_pillarhall, default_path
     if ds == "zenodo":
@@ -85,7 +97,7 @@ def measured(ds):
 def fit():
     from scipy.optimize import minimize_scalar
     rows = []; summary = {"cases": {}, "s_grid": list(S_GRID)}
-    for name in CASES:
+    for name in FIT_CASES:
         runs = []
         for s in S_GRID:
             f = OUT / f"{name}_s{s:g}.csv"

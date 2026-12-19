@@ -1,0 +1,49 @@
+family,narrowing,smear,window,subset,units,s_median,beta,beta_lo95,beta_hi95
+gas,False,15um,1.2,all,10,0.0126,-9.0,-14.5,-4.0
+gas,False,15um,1.2,without sample 9,9,0.0112,-9.0,-15.5,-2.5
+gas,False,15um,1.2,without sample 11,9,0.0146,-11.5,-20.0,-0.5
+gas,False,15um,1.8,all,10,0.0138,-6.5,-11.5,-4.5
+gas,False,15um,1.8,without sample 9,9,0.0119,-6.5,-12.5,-3.0
+gas,False,15um,1.8,without sample 11,9,0.0159,-19.5,-20.0,-1.0
+gas,False,stated,1.2,all,10,0.00919,-8.0,-11.5,-4.5
+gas,False,stated,1.2,without sample 9,9,0.00819,-7.5,-11.5,-3.5
+gas,False,stated,1.2,without sample 11,9,0.0103,-11.5,-20.0,-3.5
+gas,False,stated,1.8,all,10,0.0106,-7.0,-10.5,-4.0
+gas,False,stated,1.8,without sample 9,9,0.00919,-6.5,-11.0,-2.0
+gas,False,stated,1.8,without sample 11,9,0.0123,-10.5,-20.0,-3.0
+gas,True,15um,1.2,all,10,0.0752,-9.5,-20.0,9.0
+gas,True,15um,1.2,without sample 9,9,0.0752,-13.5,-20.0,7.5
+gas,True,15um,1.2,without sample 11,9,0.0893,-0.5,-20.0,20.0
+gas,True,15um,1.8,all,9,0.0615,-17.5,-20.0,-2.0
+gas,True,15um,1.8,without sample 9,8,0.0597,-20.0,-20.0,-4.0
+gas,True,15um,1.8,without sample 11,8,0.0946,19.0,-20.0,20.0
+gas,True,stated,1.2,all,10,0.0274,-8.5,-18.5,1.0
+gas,True,stated,1.2,without sample 9,9,0.0259,-10.0,-20.0,2.5
+gas,True,stated,1.2,without sample 11,9,0.0326,-6.0,-20.0,13.0
+gas,True,stated,1.8,all,9,0.0299,-7.0,-17.0,1.0
+gas,True,stated,1.8,without sample 9,8,0.0291,-9.0,-20.0,1.0
+gas,True,stated,1.8,without sample 11,8,0.0399,-3.5,-20.0,17.5
+hydraulic,False,15um,1.2,all,10,0.00752,-13.5,-20.0,-6.0
+hydraulic,False,15um,1.2,without sample 9,9,0.0067,-17.0,-20.0,-4.5
+hydraulic,False,15um,1.2,without sample 11,9,0.00893,-13.5,-20.0,-3.5
+hydraulic,False,15um,1.8,all,10,0.00796,-6.5,-20.0,-5.0
+hydraulic,False,15um,1.8,without sample 9,9,0.0067,-6.5,-20.0,-3.5
+hydraulic,False,15um,1.8,without sample 11,9,0.00919,-13.5,-20.0,-4.5
+hydraulic,False,stated,1.2,all,10,0.00564,-13.5,-20.0,-7.0
+hydraulic,False,stated,1.2,without sample 9,9,0.00502,-16.0,-20.0,-5.0
+hydraulic,False,stated,1.2,without sample 11,9,0.00632,-13.5,-20.0,-6.5
+hydraulic,False,stated,1.8,all,10,0.00615,-11.5,-20.0,-7.0
+hydraulic,False,stated,1.8,without sample 9,9,0.00532,-17.5,-20.0,-4.0
+hydraulic,False,stated,1.8,without sample 11,9,0.0071,-11.0,-20.0,-7.5
+hydraulic,True,15um,1.2,all,10,0.0532,-10.5,-20.0,3.0
+hydraulic,True,15um,1.2,without sample 9,9,0.0517,-14.0,-20.0,2.0
+hydraulic,True,15um,1.2,without sample 11,9,0.0752,-0.5,-20.0,20.0
+hydraulic,True,15um,1.8,all,10,0.0308,-6.0,-14.5,-0.5
+hydraulic,True,15um,1.8,without sample 9,9,0.0291,-7.0,-19.5,0.5
+hydraulic,True,15um,1.8,without sample 11,9,0.0377,-4.0,-20.0,15.0
+hydraulic,True,stated,1.2,all,10,0.0194,-8.0,-18.5,0.5
+hydraulic,True,stated,1.2,without sample 9,9,0.0178,-9.0,-20.0,3.0
+hydraulic,True,stated,1.2,without sample 11,9,0.0231,-7.5,-20.0,11.0
+hydraulic,True,stated,1.8,all,10,0.0164,-5.0,-9.5,-2.0
+hydraulic,True,stated,1.8,without sample 9,9,0.0142,-4.0,-11.0,-0.5
+hydraulic,True,stated,1.8,without sample 11,9,0.0194,-10.5,-20.0,1.5

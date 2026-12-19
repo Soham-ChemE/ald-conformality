@@ -1,0 +1,9 @@
+family,smear,window,profiles,narrowing_lower_by_5pct,fixed_lower_by_5pct,within_5pct,median_ratio
+gas,15um,1.2,29,16,5,8,0.928
+gas,15um,1.8,28,11,5,12,0.977
+gas,stated,1.2,29,23,2,4,0.845
+gas,stated,1.8,28,13,1,14,0.954
+hydraulic,15um,1.2,29,7,14,8,1.02
+hydraulic,15um,1.8,29,5,10,14,1.003
+hydraulic,stated,1.2,29,10,9,10,0.978
+hydraulic,stated,1.8,29,6,10,13,0.992

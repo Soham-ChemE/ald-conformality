@@ -1,0 +1,9 @@
+channel,tophat_um,slope_x_depth,reflectometry_table,ratio
+left,0.0,8.48,4.83,1.76
+left,5.5,7.83,4.83,1.62
+left,15.0,5.76,4.83,1.19
+left,20.5,4.83,4.83,1.0
+right,0.0,8.76,4.83,1.81
+right,5.5,8.04,4.83,1.66
+right,15.0,5.49,4.83,1.14
+right,19.8,4.83,4.83,1.0

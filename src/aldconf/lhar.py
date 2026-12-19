@@ -47,13 +47,13 @@ def gap_exponent(pressure_Pa: float, gap_nm: float = 500.0) -> float:
     lx, n = _exponents(); return float(np.interp(np.log(pressure_Pa * gap_nm / 1000.0), lx, n, left=min(1.0, n[0]), right=n[-1]))
 
 
-RULE_A, RULE_P = 1.004, 2.911          # sensitivity rule fitted by docs/paper/identifiability.py (corrected cycle average, 2026-12-10)
+RULE_A, RULE_P = 1.000, 2.887          # sensitivity rule fitted by docs/paper/identifiability.py (figures/identifiability_summary.json)
 
 
 def relative_sensitivity(fill: float, z50: float, slope_unfilled: float) -> float:
     """How much of the slope's sensitivity to s survives channel narrowing, relative to an unfilled channel (1 = all of it).
     One number decides: u = fill x z50 / (1 - fill/2) x slope_unfilled, the width of the narrowing smear over the width of
-    the intrinsic front; the complete model follows 1 / (1 + (u / a)^p) with a = 1.004, p = 2.911 (rms 0.075, 773 table
+    the intrinsic front; the complete model follows 1 / (1 + (u / a)^p) with a = 1.000, p = 2.887 (rms 0.067, 773 table
     points, three transport families; figures/identifiability_summary.json). 80 % of the sensitivity is kept for u < 0.62,
     half at u = 1.00."""
     if fill <= 0: return 1.0
